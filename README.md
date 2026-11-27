@@ -41,6 +41,7 @@ python3 scripts/verify_integrity.py
 
 - `scripts/bootstrap_transfer_ci.py` — family bootstrap (20,000 replicates) for the proportion of expected transfer weight crossing the pathway boundary and for the rate ratio across it.
 - `scripts/boundary_matching_audit.py` — locates branch events at the pathway boundary and compares focal families with matched background families. Requires `transfer_edges.tsv` (not included; see below).
+- `scripts/family_set_permutation.py` — matched-background family-set permutation test (100,000 null sets) for the cross-boundary fraction and expected weight per opportunity, with BH correction across the four set-by-statistic comparisons. Reproduces q ≈ 0.062 for the MurNAc set and q ≈ 0.796 for cphAB; see `data/derived/family_set_permutation.json`.
 - `scripts/spacer_flank_analysis.py` — spacer and flank analysis; requires the 34 carrier genome FASTA files named as in the locus table.
 
 ## Scope and limits

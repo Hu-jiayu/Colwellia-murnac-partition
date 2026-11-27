@@ -1,0 +1,900 @@
+{
+  "analysis": "Matched-background family-set permutation test",
+  "script": "/Users/hujiayu/Desktop/Deepwork/Colwellia/colwellia-murnac-partition/scripts/family_set_permutation.py",
+  "generated_utc": "2026-11-27T20:45:35+00:00",
+  "n_families": 9639,
+  "inputs": {
+    "transfer_table": {
+      "path": "/Users/hujiayu/Desktop/Deepwork/Colwellia/colwellia-murnac-partition/data/derived/per_family_transfer.tsv",
+      "sha256": "34b3947ce9502572f06faee1ac3836aeb2e35befb303593e018fc07bbddc7fcc",
+      "n_families": 9639,
+      "sum_w_total": 107530.6,
+      "sum_w_cross": 27082.399999999998
+    },
+    "copy_number_matrix": {
+      "path": "/Users/hujiayu/Desktop/Deepwork/Colwellia/colwellia-murnac-partition/modules/gene_content/input/MEGAMATRIX_renamed.txt",
+      "sha256": "a0ea075d518bbaaca5248bc2ef15d20733c710e31f7f1a62feca313bcf78a000",
+      "bytes": 24601695,
+      "n_rows": 28898,
+      "n_genome_columns": 113,
+      "families_matched": 9639,
+      "families_missing": []
+    }
+  },
+  "parameters": {
+    "seed": 20261128,
+    "n_permutations": 100000,
+    "occupancy_tolerance_genomes": 12,
+    "f_col_tolerance": 0.2,
+    "max_copy_rule": "equal to the focal family",
+    "total_weight_ratio_range": [
+      0.4,
+      2.5
+    ],
+    "require_cross_boundary_opportunity": true,
+    "distinct_background_ids_within_set": true,
+    "excluded_from_pools": [
+      "cluster_001634",
+      "cluster_002149",
+      "cluster_002170",
+      "cluster_002550",
+      "cluster_004592",
+      "cluster_005148"
+    ],
+    "p_value_definition": "(1 + #{null <= observed}) / (n_perm + 1)",
+    "bh_family": "four set-by-statistic tests (MurNAc and cphAB x two statistics)"
+  },
+  "definitions": {
+    "cross_boundary_fraction_pooled": "sum(w_cross)/sum(w_total) over the set",
+    "weight_per_opportunity_pooled": "sum(w_cross)/sum(opportunities) over the set",
+    "mean_of_families": "mean over the drawn/focal families of the per-family ratios",
+    "opportunities": "n_col*61 + n_noncol*52 (52 Colwellia and 61 non-Colwellia genomes)",
+    "f_col": "n_col/occupancy (proportion of Colwellia carriers)",
+    "max_copy": "row maximum over the 113 genome count columns of the matrix"
+  },
+  "cp_max_source": {
+    "source": "/Users/hujiayu/Desktop/Deepwork/Colwellia/colwellia-murnac-partition/modules/gene_content/input/MEGAMATRIX_renamed.txt",
+    "method": "single streaming pass; maximum over the 113 per-genome integer count columns (fields 1-113; 12 trailing annotation columns ignored)",
+    "n_matrix_rows": 28898,
+    "genome_columns": 113,
+    "families_matched": 9639,
+    "families_missing": [],
+    "sampled": false
+  },
+  "focal_families": {
+    "MurQ": {
+      "family": "cluster_001634",
+      "set": "MurNAc",
+      "cp_max": 2
+    },
+    "MupP": {
+      "family": "cluster_002550",
+      "set": "MurNAc",
+      "cp_max": 1
+    },
+    "AmgK": {
+      "family": "cluster_002170",
+      "set": "MurNAc",
+      "cp_max": 1
+    },
+    "MurU": {
+      "family": "cluster_002149",
+      "set": "MurNAc",
+      "cp_max": 2
+    },
+    "cphA": {
+      "family": "cluster_004592",
+      "set": "cphAB",
+      "cp_max": 1
+    },
+    "cphB": {
+      "family": "cluster_005148",
+      "set": "cphAB",
+      "cp_max": 1
+    }
+  },
+  "pools": {
+    "MurQ": {
+      "focal_family": "cluster_001634",
+      "size": 14,
+      "filter_steps": {
+        "after_excluding_focal_ids": 9633,
+        "after_occupancy": 712,
+        "after_f_col": 43,
+        "after_max_copy": 15,
+        "after_total_weight": 14,
+        "after_opportunity": 14
+      },
+      "weight_range": [
+        6.2,
+        38.75
+      ],
+      "criteria": {
+        "occupancy_tolerance": 12,
+        "f_col_tolerance": 0.2,
+        "max_copy": "equal",
+        "weight_ratio_range": [
+          0.4,
+          2.5
+        ],
+        "opportunity": "n_col*61 + n_noncol*52 > 0"
+      }
+    },
+    "MupP": {
+      "focal_family": "cluster_002550",
+      "size": 55,
+      "filter_steps": {
+        "after_excluding_focal_ids": 9633,
+        "after_occupancy": 542,
+        "after_f_col": 105,
+        "after_max_copy": 55,
+        "after_total_weight": 55,
+        "after_opportunity": 55
+      },
+      "weight_range": [
+        5.44,
+        34.0
+      ],
+      "criteria": {
+        "occupancy_tolerance": 12,
+        "f_col_tolerance": 0.2,
+        "max_copy": "equal",
+        "weight_ratio_range": [
+          0.4,
+          2.5
+        ],
+        "opportunity": "n_col*61 + n_noncol*52 > 0"
+      }
+    },
+    "AmgK": {
+      "focal_family": "cluster_002170",
+      "size": 54,
+      "filter_steps": {
+        "after_excluding_focal_ids": 9633,
+        "after_occupancy": 542,
+        "after_f_col": 105,
+        "after_max_copy": 55,
+        "after_total_weight": 54,
+        "after_opportunity": 54
+      },
+      "weight_range": [
+        4.12,
+        25.75
+      ],
+      "criteria": {
+        "occupancy_tolerance": 12,
+        "f_col_tolerance": 0.2,
+        "max_copy": "equal",
+        "weight_ratio_range": [
+          0.4,
+          2.5
+        ],
+        "opportunity": "n_col*61 + n_noncol*52 > 0"
+      }
+    },
+    "MurU": {
+      "focal_family": "cluster_002149",
+      "size": 45,
+      "filter_steps": {
+        "after_excluding_focal_ids": 9633,
+        "after_occupancy": 507,
+        "after_f_col": 120,
+        "after_max_copy": 50,
+        "after_total_weight": 45,
+        "after_opportunity": 45
+      },
+      "weight_range": [
+        4.800000000000001,
+        30.0
+      ],
+      "criteria": {
+        "occupancy_tolerance": 12,
+        "f_col_tolerance": 0.2,
+        "max_copy": "equal",
+        "weight_ratio_range": [
+          0.4,
+          2.5
+        ],
+        "opportunity": "n_col*61 + n_noncol*52 > 0"
+      }
+    },
+    "cphA": {
+      "focal_family": "cluster_004592",
+      "size": 234,
+      "filter_steps": {
+        "after_excluding_focal_ids": 9633,
+        "after_occupancy": 1318,
+        "after_f_col": 500,
+        "after_max_copy": 243,
+        "after_total_weight": 234,
+        "after_opportunity": 234
+      },
+      "weight_range": [
+        4.920000000000001,
+        30.75
+      ],
+      "criteria": {
+        "occupancy_tolerance": 12,
+        "f_col_tolerance": 0.2,
+        "max_copy": "equal",
+        "weight_ratio_range": [
+          0.4,
+          2.5
+        ],
+        "opportunity": "n_col*61 + n_noncol*52 > 0"
+      }
+    },
+    "cphB": {
+      "focal_family": "cluster_005148",
+      "size": 236,
+      "filter_steps": {
+        "after_excluding_focal_ids": 9633,
+        "after_occupancy": 1318,
+        "after_f_col": 500,
+        "after_max_copy": 243,
+        "after_total_weight": 236,
+        "after_opportunity": 236
+      },
+      "weight_range": [
+        4.4799999999999995,
+        28.0
+      ],
+      "criteria": {
+        "occupancy_tolerance": 12,
+        "f_col_tolerance": 0.2,
+        "max_copy": "equal",
+        "weight_ratio_range": [
+          0.4,
+          2.5
+        ],
+        "opportunity": "n_col*61 + n_noncol*52 > 0"
+      }
+    }
+  },
+  "focal_family_percentiles": {
+    "MurQ": {
+      "pool_size": 14,
+      "focal_fraction": 0.03870967741935484,
+      "pool_median_fraction": 0.1501351216094485,
+      "fraction_percentile": 0.14285714285714285,
+      "focal_rate": 0.00018915510718789407,
+      "pool_median_rate": 0.0005147738386962026,
+      "rate_percentile": 0.2857142857142857
+    },
+    "MupP": {
+      "pool_size": 55,
+      "focal_fraction": 0.03676470588235294,
+      "pool_median_fraction": 0.12408759124087591,
+      "fraction_percentile": 0.14545454545454545,
+      "focal_rate": 0.00015762925598991173,
+      "pool_median_rate": 0.0003846153846153846,
+      "rate_percentile": 0.21818181818181817
+    },
+    "AmgK": {
+      "pool_size": 54,
+      "focal_fraction": 0.038834951456310676,
+      "pool_median_fraction": 0.11376793355147244,
+      "fraction_percentile": 0.14814814814814814,
+      "focal_rate": 0.00012610340479192938,
+      "pool_median_rate": 0.00036891679748822607,
+      "rate_percentile": 0.1111111111111111
+    },
+    "MurU": {
+      "pool_size": 45,
+      "focal_fraction": 0.13333333333333333,
+      "pool_median_fraction": 0.23255813953488372,
+      "fraction_percentile": 0.26666666666666666,
+      "focal_rate": 0.0004857316332726169,
+      "pool_median_rate": 0.0010756302521008404,
+      "rate_percentile": 0.24444444444444444
+    },
+    "cphA": {
+      "pool_size": 234,
+      "focal_fraction": 0.30081300813008127,
+      "pool_median_fraction": 0.2898333333333334,
+      "fraction_percentile": 0.5256410256410257,
+      "focal_rate": 0.0020207536865101037,
+      "pool_median_rate": 0.0015330754541448368,
+      "rate_percentile": 0.717948717948718
+    },
+    "cphB": {
+      "pool_size": 236,
+      "focal_fraction": 0.36607142857142855,
+      "pool_median_fraction": 0.28685714285714287,
+      "fraction_percentile": 0.7838983050847458,
+      "focal_rate": 0.002239213544511196,
+      "pool_median_rate": 0.0015210727711921766,
+      "rate_percentile": 0.7669491525423728
+    }
+  },
+  "sets": {
+    "MurNAc": {
+      "members": [
+        "MurQ",
+        "MupP",
+        "AmgK",
+        "MurU"
+      ],
+      "n_null_sets": 100000,
+      "observed": {
+        "pooled_fraction": 0.0603112840466926,
+        "pooled_rate": 0.0002419984387197502,
+        "mean_fraction": 0.06191066702283794,
+        "mean_rate": 0.000239654850310588
+      },
+      "per_family_observed": {
+        "MurQ": {
+          "family": "cluster_001634",
+          "occupancy": 52,
+          "n_col": 52,
+          "n_noncol": 0,
+          "f_col": 1.0,
+          "w_total": 15.5,
+          "w_cross": 0.6,
+          "frac_cross": 0.03870967741935484,
+          "opportunities": 3172,
+          "opp_cross_table": 0,
+          "weight_per_opportunity": 0.00018915510718789407
+        },
+        "MupP": {
+          "family": "cluster_002550",
+          "occupancy": 61,
+          "n_col": 0,
+          "n_noncol": 61,
+          "f_col": 0.0,
+          "w_total": 13.6,
+          "w_cross": 0.5,
+          "frac_cross": 0.03676470588235294,
+          "opportunities": 3172,
+          "opp_cross_table": 0,
+          "weight_per_opportunity": 0.00015762925598991173
+        },
+        "AmgK": {
+          "family": "cluster_002170",
+          "occupancy": 61,
+          "n_col": 0,
+          "n_noncol": 61,
+          "f_col": 0.0,
+          "w_total": 10.3,
+          "w_cross": 0.4,
+          "frac_cross": 0.038834951456310676,
+          "opportunities": 3172,
+          "opp_cross_table": 0,
+          "weight_per_opportunity": 0.00012610340479192938
+        },
+        "MurU": {
+          "family": "cluster_002149",
+          "occupancy": 63,
+          "n_col": 2,
+          "n_noncol": 61,
+          "f_col": 0.031746031746031744,
+          "w_total": 12.0,
+          "w_cross": 1.6,
+          "frac_cross": 0.13333333333333333,
+          "opportunities": 3294,
+          "opp_cross_table": 244,
+          "weight_per_opportunity": 0.0004857316332726169
+        }
+      },
+      "statistics": {
+        "cross_boundary_fraction_pooled": {
+          "definition": "sum(w_cross)/sum(w_total) over the drawn set",
+          "observed": 0.0603112840466926,
+          "null_mean": 0.17970934687041135,
+          "null_sd": 0.05982404116988422,
+          "null_quantiles": {
+            "0.005": 0.04030217746845416,
+            "0.025": 0.06582278481012659,
+            "0.05": 0.08240407108601366,
+            "0.25": 0.13701923076923078,
+            "0.5": 0.1787003610108303,
+            "0.75": 0.22120658135283366,
+            "0.95": 0.28028207217991485,
+            "0.975": 0.2978475262139874,
+            "0.995": 0.3289724410121483
+          },
+          "null_min": 0.009876543209876543,
+          "null_max": 0.40439932318104904,
+          "n_null_le_observed": 1918,
+          "lower_tail_p": 0.01918980810191898,
+          "bh_q": 0.06325936740632594
+        },
+        "weight_per_opportunity_pooled": {
+          "definition": "sum(w_cross)/sum(opportunities) over the drawn set",
+          "observed": 0.0002419984387197502,
+          "null_mean": 0.000771129896020437,
+          "null_sd": 0.00033324022166405316,
+          "null_quantiles": {
+            "0.005": 0.00013375661741136282,
+            "0.025": 0.00022116049930515785,
+            "0.05": 0.00028727130320098875,
+            "0.25": 0.0005279600813715505,
+            "0.5": 0.0007335571478975308,
+            "0.75": 0.0009764502213705998,
+            "0.95": 0.0013748301106633945,
+            "0.975": 0.0015079053196112024,
+            "0.995": 0.0017980664285768319
+          },
+          "null_min": 3.252296934710139e-05,
+          "null_max": 0.0026456856302956946,
+          "n_null_le_observed": 3162,
+          "lower_tail_p": 0.03162968370316297,
+          "bh_q": 0.06325936740632594
+        },
+        "cross_boundary_fraction_mean_of_families": {
+          "definition": "mean over members of w_cross/w_total (archived definition)",
+          "observed": 0.06191066702283794,
+          "null_mean": 0.16376531325318686,
+          "null_sd": 0.05551838270796528,
+          "null_quantiles": {
+            "0.005": 0.03992662886737831,
+            "0.025": 0.06336384826955362,
+            "0.05": 0.07675664307558791,
+            "0.25": 0.12425741104195108,
+            "0.5": 0.16107889470461145,
+            "0.75": 0.20065520295186184,
+            "0.95": 0.26004543605710567,
+            "0.975": 0.2793992557150452,
+            "0.995": 0.3139435481017564
+          },
+          "null_min": 0.010601495368820445,
+          "null_max": 0.3918881395351795,
+          "n_null_le_observed": 2313,
+          "lower_tail_p": 0.023139768602313978,
+          "bh_q": 0.06167938320616794
+        },
+        "weight_per_opportunity_mean_of_families": {
+          "definition": "mean over members of w_cross/opportunities (archived definition)",
+          "observed": 0.000239654850310588,
+          "null_mean": 0.000766952183547496,
+          "null_sd": 0.00033029160208499864,
+          "null_quantiles": {
+            "0.005": 0.00013444737687968606,
+            "0.025": 0.00022171678948136242,
+            "0.05": 0.0002896265184010794,
+            "0.25": 0.000529553264742587,
+            "0.5": 0.0007294974193496132,
+            "0.75": 0.0009649363713511159,
+            "0.95": 0.0013681591590095138,
+            "0.975": 0.0015025850917253748,
+            "0.995": 0.0018316854915095015
+          },
+          "null_min": 3.296583429324565e-05,
+          "null_max": 0.002619174277991298,
+          "n_null_le_observed": 3083,
+          "lower_tail_p": 0.03083969160308397,
+          "bh_q": 0.06167938320616794
+        }
+      },
+      "distinctness": {
+        "rows_resampled": 1838,
+        "resampling_rounds": 4,
+        "all_sets_distinct": true
+      }
+    },
+    "cphAB": {
+      "members": [
+        "cphA",
+        "cphB"
+      ],
+      "n_null_sets": 100000,
+      "observed": {
+        "pooled_fraction": 0.33191489361702126,
+        "pooled_rate": 0.00212998361551065,
+        "mean_fraction": 0.33344221835075494,
+        "mean_rate": 0.0021299836155106496
+      },
+      "per_family_observed": {
+        "cphA": {
+          "family": "cluster_004592",
+          "occupancy": 34,
+          "n_col": 7,
+          "n_noncol": 27,
+          "f_col": 0.20588235294117646,
+          "w_total": 12.3,
+          "w_cross": 3.7,
+          "frac_cross": 0.30081300813008127,
+          "opportunities": 1831,
+          "opp_cross_table": 378,
+          "weight_per_opportunity": 0.0020207536865101037
+        },
+        "cphB": {
+          "family": "cluster_005148",
+          "occupancy": 34,
+          "n_col": 7,
+          "n_noncol": 27,
+          "f_col": 0.20588235294117646,
+          "w_total": 11.2,
+          "w_cross": 4.1,
+          "frac_cross": 0.36607142857142855,
+          "opportunities": 1831,
+          "opp_cross_table": 378,
+          "weight_per_opportunity": 0.002239213544511196
+        }
+      },
+      "statistics": {
+        "cross_boundary_fraction_pooled": {
+          "definition": "sum(w_cross)/sum(w_total) over the drawn set",
+          "observed": 0.33191489361702126,
+          "null_mean": 0.29429811135486567,
+          "null_sd": 0.0794777520897379,
+          "null_quantiles": {
+            "0.005": 0.1142857142857143,
+            "0.025": 0.14906832298136644,
+            "0.05": 0.16877637130801687,
+            "0.25": 0.2378048780487805,
+            "0.5": 0.2916666666666667,
+            "0.75": 0.34532374100719426,
+            "0.95": 0.43195266272189353,
+            "0.975": 0.4589371980676329,
+            "0.995": 0.5136612021857925
+          },
+          "null_min": 0.046875,
+          "null_max": 0.6285714285714287,
+          "n_null_le_observed": 69237,
+          "lower_tail_p": 0.6923730762692373,
+          "bh_q": 0.8056319436805632
+        },
+        "weight_per_opportunity_pooled": {
+          "definition": "sum(w_cross)/sum(opportunities) over the drawn set",
+          "observed": 0.00212998361551065,
+          "null_mean": 0.0016266630555972774,
+          "null_sd": 0.0005967383684070808,
+          "null_quantiles": {
+            "0.005": 0.0004838709677419355,
+            "0.025": 0.0006638800098352595,
+            "0.05": 0.0007721046077210461,
+            "0.25": 0.0011853990563709424,
+            "0.5": 0.0015587207739854877,
+            "0.75": 0.002,
+            "0.95": 0.002713557707831397,
+            "0.975": 0.0029571514785757397,
+            "0.995": 0.0034505229790697317
+          },
+          "null_min": 0.00016455101081335212,
+          "null_max": 0.004686258935663225,
+          "n_null_le_observed": 80563,
+          "lower_tail_p": 0.8056319436805632,
+          "bh_q": 0.8056319436805632
+        },
+        "cross_boundary_fraction_mean_of_families": {
+          "definition": "mean over members of w_cross/w_total (archived definition)",
+          "observed": 0.33344221835075494,
+          "null_mean": 0.2945222821597723,
+          "null_sd": 0.07894032639009792,
+          "null_quantiles": {
+            "0.005": 0.11474542452857134,
+            "0.025": 0.1515168570946136,
+            "0.05": 0.171651415758687,
+            "0.25": 0.23870617110799439,
+            "0.5": 0.290708619066828,
+            "0.75": 0.3450529916226968,
+            "0.95": 0.4309187419116898,
+            "0.975": 0.4604476369352087,
+            "0.995": 0.5144526216826629
+          },
+          "null_min": 0.04630434782608696,
+          "null_max": 0.6286764705882353,
+          "n_null_le_observed": 69965,
+          "lower_tail_p": 0.6996530034699653,
+          "bh_q": 0.7955520444795552
+        },
+        "weight_per_opportunity_mean_of_families": {
+          "definition": "mean over members of w_cross/opportunities (archived definition)",
+          "observed": 0.0021299836155106496,
+          "null_mean": 0.0016569064194293956,
+          "null_sd": 0.0005965628224352836,
+          "null_quantiles": {
+            "0.005": 0.000498157169120583,
+            "0.025": 0.0006886647461814998,
+            "0.05": 0.0008022373643858981,
+            "0.25": 0.0012190666857640371,
+            "0.5": 0.0015934941502659772,
+            "0.75": 0.002030150602182487,
+            "0.95": 0.0027395608160684396,
+            "0.975": 0.002993222680806715,
+            "0.995": 0.0034857984107597418
+          },
+          "null_min": 0.00016427908210638016,
+          "null_max": 0.0046944478130810895,
+          "n_null_le_observed": 79555,
+          "lower_tail_p": 0.7955520444795552,
+          "bh_q": 0.7955520444795552
+        }
+      },
+      "distinctness": {
+        "rows_resampled": 446,
+        "resampling_rounds": 3,
+        "all_sets_distinct": true
+      }
+    }
+  },
+  "multiple_testing": {
+    "primary_pooled": {
+      "statistic_definition": "pooled set ratios",
+      "n_tests": 4,
+      "tests": [
+        {
+          "set": "MurNAc",
+          "statistic": "cross_boundary_fraction",
+          "p": 0.01918980810191898,
+          "q": 0.06325936740632594
+        },
+        {
+          "set": "cphAB",
+          "statistic": "cross_boundary_fraction",
+          "p": 0.6923730762692373,
+          "q": 0.8056319436805632
+        },
+        {
+          "set": "MurNAc",
+          "statistic": "weight_per_opportunity",
+          "p": 0.03162968370316297,
+          "q": 0.06325936740632594
+        },
+        {
+          "set": "cphAB",
+          "statistic": "weight_per_opportunity",
+          "p": 0.8056319436805632,
+          "q": 0.8056319436805632
+        }
+      ]
+    },
+    "secondary_mean_of_families": {
+      "statistic_definition": "means over focal/drawn families (archived definition)",
+      "n_tests": 4,
+      "tests": [
+        {
+          "set": "MurNAc",
+          "statistic": "cross_boundary_fraction",
+          "p": 0.023139768602313978,
+          "q": 0.06167938320616794
+        },
+        {
+          "set": "cphAB",
+          "statistic": "cross_boundary_fraction",
+          "p": 0.6996530034699653,
+          "q": 0.7955520444795552
+        },
+        {
+          "set": "MurNAc",
+          "statistic": "weight_per_opportunity",
+          "p": 0.03083969160308397,
+          "q": 0.06167938320616794
+        },
+        {
+          "set": "cphAB",
+          "statistic": "weight_per_opportunity",
+          "p": 0.7955520444795552,
+          "q": 0.7955520444795552
+        }
+      ]
+    }
+  },
+  "sensitivity": {
+    "archived_pool_reconstruction": {
+      "note": "max-copy filter omitted for MurQ only; reproduces the archived pool-size range 36-55 reported in the 2026-11-23 note",
+      "MurNAc": {
+        "pool_sizes": {
+          "MurQ": 36,
+          "MupP": 55,
+          "AmgK": 54,
+          "MurU": 45
+        },
+        "p_pooled": {
+          "cross_boundary_fraction": 0.016179838201617985,
+          "weight_per_opportunity": 0.027989720102798973
+        },
+        "p_mean_of_families": {
+          "cross_boundary_fraction": 0.01935980640193598,
+          "weight_per_opportunity": 0.02743972560274397
+        }
+      },
+      "cphAB": {
+        "pool_sizes": {
+          "cphA": 234,
+          "cphB": 236
+        },
+        "p_pooled": {
+          "cross_boundary_fraction": 0.6955330446695533,
+          "weight_per_opportunity": 0.8083619163808362
+        },
+        "p_mean_of_families": {
+          "cross_boundary_fraction": 0.7018529814701853,
+          "weight_per_opportunity": 0.7981520184798152
+        }
+      },
+      "bh_q_pooled": {
+        "MurNAc": 0.05597944020559795,
+        "cphAB": 0.8083619163808362
+      },
+      "bh_q_mean_of_families": {
+        "MurNAc": 0.05487945120548794,
+        "cphAB": 0.7981520184798152
+      },
+      "focal_percentiles": {
+        "MurQ": {
+          "pool_size": 36,
+          "focal_fraction": 0.03870967741935484,
+          "pool_median_fraction": 0.1478155339805825,
+          "fraction_percentile": 0.08333333333333333,
+          "focal_rate": 0.00018915510718789407,
+          "pool_median_rate": 0.0004803425153729683,
+          "rate_percentile": 0.2222222222222222
+        },
+        "MupP": {
+          "pool_size": 55,
+          "focal_fraction": 0.03676470588235294,
+          "pool_median_fraction": 0.12408759124087591,
+          "fraction_percentile": 0.14545454545454545,
+          "focal_rate": 0.00015762925598991173,
+          "pool_median_rate": 0.0003846153846153846,
+          "rate_percentile": 0.21818181818181817
+        },
+        "AmgK": {
+          "pool_size": 54,
+          "focal_fraction": 0.038834951456310676,
+          "pool_median_fraction": 0.11376793355147244,
+          "fraction_percentile": 0.14814814814814814,
+          "focal_rate": 0.00012610340479192938,
+          "pool_median_rate": 0.00036891679748822607,
+          "rate_percentile": 0.1111111111111111
+        },
+        "MurU": {
+          "pool_size": 45,
+          "focal_fraction": 0.13333333333333333,
+          "pool_median_fraction": 0.23255813953488372,
+          "fraction_percentile": 0.26666666666666666,
+          "focal_rate": 0.0004857316332726169,
+          "pool_median_rate": 0.0010756302521008404,
+          "rate_percentile": 0.24444444444444444
+        },
+        "cphA": {
+          "pool_size": 234,
+          "focal_fraction": 0.30081300813008127,
+          "pool_median_fraction": 0.2898333333333334,
+          "fraction_percentile": 0.5256410256410257,
+          "focal_rate": 0.0020207536865101037,
+          "pool_median_rate": 0.0015330754541448368,
+          "rate_percentile": 0.717948717948718
+        },
+        "cphB": {
+          "pool_size": 236,
+          "focal_fraction": 0.36607142857142855,
+          "pool_median_fraction": 0.28685714285714287,
+          "fraction_percentile": 0.7838983050847458,
+          "focal_rate": 0.002239213544511196,
+          "pool_median_rate": 0.0015210727711921766,
+          "rate_percentile": 0.7669491525423728
+        }
+      }
+    },
+    "table_opp_cross_pool_filter": {
+      "note": "pools additionally require the table column opp_cross > 0; the per-opportunity statistic is undefined for this variant because MurQ, MupP and AmgK have opp_cross = 0, so only the fraction is reported (no BH correction)",
+      "MurNAc": {
+        "pool_sizes": {
+          "MurQ": 11,
+          "MupP": 32,
+          "AmgK": 31,
+          "MurU": 40
+        },
+        "cross_boundary_fraction_p": 0.00024999750002499977
+      },
+      "cphAB": {
+        "pool_sizes": {
+          "cphA": 234,
+          "cphB": 236
+        },
+        "cross_boundary_fraction_p": 0.6940530594694053
+      }
+    }
+  },
+  "seed_replicates": {
+    "n_replicates": 5,
+    "replicate_seed_sequences": [
+      [
+        20261128,
+        1
+      ],
+      [
+        20261128,
+        2
+      ],
+      [
+        20261128,
+        3
+      ],
+      [
+        20261128,
+        4
+      ],
+      [
+        20261128,
+        5
+      ]
+    ],
+    "murNAc_q_pooled": [
+      0.06223937760622394,
+      0.06445935540644594,
+      0.061179388206117936,
+      0.06387936120638793,
+      0.06281937180628194
+    ],
+    "min": 0.061179388206117936,
+    "max": 0.06445935540644594,
+    "sd": 0.0013031676925513006
+  },
+  "checks": {
+    "sum_w_total_matches_report": true,
+    "opp_cross_equals_2_ncol_nnoncol": true,
+    "families_with_opp_cross_zero": 2069,
+    "focal_opp_cross": {
+      "MurQ": 0,
+      "MupP": 0,
+      "AmgK": 0,
+      "MurU": 244
+    },
+    "both_sided_families": 7570
+  },
+  "reproduction": {
+    "paper_values": {
+      "murNAc_q": 0.0612,
+      "cphAB_q": 0.797,
+      "murNAc_mean_family_fraction": 0.062,
+      "murNAc_mean_weight_per_opportunity": 0.00024,
+      "cphAB_mean_family_fraction": 0.333,
+      "cphAB_mean_weight_per_opportunity": 0.00213
+    },
+    "reproduced_primary_pooled": {
+      "murNAc_q": 0.06325936740632594,
+      "cphAB_q": 0.8056319436805632,
+      "murNAc_observed_cross_boundary_fraction": 0.0603112840466926,
+      "murNAc_observed_weight_per_opportunity": 0.0002419984387197502
+    },
+    "reproduced_archived_definition": {
+      "murNAc_q": 0.06167938320616794,
+      "cphAB_q": 0.7955520444795552,
+      "murNAc_observed_mean_family_fraction": 0.06191066702283794,
+      "murNAc_observed_mean_weight_per_opportunity": 0.000239654850310588
+    },
+    "difference": {
+      "primary_pooled_minus_paper": 0.0020593674063259446,
+      "archived_definition_minus_paper": 0.0004793832061679437,
+      "absolute_primary": 0.0020593674063259446,
+      "absolute_archived_definition": 0.0004793832061679437
+    },
+    "seed_replicate_q_range_primary": [
+      0.061179388206117936,
+      0.06445935540644594
+    ],
+    "tolerance_used": 0.003909503077653902,
+    "consistent_with_paper_q": true,
+    "interpretation": "Primary pooled MurNAc q = 0.0633 and archived mean-of-family MurNAc q = 0.0617, against the published 0.0612 (differences +0.0021 and +0.0005). cphAB q = 0.8056 (pooled) and 0.7956 (mean-of-family) against the published 0.7970. Independent seed replicates span 0.0612-0.0645."
+  },
+  "relation_to_prior_implementations": {
+    "closest_prior_implementation": "Boundary_transfer_analysis_20261123.md (2026-11-23 supplement note) and the Methods text",
+    "shared_with_that_note": [
+      "the same five filters: occupancy +/-12 genomes, f_col +/-0.20, equal maximum copy number, total expected weight 0.4-2.5x the focal family, at least one cross-boundary opportunity",
+      "opportunities defined as n_col*61 + n_noncol*52",
+      "one family drawn per focal member, with distinct background IDs"
+    ],
+    "differences_from_that_note": [
+      "the note reported a MurQ pool of 36 families; applying the max-copy filter gives 14 because MurQ has copy number 2. The sensitivity that drops the max-copy filter for MurQ reproduces the 36-family pool and the note's MurQ percentile (0.083).",
+      "the note used 10,000 draws and per-family percentiles; this run uses 100,000 draws and a set-level test",
+      "the note reported uncorrected P values and a Bonferroni remark; this run applies Benjamini-Hochberg across the four set-by-statistic tests"
+    ],
+    "not_the_same_as": {
+      "Core_gene_control_20261126/REPORT.md": "that report layers occupancy +/-10 (then +/-5) and total weight 0.5-2x with per-member matched pools, and adds f_col +/-0.15 in a second layer; its P = 0.0011 (occupancy 45-70), 0.0013 (occupancy +/-5 + weight) and 0.0646 (adding f_col +/-0.15) therefore use different matching dimensions and are not directly comparable"
+    }
+  },
+  "runtime_seconds": 0.4616564577445388,
+  "limitations": [
+    "The table column opp_cross equals 2*n_col*n_noncol in every row (identity verified: True) and is zero for 2069 of 9639 families. It is zero for three of the four MurNAc focal families (opp_cross: MurQ=0, MupP=0, AmgK=0, MurU=244), so a set-level weight-per-opportunity statistic cannot be formed from that column. The per-opportunity statistic therefore uses opportunities = n_col*61 + n_noncol*52, the definition documented in the 2026-11-23 note and the one that yields the published 0.000240.",
+    "The 'at least one cross-boundary opportunity' filter is implemented as n_col*61 + n_noncol*52 > 0. Applying the table's opp_cross > 0 instead would exclude every one-sided family (2069 families) and would remove three of the four focal families from the analysis; that variant is reported for the fraction only as a sensitivity.",
+    "f_col (proportion of Colwellia carriers) is taken from the transfer table as n_col/occupancy and was verified to equal the matrix-derived count under the same genus definition (52 Colwellia, 61 non-Colwellia: Cognaticolwellia 34 + Colwellia_A 16 + Pseudocolwellia 11).",
+    "Maximum copy number is the maximum over the 113 genome count columns of MEGAMATRIX_renamed.txt, obtained by one streaming pass over all 28,898 rows (not sampled, not binned). The equal-copy filter reduces the MurQ pool to 14 families because MurQ has copy number 2. Omitting that filter for MurQ reproduces the archived 36-family pool and is reported as a sensitivity.",
+    "The archived code, seed and intermediate outputs behind q = 0.0612 are not available, so exact numerical identity cannot be required. With 100,000 draws the Monte Carlo resolution of a P value is 1e-5; independent seed replicates quantify the run-to-run spread of q.",
+    "Pools are small (MurQ 14, MupP 55, AmgK 54, MurU 45, cphA 234, cphB 236), so the null distributions are coarse and the estimates are imprecise. The null model conditions on the five matching criteria only; it does not control for phylogeny, gene function or genome architecture.",
+    "The two statistic definitions (pooled ratios versus means over focal families) are correlated descriptions of the same test and are reported side by side; each uses its own four-test Benjamini-Hochberg family and they are not independent evidence."
+  ]
+}
