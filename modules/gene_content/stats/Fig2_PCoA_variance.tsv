@@ -1,0 +1,3 @@
+analysis	n_families	n_cold	n_temperate	PCoA1_pct	PCoA2_pct	note
+primary_10790	10790	66	47	19.28209000258076	10.91059667415916	From Fig2_accessory_Dice_66cold_47temperate.tsv primary row; axis % of total inertia
+sensitivity_27557	27557	66	47	17.088131699866516	9.821847649324669	Sensitivity set; not used for main Fig2a axes

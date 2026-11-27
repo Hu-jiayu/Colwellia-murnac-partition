@@ -1,0 +1,128 @@
+{
+  "label": "full_envclass_66_47",
+  "families_summarized": 9763,
+  "transfer_edges": 661791,
+  "event_totals": {
+    "duplications": 3247.399999999894,
+    "losses": 114837.30000000024,
+    "transfers": 107530.60000000313,
+    "originations": 9763.0
+  },
+  "genus_sample_summary": [
+    {
+      "genus": "Cognaticolwellia",
+      "samples": 34,
+      "cold": 20,
+      "temperate": 14,
+      "unknown": 0
+    },
+    {
+      "genus": "Colwellia",
+      "samples": 52,
+      "cold": 28,
+      "temperate": 24,
+      "unknown": 0
+    },
+    {
+      "genus": "Colwellia_A",
+      "samples": 16,
+      "cold": 16,
+      "temperate": 0,
+      "unknown": 0
+    },
+    {
+      "genus": "Pseudocolwellia",
+      "samples": 11,
+      "cold": 2,
+      "temperate": 9,
+      "unknown": 0
+    }
+  ],
+  "habitat_transfer_summary": [
+    {
+      "donor_habitat": "cold",
+      "recipient_habitat": "cold",
+      "expected_transfers": 38197.5,
+      "edge_records": 219079,
+      "families": 8654
+    },
+    {
+      "donor_habitat": "temperate",
+      "recipient_habitat": "temperate",
+      "expected_transfers": 16432.5,
+      "edge_records": 88971,
+      "families": 7358
+    },
+    {
+      "donor_habitat": "cold",
+      "recipient_habitat": "temperate",
+      "expected_transfers": 15137.7,
+      "edge_records": 93595,
+      "families": 8449
+    },
+    {
+      "donor_habitat": "temperate",
+      "recipient_habitat": "cold",
+      "expected_transfers": 14770.0,
+      "edge_records": 95097,
+      "families": 8538
+    },
+    {
+      "donor_habitat": "ambiguous",
+      "recipient_habitat": "cold",
+      "expected_transfers": 6279.6,
+      "edge_records": 44647,
+      "families": 6819
+    },
+    {
+      "donor_habitat": "cold",
+      "recipient_habitat": "ambiguous",
+      "expected_transfers": 5119.2,
+      "edge_records": 38129,
+      "families": 6707
+    },
+    {
+      "donor_habitat": "ambiguous",
+      "recipient_habitat": "temperate",
+      "expected_transfers": 4834.6,
+      "edge_records": 32944,
+      "families": 6168
+    },
+    {
+      "donor_habitat": "temperate",
+      "recipient_habitat": "ambiguous",
+      "expected_transfers": 4293.3,
+      "edge_records": 30685,
+      "families": 6087
+    },
+    {
+      "donor_habitat": "ambiguous",
+      "recipient_habitat": "ambiguous",
+      "expected_transfers": 2466.2,
+      "edge_records": 18644,
+      "families": 4237
+    }
+  ],
+  "pastml": {
+    "method": "MPPA",
+    "model": "F81",
+    "version": "1.9.50",
+    "tip_labels": "66_cold_47_temperate",
+    "root_marginal": {
+      "cold": 0.39930808600321527,
+      "temperate": 0.6006919139967848
+    },
+    "num_unresolved_nodes": 26,
+    "flipped_tip_vs_65_48": "GCF_000764225 temperate->cold",
+    "n_tips": 113
+  },
+  "theme_table_note": {
+    "figure_facing": "fig6_inputs/hgt_theme_same_vs_cross_habitat.tsv = ge0.5 \u00d7 tip\u2013tip \u00d7 between-genus",
+    "background": "summary_full/hgt_theme_all_between_genus.tsv = ALL edges \u00d7 between-genus"
+  },
+  "notes": [
+    "AleRax UndatedDTL family events not re-run; only tip/ACR habitat labels remapped.",
+    "PastML re-run on Table S1 66/47 tip labels.",
+    "Built by build_envclass_summary.py"
+  ]
+}

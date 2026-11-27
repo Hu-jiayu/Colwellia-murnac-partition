@@ -1,0 +1,25 @@
+{
+  "executed_at": "2026-11-20T12:39:47.342045+08:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "checks": [
+    {
+      "script": "verify_tables.py",
+      "exit_code": 0
+    },
+    {
+      "script": "reproduce_trait_check.py",
+      "exit_code": 0
+    },
+    {
+      "script": "reproduce_association_check.py",
+      "exit_code": 0
+    },
+    {
+      "script": "verify_ani_concordance.py",
+      "exit_code": 0
+    }
+  ],
+  "status": "PASS",
+  "scope": "Portable data and statistical checks only; not an end-to-end scientific workflow rerun."
+}

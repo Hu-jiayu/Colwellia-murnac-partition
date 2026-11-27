@@ -1,0 +1,53 @@
+name: popcogent
+channels:
+  - defaults
+  - https://repo.anaconda.com/pkgs/free
+  - bioconda
+dependencies:
+  - _libgcc_mutex=0.1=main
+  - _openmp_mutex=5.1=52_gnu
+  - biopython=1.68=np111py36_0
+  - blas=1.0=mkl
+  - ca-certificates=2026.9.25=h06a4308_0
+  - certifi=2021.5.30=py36h06a4308_0
+  - decorator=5.1.1=pyhd3eb1b0_0
+  - intel-openmp=2025.0.0=h06a4308_1172
+  - joblib=0.9.4=py36_0
+  - ld_impl_linux-64=2.44=h9e0c5a2_3
+  - libffi=3.3=he6710b0_2
+  - libgcc=15.2.0=h69a1729_8
+  - libgcc-ng=15.2.0=h166f726_8
+  - libgfortran=3.0.0=1
+  - libstdcxx=15.2.0=h39759b7_8
+  - libstdcxx-ng=15.2.0=hc03a8fd_8
+  - libxcb=1.17.0=h9b100fa_0
+  - libzlib=1.3.2=h47b2149_0
+  - mkl=2017.0.4=h4c4d0af_0
+  - mugsy=1.2.3=2
+  - ncurses=6.6=hfaaeb4e_0
+  - networkx=1.11=py36_0
+  - numpy=1.11.3=py36_0
+  - openssl=1.1.1w=h7f8727e_0
+  - pandas=0.19.2=np111py36_1
+  - patsy=0.5.1=py36_0
+  - perl=5.44.0=0_h47b2149_perl5
+  - pip=21.2.2=py36h06a4308_0
+  - pthread-stubs=0.3=h47b2149_2
+  - python=3.6.13=h12debd9_1
+  - python-dateutil=2.8.2=pyhd3eb1b0_0
+  - pytz=2021.3=pyhd3eb1b0_0
+  - readline=8.3=hc2a1206_0
+  - scipy=0.18.1=np111py36_1
+  - setuptools=58.0.4=py36h06a4308_0
+  - six=1.16.0=pyhd3eb1b0_1
+  - sqlite=3.53.4=h795bf6d_0
+  - statsmodels=0.8.0=np111py36_0
+  - tk=8.6.15=h54e0aa7_0
+  - wheel=0.37.1=pyhd3eb1b0_0
+  - xorg-libx11=1.8.13=h65de747_0
+  - xorg-libxau=1.0.12=h9b100fa_0
+  - xorg-libxdmcp=1.1.5=h9b100fa_0
+  - xorg-xorgproto=2025.1=h47b2149_0
+  - xz=5.8.4=h140a991_0
+  - zlib=1.3.2=h47b2149_0
+prefix: /home/hjy/anaconda3/envs/popcogent

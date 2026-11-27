@@ -1,0 +1,26 @@
+analysis_step	software_or_database	version	parameters_or_notes
+Taxonomy and genome quality	GTDB	r232	CheckM2 estimates as reported in GTDB metadata
+ANI graph clustering	FastANI	Not recorded in the retained version table	Mean bidirectional ANI >=95% or >=99%; alignment fraction >=0.65 in both directions
+Genome annotation	Prokka	1.14.6	Genome annotation and GFF coordinates
+Protein family clustering	MMseqs2/linclust	16.747c6	Documented bacLIFE settings: 90% identity and 80% coverage
+Protein family clustering	DIAMOND	2.1.10	E-value <= 1e-5; up to 5,000 hits per query
+Protein family clustering	MCL	22.282	Inflation 3.0
+Functional annotation	eggNOG-mapper	2.1.12	eggNOG database v5.0.2
+Pairwise AAI	CompareM	0.1.2	aai_wf defaults; genes predicted from assemblies with Prodigal
+Gene prediction for AAI	Prodigal	Not recorded in the retained version table	Independent of Prokka annotation
+Domain search	HMMER	3.1b2	PF11999.9 search using Pfam gathering thresholds
+Species tree	PhyloPhlAn	3.2.1	--fast --diversity medium
+Species tree	DIAMOND	2.1.24	Marker mapping for PhyloPhlAn
+Species tree	MAFFT	7.526	--auto
+Species tree	trimAl	1.5.1	-gappyout
+Phylogenetic inference and topology tests	IQ-TREE	3.0.1	ModelFinder; 1,000 UFBoot replicates; 10,000 RELL replicates for AU tests
+Population inference	PopCOGenT	commit 7296af9957ac03959b70adf41463ffa1c20dd19a	SSD bootstrap bounds from 200 resamples
+Population inference	Mugsy	1.2.3	Genome alignments for PopCOGenT
+Population inference	Infomap	0.18.3	Population clustering
+Gene-tree reconciliation	AleRax	1.4.1	UndatedDTL; 10 sampled reconciliations per family
+Source reconstruction	PastML	1.9.50	MPPA under F81
+Relative node dating	LSD2	2.4.4	Root-to-tip relative ages
+Phylogenetic regression	R / phylolm	4.5.3 / 2.6.5	logistic_MPLE
+Neighbourhood analysis	PPanGGOLiN	2.3.2	Gene neighbourhood summaries
+Biosynthetic region prediction	antiSMASH	7.1.0	Input regions for GCF2651
+Biosynthetic region clustering	BiG-SCAPE	Not recorded in the retained version table	GCF2651 cluster assignment

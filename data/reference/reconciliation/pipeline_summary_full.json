@@ -1,0 +1,11 @@
+{
+  "selected_families": 9926,
+  "reconciled_families": 9763,
+  "missing_families": 163,
+  "alerax_ranks": 8,
+  "gene_tree_samples": 10,
+  "alerax_prefix": "/home/hjy/projects/colwellia_reconciliation/results/alerax_full",
+  "alerax_complete": true,
+  "memory_savings": true,
+  "reused_ccp_cache": true
+}

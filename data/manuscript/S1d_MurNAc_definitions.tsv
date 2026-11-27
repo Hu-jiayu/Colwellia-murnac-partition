@@ -1,0 +1,7 @@
+function	cluster_id	pfam	KO
+AnmK	cluster_000186	PF03702	K09001
+MurQ	cluster_001634	PF01380	K07106
+MupP	cluster_002550	PF13419	K22292
+AmgK	cluster_002170	PF01636	K07102
+MurU	cluster_002149	PF00483	K00992
+Additional_AmgK_like	cluster_007408	PF01869	NA

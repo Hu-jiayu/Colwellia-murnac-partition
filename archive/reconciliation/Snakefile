@@ -1,0 +1,264 @@
+from pathlib import Path
+
+
+ROOT = Path(config.get("project_root", "/home/hjy/projects/colwellia_reconciliation")).resolve()
+INPUT = ROOT / "input"
+WORK = ROOT / "work"
+RESULTS = ROOT / "results"
+LOGS = ROOT / "logs"
+SCRIPTS = ROOT / "scripts"
+ENV = config.get("analysis_env", "colwellia_recon")
+QUALITY_XLSX = INPUT / config.get(
+    "quality_xlsx", "02_Cognaticolwellia_Pseudocolwellia_Colwellia_g_90_5_drep_2.xlsx"
+)
+SUMMARY = RESULTS / "summary_full"
+REPORT = RESULTS / "final_report_full"
+
+
+rule all:
+    input:
+        RESULTS / "pipeline_summary_full.json",
+        SUMMARY / "reconciliation_summary.json",
+        SUMMARY / "family_event_summary.tsv",
+        SUMMARY / "family_genus_event_summary.tsv",
+        SUMMARY / "branch_event_summary.tsv",
+        SUMMARY / "transfer_edges.tsv",
+        SUMMARY / "genus_sample_summary.tsv",
+        SUMMARY / "genus_event_summary.tsv",
+        SUMMARY / "genus_transfer_matrix.tsv",
+        SUMMARY / "habitat_transfer_summary.tsv",
+        SUMMARY / "genus_habitat_transfer_summary.tsv",
+        REPORT / "analysis_report.md",
+        REPORT / "top_transfer_families.tsv",
+        REPORT / "top_loss_families.tsv",
+        REPORT / "top_duplication_families.tsv",
+        REPORT / "genus_dtl_per_sample.tsv",
+        REPORT / "genus_transfer_matrix_wide.tsv",
+        REPORT / "genus_transfer_normalized_matrix_wide.tsv",
+        REPORT / "habitat_transfer_matrix_wide.tsv",
+        REPORT / "between_genus_transfer_summary.tsv",
+        REPORT / "top_genus_habitat_transfers.tsv",
+        REPORT / "figure_genus_samples.png",
+        REPORT / "figure_genus_dtl_per_sample.png",
+        REPORT / "figure_genus_transfer_heatmap.png",
+        REPORT / "figure_genus_transfer_normalized_heatmap.png",
+        REPORT / "figure_habitat_transfer_heatmap.png",
+        REPORT / "figure_top_transfer_families.png",
+
+
+rule prepare_base_inputs:
+    input:
+        matrix=INPUT / "MEGAMATRIX_renamed.txt",
+        proteins=INPUT / "combined_proteins.fasta",
+        tree=INPUT / "tree_rerooted.treefile",
+        names=INPUT / "names_equivalence.txt",
+        rename=INPUT / "genome_rename_map.tsv",
+        quality=QUALITY_XLSX,
+    output:
+        summary=RESULTS / "preparation_summary.json",
+        mapping=RESULTS / "genome_mapping.tsv",
+        species_tree=WORK / "species_tree_113_labeled.nwk",
+        missing=WORK / "fraction_missing.tsv",
+        metadata=WORK / "pastml_metadata.tsv",
+    log:
+        LOGS / "snakemake_prepare_base.log",
+    params:
+        pilot_n=config.get("pilot_n", 100),
+    shell:
+        """
+        mkdir -p {WORK} {RESULTS} {LOGS}
+        conda run --no-capture-output -n {ENV} \
+          python {SCRIPTS}/prepare_reconciliation.py \
+          --input-dir {INPUT} \
+          --work-dir {WORK} \
+          --results-dir {RESULTS} \
+          --pilot-n {params.pilot_n} \
+          > {log} 2>&1
+        """
+
+
+rule pastml_environment_reconstruction:
+    input:
+        tree=rules.prepare_base_inputs.output.species_tree,
+        metadata=rules.prepare_base_inputs.output.metadata,
+    output:
+        states=RESULTS / "pastml_ancestral_states.tsv",
+        html=RESULTS / "pastml_full.html",
+        compressed=RESULTS / "pastml_compressed.html",
+    log:
+        LOGS / "snakemake_pastml.log",
+    threads: 4
+    shell:
+        """
+        mkdir -p {RESULTS}/pastml_work
+        conda run --no-capture-output -n {ENV} pastml \
+          -t {input.tree} \
+          -d {input.metadata} \
+          -c env_class \
+          --prediction_method MPPA \
+          -m F81 \
+          -o {output.states} \
+          --work_dir {RESULTS}/pastml_work \
+          --html {output.html} \
+          --html_compressed {output.compressed} \
+          --offline \
+          --threads {threads} \
+          -v > {log} 2>&1
+        """
+
+
+rule prepare_full_family_set:
+    input:
+        matrix=INPUT / "MEGAMATRIX_renamed.txt",
+        proteins=INPUT / "combined_proteins.fasta",
+        mapping=rules.prepare_base_inputs.output.mapping,
+        species_tree=rules.prepare_base_inputs.output.species_tree,
+        missing=rules.prepare_base_inputs.output.missing,
+    output:
+        summary=RESULTS / "full_preparation_summary.json",
+        selection=RESULTS / "full_family_selection.tsv",
+        skipped=RESULTS / "full_family_skipped.tsv",
+    log:
+        LOGS / "snakemake_prepare_full.log",
+    params:
+        min_occupancy=config.get("min_occupancy", 4),
+        max_total_genes=config.get("max_total_genes", 0),
+        max_copy=config.get("max_copy", 0),
+    shell:
+        """
+        conda run --no-capture-output -n {ENV} \
+          python {SCRIPTS}/prepare_full_reconciliation.py \
+          --project-root {ROOT} \
+          --input-dir {INPUT} \
+          --min-occupancy {params.min_occupancy} \
+          --max-total-genes {params.max_total_genes} \
+          --max-copy {params.max_copy} \
+          > {log} 2>&1
+        """
+
+
+rule build_full_gene_trees:
+    input:
+        selection=rules.prepare_full_family_set.output.selection,
+        summary=rules.prepare_full_family_set.output.summary,
+    output:
+        summary=RESULTS / "gene_tree_summary_full.json",
+        status=RESULTS / "gene_tree_status_full.json",
+    log:
+        LOGS / "snakemake_gene_trees_full.log",
+    threads: config.get("total_cores", 16)
+    params:
+        jobs=config.get("gene_tree_jobs", 4),
+        family_threads=config.get("threads_per_family", 4),
+        bootstrap=config.get("bootstrap", 1000),
+        model=config.get("iqtree_model", "MFP"),
+        allow_failures="--allow-failures" if config.get("allow_missing", False) else "",
+    shell:
+        """
+        conda run --no-capture-output -n {ENV} \
+          python {SCRIPTS}/run_full_gene_trees.py \
+          --project-root {ROOT} \
+          --jobs {params.jobs} \
+          --threads-per-family {params.family_threads} \
+          --bootstrap {params.bootstrap} \
+          --model {params.model} \
+          {params.allow_failures} \
+          > {log} 2>&1
+        """
+
+
+rule run_full_alerax:
+    input:
+        tree_summary=rules.build_full_gene_trees.output.summary,
+        tree_status=rules.build_full_gene_trees.output.status,
+        species_tree=rules.prepare_base_inputs.output.species_tree,
+        missing=rules.prepare_base_inputs.output.missing,
+    output:
+        pipeline=RESULTS / "pipeline_summary_full.json",
+        events=RESULTS / "alerax_full" / "reconciliations" / "totalSpeciesEventCounts.txt",
+        transfers=RESULTS / "alerax_full" / "reconciliations" / "totalTransfers.txt",
+    log:
+        LOGS / "snakemake_alerax_full.log",
+    threads: config.get("alerax_ranks", 16)
+    params:
+        allow_missing="--allow-missing" if config.get("allow_missing", False) else "",
+        memory_savings="--memory-savings" if config.get("alerax_memory_savings", True) else "",
+    shell:
+        """
+        conda run --no-capture-output -n {ENV} \
+          python {SCRIPTS}/run_full_alerax.py \
+          --project-root {ROOT} \
+          --ranks {threads} \
+           {params.allow_missing} \
+           {params.memory_savings} \
+           > {log} 2>&1
+        """
+
+
+rule summarize_full_reconciliation:
+    input:
+        pipeline=rules.run_full_alerax.output.pipeline,
+        events=rules.run_full_alerax.output.events,
+        transfers=rules.run_full_alerax.output.transfers,
+        selection=rules.prepare_full_family_set.output.selection,
+        mapping=rules.prepare_base_inputs.output.mapping,
+        pastml=rules.pastml_environment_reconstruction.output.states,
+    output:
+        summary=SUMMARY / "reconciliation_summary.json",
+        families=SUMMARY / "family_event_summary.tsv",
+        family_genera=SUMMARY / "family_genus_event_summary.tsv",
+        branches=SUMMARY / "branch_event_summary.tsv",
+        edges=SUMMARY / "transfer_edges.tsv",
+        genus_samples=SUMMARY / "genus_sample_summary.tsv",
+        genus_events=SUMMARY / "genus_event_summary.tsv",
+        genus_transfers=SUMMARY / "genus_transfer_matrix.tsv",
+        habitat_transfers=SUMMARY / "habitat_transfer_summary.tsv",
+        genus_habitat=SUMMARY / "genus_habitat_transfer_summary.tsv",
+    log:
+        LOGS / "snakemake_summary_full.log",
+    shell:
+        """
+        conda run --no-capture-output -n {ENV} \
+          python {SCRIPTS}/summarize_reconciliation.py \
+          --project-root {ROOT} \
+          --label full \
+          > {log} 2>&1
+        """
+
+
+rule generate_final_report:
+    input:
+        summary=rules.summarize_full_reconciliation.output.summary,
+        families=rules.summarize_full_reconciliation.output.families,
+        genus_samples=rules.summarize_full_reconciliation.output.genus_samples,
+        genus_events=rules.summarize_full_reconciliation.output.genus_events,
+        genus_transfers=rules.summarize_full_reconciliation.output.genus_transfers,
+        habitat_transfers=rules.summarize_full_reconciliation.output.habitat_transfers,
+        genus_habitat=rules.summarize_full_reconciliation.output.genus_habitat,
+    output:
+        report=REPORT / "analysis_report.md",
+        top=REPORT / "top_transfer_families.tsv",
+        top_losses=REPORT / "top_loss_families.tsv",
+        top_duplications=REPORT / "top_duplication_families.tsv",
+        genus_dtl=REPORT / "genus_dtl_per_sample.tsv",
+        genus_matrix=REPORT / "genus_transfer_matrix_wide.tsv",
+        genus_norm_matrix=REPORT / "genus_transfer_normalized_matrix_wide.tsv",
+        habitat_matrix=REPORT / "habitat_transfer_matrix_wide.tsv",
+        between_genera=REPORT / "between_genus_transfer_summary.tsv",
+        genus_habitat_top=REPORT / "top_genus_habitat_transfers.tsv",
+        samples_fig=REPORT / "figure_genus_samples.png",
+        dtl_fig=REPORT / "figure_genus_dtl_per_sample.png",
+        genus_heatmap=REPORT / "figure_genus_transfer_heatmap.png",
+        genus_norm_heatmap=REPORT / "figure_genus_transfer_normalized_heatmap.png",
+        habitat_heatmap=REPORT / "figure_habitat_transfer_heatmap.png",
+        top_fig=REPORT / "figure_top_transfer_families.png",
+    log:
+        LOGS / "snakemake_final_report.log",
+    shell:
+        """
+        conda run --no-capture-output -n {ENV} \
+          python {SCRIPTS}/generate_final_report.py \
+          --project-root {ROOT} \
+          --label full \
+          > {log} 2>&1
+        """

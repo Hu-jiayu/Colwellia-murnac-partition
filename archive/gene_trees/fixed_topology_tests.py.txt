@@ -1,0 +1,53 @@
+from pathlib import Path
+import os,signal,json,csv,copy,re,subprocess,collections,time
+from Bio import Phylo,SeqIO
+R=Path('/home/hjy/projects/colwellia_reconciliation/results/function_validation_20261020')
+# Stop only this task's redundant fresh topology search. The complete 1,000-bootstrap
+# family trees already provide independent candidate topologies for the AU comparison.
+stopped=[]
+for p in Path('/proc').iterdir():
+ if not p.name.isdigit():continue
+ try:cmd=(p/'cmdline').read_bytes().replace(b'\0',b' ').decode()
+ except (FileNotFoundError,PermissionError):continue
+ if str(R) in cmd and ('tree_and_domain_jobs.py' in cmd or '/trees/topology_cluster_' in cmd and '/unconstrained' in cmd):
+  if int(p.name)==os.getpid():continue
+  os.kill(int(p.name),signal.SIGTERM);stopped.append({'pid':int(p.name),'command':cmd})
+(R/'logs/redundant_search_stop.json').write_text(json.dumps(stopped,indent=2))
+mapping={x['baclife_gene_id']:x for x in csv.DictReader((R/'input/target_gene_id_mapping.tsv').open(),delimiter='\t')}
+species=Phylo.read(R/'input/species_tree.nwk','newick')
+states=[{'family':'cluster_003874','status':'NOT_TESTABLE_MIXED_ARCHITECTURES_AND_PARALOGS','single_copy_genomes':3,'note':'Direct PF11999 domain tree is provided instead.'}]
+IQ='/home/hjy/anaconda3/envs/colwellia_recon/bin/iqtree'
+for fam in ['cluster_002403','cluster_009616','cluster_004592','cluster_005148']:
+ seqs=list(SeqIO.parse(R/'trees'/f'{fam}.trim.faa','fasta'))
+ counts=collections.Counter(mapping[x.id]['tree_tip'] for x in seqs)
+ chosen=[x for x in seqs if counts[mapping[x.id]['tree_tip']]==1]
+ ids={x.id for x in chosen};genomes={mapping[x]['tree_tip'] for x in ids}
+ dest=R/'trees'/('AU_existing_'+fam);dest.mkdir(exist_ok=True)
+ with (dest/'single_copy.faa').open('w') as out:
+  for s in chosen:out.write('>'+mapping[s.id]['tree_tip']+'\n'+str(s.seq)+'\n')
+ gene=Phylo.read(R/'trees'/f'{fam}.treefile','newick')
+ for tip in list(gene.get_terminals()):
+  if tip.name not in ids:gene.prune(tip)
+ for tip in gene.get_terminals():tip.name=mapping[tip.name]['tree_tip']
+ sp=copy.deepcopy(species)
+ for tip in list(sp.get_terminals()):
+  if tip.name not in genomes:sp.prune(tip)
+ for tr in [gene,sp]:
+  for n in tr.get_nonterminals():n.name=None;n.confidence=None
+ Phylo.write(gene,dest/'gene_reference.nwk','newick');Phylo.write(sp,dest/'species_reference.nwk','newick')
+ Phylo.write([gene,sp],dest/'candidate_trees.nwk','newick')
+ original=(R/'trees'/f'{fam}.iqtree').read_text();match=re.search(r'Best-fit model according to BIC:\s*(\S+)',original)
+ model=match.group(1) if match else 'LG+G4'
+ cmd=[IQ,'-s',str(dest/'single_copy.faa'),'-m',model,'-te',str(dest/'gene_reference.nwk'),'-z',str(dest/'candidate_trees.nwk'),
+  '-n','0','-zb','10000','-au','-nt','2','-seed','20261020','-pre',str(dest/'AU')]
+ with (dest/'run.log').open('w') as out:p=subprocess.run(cmd,stdout=out,stderr=subprocess.STDOUT,timeout=3600)
+ state={'family':fam,'all_sequences':len(seqs),'all_genomes':len(counts),'single_copy_genomes':len(chosen),
+  'excluded_multicopy_genomes':sum(v>1 for v in counts.values()),'model':model,'status':'COMPLETED' if p.returncode==0 else 'FAILED',
+  'candidate1':'Existing 1000-bootstrap gene-tree ML topology pruned to single-copy genomes','candidate2':'Species-tree topology pruned to same genomes',
+  'method':'Fixed candidate topology comparison, branch lengths reoptimized; not a claim of a new global ML search','returncode':p.returncode}
+ states.append(state)
+ (R/'results/topology_execution.json').write_text(json.dumps(states,indent=2))
+ print(state,flush=True)
+ if p.returncode:raise RuntimeError(state)
+(R/'results/tree_domain_job_status.json').write_text(json.dumps({'full_pfam_scan':'COMPLETED','PF11999_domain_tree_1000_UFBoot_BNNI':'COMPLETED','fixed_candidate_AU_tests':'COMPLETED'},indent=2))
+

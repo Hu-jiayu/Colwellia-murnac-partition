@@ -1,0 +1,19 @@
+{
+  "matrix_genomes": 113,
+  "total_families": 28898,
+  "selected_families": 9926,
+  "selected_genes": 389866,
+  "skipped_families": 18972,
+  "min_occupancy": 4,
+  "max_total_genes": 0,
+  "max_copy": 0,
+  "reused_family_fastas": 9926,
+  "exported_family_fastas": 0,
+  "category_counts": {
+    "other": 6728,
+    "multi_copy": 557,
+    "broad_low_copy": 1345,
+    "universal_single_copy": 215,
+    "patchy_low_copy": 1081
+  }
+}

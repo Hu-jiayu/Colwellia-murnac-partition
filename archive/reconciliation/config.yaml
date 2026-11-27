@@ -1,0 +1,23 @@
+project_root: /home/hjy/projects/colwellia_reconciliation
+analysis_env: colwellia_recon
+quality_xlsx: 02_Cognaticolwellia_Pseudocolwellia_Colwellia_g_90_5_drep_2.xlsx
+
+# Family inclusion: the current full run uses occupancy >= 4 genomes.
+min_occupancy: 4
+max_total_genes: 0
+max_copy: 0
+allow_missing: false
+
+# Gene-tree settings.
+total_cores: 16
+gene_tree_jobs: 4
+threads_per_family: 4
+bootstrap: 1000
+iqtree_model: MFP
+
+# AleRax settings.
+alerax_ranks: 16
+alerax_memory_savings: true
+
+# Base preparation also retains a 100-family pilot for validation.
+pilot_n: 100

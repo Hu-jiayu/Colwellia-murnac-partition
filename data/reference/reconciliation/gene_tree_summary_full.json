@@ -1,0 +1,11 @@
+{
+  "label": "full",
+  "requested_families": 9926,
+  "successful_or_cached": 9763,
+  "failed_families": 163,
+  "bootstrap": 1000,
+  "model": "MFP",
+  "jobs": 4,
+  "threads_per_family": 4,
+  "status_file": "/home/hjy/projects/colwellia_reconciliation/results/gene_tree_status_full.json"
+}

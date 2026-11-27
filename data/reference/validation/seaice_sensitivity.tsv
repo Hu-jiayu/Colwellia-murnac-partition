@@ -1,0 +1,81 @@
+sensitivity	genus	feature	n	sea_positive	sea_total	nonsea_positive	nonsea_total	odds_ratio	p	status	q_BH_all_sensitivity_tests
+exclude_PRJNA420923	all113	IBP_direct_PF11999	92	3	6	6	86	13.333333333333334	0.011439750384884562	TESTED	0.03646420435181954
+exclude_PRJNA420923	all113	cyanophycin_pair	92	4	6	12	86	12.333333333333334	0.0077509764014826125	TESTED	0.02823569974825809
+exclude_PRJNA420923	all113	BtuD_selected_domain_supported	92	4	6	40	86	2.3	0.4206152881085078	TESTED	0.6703556154229343
+exclude_PRJNA420923	all113	CntI_selected_domain_supported	92	0	6	8	86	0.0	1.0	TESTED	1.0
+exclude_PRJNA420923	Cognaticolwellia	IBP_direct_PF11999	26	1	3	4	23	2.375	0.48846153846153845	TESTED	0.7548951048951048
+exclude_PRJNA420923	Cognaticolwellia	cyanophycin_pair	26	1	3	7	23	1.1428571428571428	1.0	TESTED	1.0
+exclude_PRJNA420923	Cognaticolwellia	BtuD_selected_domain_supported	26	3	3	20	23	inf	1.0	TESTED	1.0
+exclude_PRJNA420923	Cognaticolwellia	CntI_selected_domain_supported	26	0	3	0	23			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+exclude_PRJNA420923	Colwellia	IBP_direct_PF11999	49	1	2	1	47	46.0	0.08078231292517006	TESTED	0.18726808905380332
+exclude_PRJNA420923	Colwellia	cyanophycin_pair	49	2	2	3	47	inf	0.008503401360544218	TESTED	0.02891156462585034
+exclude_PRJNA420923	Colwellia	BtuD_selected_domain_supported	49	0	2	4	47	0.0	1.0	TESTED	1.0
+exclude_PRJNA420923	Colwellia	CntI_selected_domain_supported	49	0	2	1	47	0.0	1.0	TESTED	1.0
+exclude_PRJNA420923	Colwellia_A	IBP_direct_PF11999	6	1	1	1	5	inf	0.3333333333333333	TESTED	0.5650792420300595
+exclude_PRJNA420923	Colwellia_A	cyanophycin_pair	6	1	1	2	5	inf	1.0	TESTED	1.0
+exclude_PRJNA420923	Colwellia_A	BtuD_selected_domain_supported	6	1	1	5	5			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+exclude_PRJNA420923	Colwellia_A	CntI_selected_domain_supported	6	0	1	0	5			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+exclude_PRJNA420923	Pseudocolwellia	IBP_direct_PF11999	11	0	0	0	11			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+exclude_PRJNA420923	Pseudocolwellia	cyanophycin_pair	11	0	0	0	11			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+exclude_PRJNA420923	Pseudocolwellia	BtuD_selected_domain_supported	11	0	0	11	11			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+exclude_PRJNA420923	Pseudocolwellia	CntI_selected_domain_supported	11	0	0	7	11			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	all113	IBP_direct_PF11999	101	19	26	6	75	31.214285714285715	4.2355222433514974e-10	TESTED	1.0800581720546319e-08
+completeness_ge95_contamination_le5	all113	cyanophycin_pair	101	21	26	12	75	22.05	4.0983190658053425e-09	TESTED	6.886532115120912e-08
+completeness_ge95_contamination_le5	all113	BtuD_selected_domain_supported	101	21	26	37	75	4.313513513513514	0.005820348393347337	TESTED	0.02283367446620878
+completeness_ge95_contamination_le5	all113	CntI_selected_domain_supported	101	0	26	7	75	0.0	0.18574796496004925	TESTED	0.3428571428571429
+completeness_ge95_contamination_le5	Cognaticolwellia	IBP_direct_PF11999	31	8	10	4	21	17.0	0.0020042088137072903	TESTED	0.01022146494990718
+completeness_ge95_contamination_le5	Cognaticolwellia	cyanophycin_pair	31	8	10	8	21	6.5	0.05380213119246829	TESTED	0.13066231861028013
+completeness_ge95_contamination_le5	Cognaticolwellia	BtuD_selected_domain_supported	31	10	10	20	21	inf	1.0	TESTED	1.0
+completeness_ge95_contamination_le5	Cognaticolwellia	CntI_selected_domain_supported	31	0	10	0	21			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Colwellia	IBP_direct_PF11999	45	1	5	1	40	9.75	0.21212121212121213	TESTED	0.3730407523510972
+completeness_ge95_contamination_le5	Colwellia	cyanophycin_pair	45	4	5	2	40	76.0	0.00048372878775601407	TESTED	0.0030837710219445897
+completeness_ge95_contamination_le5	Colwellia	BtuD_selected_domain_supported	45	0	5	3	40	0.0	1.0	TESTED	1.0
+completeness_ge95_contamination_le5	Colwellia	CntI_selected_domain_supported	45	0	5	0	40			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Colwellia_A	IBP_direct_PF11999	15	10	11	1	4	30.0	0.03296703296703297	TESTED	0.08849045691150954
+completeness_ge95_contamination_le5	Colwellia_A	cyanophycin_pair	15	9	11	2	4	4.5	0.5164835164835165	TESTED	0.757183908045977
+completeness_ge95_contamination_le5	Colwellia_A	BtuD_selected_domain_supported	15	11	11	4	4			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Colwellia_A	CntI_selected_domain_supported	15	0	11	0	4			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Pseudocolwellia	IBP_direct_PF11999	10	0	0	0	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Pseudocolwellia	cyanophycin_pair	10	0	0	0	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Pseudocolwellia	BtuD_selected_domain_supported	10	0	0	10	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+completeness_ge95_contamination_le5	Pseudocolwellia	CntI_selected_domain_supported	10	0	0	7	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	all113	IBP_direct_PF11999	76	8	12	3	64	40.666666666666664	3.6792117968330136e-06	TESTED	3.752796032769674e-05
+ANI95_quality_representative	all113	cyanophycin_pair	76	9	12	9	64	18.333333333333332	5.075137086481015e-05	TESTED	0.00043138665235088633
+ANI95_quality_representative	all113	BtuD_selected_domain_supported	76	8	12	25	64	3.12	0.11279588644710867	TESTED	0.2396912587001059
+ANI95_quality_representative	all113	CntI_selected_domain_supported	76	0	12	3	64	0.0	1.0	TESTED	1.0
+ANI95_quality_representative	Cognaticolwellia	IBP_direct_PF11999	20	4	5	2	15	26.0	0.01393188854489164	TESTED	0.04179566563467492
+ANI95_quality_representative	Cognaticolwellia	cyanophycin_pair	20	4	5	5	15	8.0	0.1273219814241486	TESTED	0.25973684210526315
+ANI95_quality_representative	Cognaticolwellia	BtuD_selected_domain_supported	20	5	5	13	15	inf	1.0	TESTED	1.0
+ANI95_quality_representative	Cognaticolwellia	CntI_selected_domain_supported	20	0	5	0	15			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	Colwellia	IBP_direct_PF11999	45	1	4	1	41	13.333333333333334	0.17171717171717174	TESTED	0.3368298368298369
+ANI95_quality_representative	Colwellia	cyanophycin_pair	45	3	4	3	41	38.0	0.005335749521796034	TESTED	0.022676935467633146
+ANI95_quality_representative	Colwellia	BtuD_selected_domain_supported	45	0	4	4	41	0.0	1.0	TESTED	1.0
+ANI95_quality_representative	Colwellia	CntI_selected_domain_supported	45	0	4	1	41	0.0	1.0	TESTED	1.0
+ANI95_quality_representative	Colwellia_A	IBP_direct_PF11999	6	3	3	0	3	inf	0.10000000000000002	TESTED	0.22173913043478266
+ANI95_quality_representative	Colwellia_A	cyanophycin_pair	6	2	3	1	3	4.0	1.0	TESTED	1.0
+ANI95_quality_representative	Colwellia_A	BtuD_selected_domain_supported	6	3	3	3	3			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	Colwellia_A	CntI_selected_domain_supported	6	0	3	0	3			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	Pseudocolwellia	IBP_direct_PF11999	5	0	0	0	5			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	Pseudocolwellia	cyanophycin_pair	5	0	0	0	5			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	Pseudocolwellia	BtuD_selected_domain_supported	5	0	0	5	5			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI95_quality_representative	Pseudocolwellia	CntI_selected_domain_supported	5	0	0	2	5			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	all113	IBP_direct_PF11999	104	17	23	5	81	43.06666666666667	1.371267368507519e-10	TESTED	6.9934635793883465e-09
+ANI99_quality_representative	all113	cyanophycin_pair	104	19	23	13	81	24.846153846153847	5.401201658918362e-09	TESTED	6.886532115120912e-08
+ANI99_quality_representative	all113	BtuD_selected_domain_supported	104	18	23	36	81	4.5	0.004694580047729266	TESTED	0.021765780221290235
+ANI99_quality_representative	all113	CntI_selected_domain_supported	104	0	23	7	81	0.0	0.34347953927317343	TESTED	0.5650792420300595
+ANI99_quality_representative	Cognaticolwellia	IBP_direct_PF11999	30	8	9	3	21	48.0	0.00022296544035674468	TESTED	0.0016244624940277112
+ANI99_quality_representative	Cognaticolwellia	cyanophycin_pair	30	8	9	8	21	13.0	0.016891554222888558	TESTED	0.04785940363151758
+ANI99_quality_representative	Cognaticolwellia	BtuD_selected_domain_supported	30	9	9	18	21	inf	0.5344827586206896	TESTED	0.757183908045977
+ANI99_quality_representative	Cognaticolwellia	CntI_selected_domain_supported	30	0	9	0	21			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	Colwellia	IBP_direct_PF11999	51	1	5	1	46	11.25	0.18823529411764708	TESTED	0.3428571428571429
+ANI99_quality_representative	Colwellia	cyanophycin_pair	51	4	5	3	46	57.333333333333336	0.0006645211275999763	TESTED	0.003765619723066533
+ANI99_quality_representative	Colwellia	BtuD_selected_domain_supported	51	0	5	4	46	0.0	1.0	TESTED	1.0
+ANI99_quality_representative	Colwellia	CntI_selected_domain_supported	51	0	5	1	46	0.0	1.0	TESTED	1.0
+ANI99_quality_representative	Colwellia_A	IBP_direct_PF11999	13	8	9	1	4	24.0	0.051748251748251754	TESTED	0.13066231861028013
+ANI99_quality_representative	Colwellia_A	cyanophycin_pair	13	7	9	2	4	3.5	0.5300699300699301	TESTED	0.757183908045977
+ANI99_quality_representative	Colwellia_A	BtuD_selected_domain_supported	13	9	9	4	4			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	Colwellia_A	CntI_selected_domain_supported	13	0	9	0	4			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	Pseudocolwellia	IBP_direct_PF11999	10	0	0	0	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	Pseudocolwellia	cyanophycin_pair	10	0	0	0	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	Pseudocolwellia	BtuD_selected_domain_supported	10	0	0	10	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	
+ANI99_quality_representative	Pseudocolwellia	CntI_selected_domain_supported	10	0	0	6	10			NO_EXPOSURE_OR_OUTCOME_VARIATION	

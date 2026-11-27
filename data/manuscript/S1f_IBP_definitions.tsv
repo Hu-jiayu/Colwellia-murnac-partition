@@ -1,0 +1,5 @@
+definition	n_genomes	note
+direct_PF11999_screen	25	GA_pass & hmm_coverage>=0.6; primary for panel a IBP copies and genome×family matrix
+IBP_keywords	22	keyword screen in module table; panel b circles
+IBP_PF11999_all	14	broader PF11999 call in module table
+IBP_PF11999_selected	13	selected-family subset; panel b squares

@@ -1,0 +1,329 @@
+[
+  {
+    "file": "archive/associations/37_seaice_65cold_48temperate.R",
+    "check": "R parse only",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/associations/association_analysis.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/associations/controlled_associations.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/associations/phylogenetic_association.R",
+    "check": "R parse only",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/candidate_loci/11_amgk_muru_synteny.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/18_cyanophycin_neighborhood.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/37_amgk_muru_neighborhood.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/mechanism/prepare_targets.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/mechanism/reconstruct_parsimony.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/mechanism/route_and_block_QC.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/mechanism/summarize_structure.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/validation/additional_audit.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/validation/analyze_annotation.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/validation/finalize_annotation.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/validation/nitrogen_and_CDS_context.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/validation/prepare_targets.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/validation/sequence_context_analysis.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/compose_fig3_murnac_abc.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/draw_population_profiles.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/plot_aleraX_geneflow_arcs.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/plot_cph_module21_flanks_preview.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/plot_fig4_cph_ibp.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/plot_fig6_envclass.R",
+    "check": "R parse only",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/figures/plot_ibp_neighborhoods_25.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/plot_within_genus_flow_arcs.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/figures/redraw_fig1_and_fig_ogt.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/gene_trees/summarize_topology.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/gene_trees/tree_and_domain_jobs.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/phylogeny/00_reroot_increase.R",
+    "check": "R parse only",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/popcogent/analyze_results.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/popcogent/prepare_113_inputs.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/popcogent/prepare_run.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/popcogent/run_113.sh",
+    "check": "bash -n",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/popcogent/seeded_run.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/popcogent/verify_package.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/popcogent/verify_run.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/reconciliation/current_labels/build_envclass_summary.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/reconciliation/current_labels/verify_key_numbers.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/reconciliation/generate_genus_pastml.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/reconciliation/resume_with_valid_families.sh",
+    "check": "bash -n",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/reconciliation/run_full_alerax.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/reconciliation/summarize_reconciliation.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/relative_time/prepare_inputs.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/relative_time/recorded_command.sh",
+    "check": "bash -n",
+    "status": "PASS",
+    "message": ""
+  },
+  {
+    "file": "archive/relative_time/run_lsd2_vm.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/relative_time/summarize_results.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/verification/reproduce_association_check.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/verification/reproduce_trait_check.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/verification/verify_analyses.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "modules/gene_content/scripts/compose_fig2_abc_A4.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "modules/gene_content/scripts/plot_fig2_accessory_variance.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "modules/gene_content/scripts/plot_fig2a_pcoa_nature.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "modules/gene_content/scripts/plot_fig2c_aai_triangle_pav_draft.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/reproduce_association_check.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/reproduce_trait_check.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/run_checks.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/spacer_flank_analysis.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/verify_ani_concordance.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/verify_integrity.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "scripts/verify_tables.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/mechanism/run_ppanggolin.sh",
+    "check": "bash -n",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/mechanism/verify_cyan34.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/03_build_gcf2651_report.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  },
+  {
+    "file": "archive/candidate_loci/02_analyze_gcf_by_genus.py",
+    "check": "Python AST parse",
+    "status": "PASS"
+  }
+]

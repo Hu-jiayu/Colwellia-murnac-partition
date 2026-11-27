@@ -1,0 +1,98 @@
+{
+  "execution_status": "independent recomputation on 2026-11-16; historical log not recovered",
+  "input": "/Users/hujiayu/Desktop/Deepwork/Colwellia/\u8865\u5145\u8868/Table_S8c_seaice_fisher.tsv",
+  "input_sha256": "3935b5bf773f318e3318bf931d8b3ea3103ab5542a56bb2f3b8589477ddc3ba6",
+  "genus_order": [
+    "Cognaticolwellia",
+    "Colwellia",
+    "Colwellia_A"
+  ],
+  "habitat_order": [
+    "sea-ice-associated",
+    "other"
+  ],
+  "carriage_order": [
+    "present",
+    "absent"
+  ],
+  "observed_counts": [
+    [
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        16
+      ]
+    ],
+    [
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        44
+      ]
+    ],
+    [
+      [
+        9,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "n_genomes": 102,
+  "mantel_haenszel_common_OR": 11.354287790697674,
+  "null_model": "[genus habitat][genus carriage][habitat carriage]",
+  "alternative_model": "saturated [genus habitat carriage]",
+  "method": "iterative proportional fitting; no pseudocount or continuity correction",
+  "expected_counts_under_null": [
+    [
+      [
+        8.633032912049194,
+        1.366967087950807
+      ],
+      [
+        7.3669670879503375,
+        16.633032912049664
+      ]
+    ],
+    [
+      [
+        2.8877924566498807,
+        2.1122075433501193
+      ],
+      [
+        4.112207543350334,
+        42.88779245664967
+      ]
+    ],
+    [
+      [
+        9.479174631300571,
+        1.5208253686994304
+      ],
+      [
+        1.5208253686996986,
+        3.479174631300302
+      ]
+    ]
+  ],
+  "iterations": 29,
+  "maximum_margin_error": 4.725109192804666e-13,
+  "likelihood_ratio_G2": 2.2212679725790676,
+  "df": 2,
+  "P_chi_square_2df": 0.32935009142951627,
+  "interpretation": "No detected heterogeneity; not evidence of equal effects. Exploratory unadjusted asymptotic P value.",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "P_implementation": "For df = 2, the chi-square survival function is exp(-G2/2)."
+}

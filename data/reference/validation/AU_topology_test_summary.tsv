@@ -1,0 +1,13 @@
+family	analysis	n_taxa	alignment_columns	candidate	logL	deltaL	p_KH	p_SH	p_AU	q_BH_species_topology
+cluster_002403	existing	60	299	1	-7925.73436	0.0	0.999	1.0	1.0	
+cluster_002403	existing	60	299	2	-8010.345238	84.611	0.0006	0.0006	4.86e-05	6.48e-05
+cluster_004592	existing	34	938	1	-7760.192618	0.0	1.0	1.0	1.0	
+cluster_004592	existing	34	938	2	-7933.01078	172.82	0.0	0.0	9.64e-55	3.856e-54
+cluster_005148	existing	34	229	1	-1839.551202	0.0	0.999	1.0	1.0	
+cluster_005148	existing	34	229	2	-1936.201379	96.65	0.0007	0.0007	1.15e-09	2.3e-09
+cluster_009616	existing	8	280	1	-1653.69992	0.0	0.797	1.0	0.965	
+cluster_009616	existing	8	280	2	-1654.806677	1.1068	0.203	0.203	0.035	0.035
+cluster_004592	sensitivity	33	938	1	-6591.596098	0.0	1.0	1.0	1.0	
+cluster_004592	sensitivity	33	938	2	-6734.433627	142.84	0.0	0.0	1.68e-07	3.36e-07
+cluster_005148	sensitivity	33	229	1	-1508.007514	0.0	0.999	1.0	1.0	
+cluster_005148	sensitivity	33	229	2	-1596.878278	88.871	0.0008	0.0008	1.05e-05	1.05e-05

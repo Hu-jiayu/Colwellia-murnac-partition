@@ -1,0 +1,10 @@
+# Convenience dependency list, NOT a recovered locked environment.
+numpy
+pandas
+scipy
+matplotlib
+biopython
+openpyxl
+pymupdf
+networkx
+# External tools and R dependencies: see data/manuscript/S3a_Software_versions.tsv.

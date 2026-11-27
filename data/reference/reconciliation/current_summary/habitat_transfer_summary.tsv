@@ -1,0 +1,10 @@
+donor_habitat	recipient_habitat	expected_transfers	edge_records	families
+cold	cold	38197.5	219079	8654
+temperate	temperate	16432.5	88971	7358
+cold	temperate	15137.7	93595	8449
+temperate	cold	14770.0	95097	8538
+ambiguous	cold	6279.6	44647	6819
+cold	ambiguous	5119.2	38129	6707
+ambiguous	temperate	4834.6	32944	6168
+temperate	ambiguous	4293.3	30685	6087
+ambiguous	ambiguous	2466.2	18644	4237

@@ -1,0 +1,74 @@
+{
+  "date_local": "2026-10-19",
+  "environment": "/home/hjy/anaconda3/envs/popcogent",
+  "upstream_repository": "https://github.com/philarevalo/PopCOGenT",
+  "upstream_commit": "7296af9957ac03959b70adf41463ffa1c20dd19a",
+  "upstream_tracked_source_unchanged": true,
+  "mugsy": "1.2.3",
+  "infomap": "0.18.3",
+  "runtime_versions": {
+    "python": "3.6.13",
+    "numpy": "1.11.3",
+    "scipy": "0.18.1",
+    "pandas": "0.19.2",
+    "networkx": "1.11",
+    "statsmodels": "0.8.0",
+    "Bio": "1.68",
+    "joblib": "0.9.4"
+  },
+  "launch_command": "/home/hjy/projects/colwellia_popcogent/bin/popcogent-run",
+  "scope": "Core pairwise gene-flow calculation and population clustering; optional sweep modules not provisioned.",
+  "verification": {
+    "official_run": {
+      "status": "PASS",
+      "genomes": 3,
+      "validated_pairs": 3,
+      "population_assignments": 3,
+      "network_nodes": 3,
+      "network_edges_including_self_loops": 3,
+      "minimum_aligned_bp": 2366270.0,
+      "scope": "Installation and output integrity check; not biological validation.",
+      "resource_records": {
+        "alignment": {
+          "Elapsed (wall clock) time (h:mm:ss or m:ss)": "0:58.52",
+          "Maximum resident set size (kbytes)": "196696",
+          "Exit status": "0"
+        },
+        "clustering": {
+          "Elapsed (wall clock) time (h:mm:ss or m:ss)": "0:01.07",
+          "Maximum resident set size (kbytes)": "100848",
+          "Exit status": "0"
+        }
+      }
+    },
+    "colwellia_run": {
+      "status": "PASS",
+      "genomes": 2,
+      "validated_pairs": 1,
+      "population_assignments": 2,
+      "network_nodes": 2,
+      "network_edges_including_self_loops": 1,
+      "minimum_aligned_bp": 4627523.0,
+      "scope": "Installation and output integrity check; not biological validation.",
+      "resource_records": {
+        "alignment": {
+          "Elapsed (wall clock) time (h:mm:ss or m:ss)": "0:41.11",
+          "Maximum resident set size (kbytes)": "277104",
+          "Exit status": "0"
+        },
+        "clustering": {
+          "Elapsed (wall clock) time (h:mm:ss or m:ss)": "0:01.06",
+          "Maximum resident set size (kbytes)": "100612",
+          "Exit status": "0"
+        }
+      }
+    }
+  },
+  "full_113_genome_analysis_started": false,
+  "wrapper_sha256": {
+    "verify_run.py": "55f768111ba3cdfaec8c399ef57e6a276d9cfaff4551999dc08c3041d8653a07",
+    "seeded_run.py": "a626198b0e3e8a2bff24d4713b2832647ce4e6f71795c8c898adfbd76543816c",
+    "prepare_run.py": "06636962315f4ab8bcd085a9891b08e52393d03938c806aff99fe6abc2a1d23b",
+    "popcogent-run": "74c5021fcfe65af4cc389f380f71ba78e877b132a88399857b823603fd5423ee"
+  }
+}

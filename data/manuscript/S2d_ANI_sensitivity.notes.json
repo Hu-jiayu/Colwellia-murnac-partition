@@ -1,0 +1,6 @@
+[
+  {
+    "row": 11,
+    "text": "Note: BH correction covers eight cphAB sea-ice comparisons: Cognaticolwellia and Colwellia × ANI95 and ANI99 × mixed sea-ice clusters retained (drop_mixed_contrast = FALSE) or excluded (TRUE). Results report the four FALSE rows. These q values are adjusted jointly across the eight rows shown here, separately from the main Fisher tests (S2a) and phylogenetic models (S2b)."
+  }
+]

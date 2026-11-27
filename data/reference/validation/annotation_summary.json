@@ -1,0 +1,86 @@
+{
+  "PF11999_GA_domains": 88,
+  "PF11999_GA_genomes": 26,
+  "PF11999_GA_and_60percent_genes": 75,
+  "PF11999_GA_and_60percent_genomes": 25,
+  "families": {
+    "cluster_003930": 28,
+    "cluster_003874": 22,
+    "cluster_002608": 1,
+    "cluster_000118": 13,
+    "cluster_008238": 4,
+    "cluster_026681": 1,
+    "cluster_004028": 3,
+    "cluster_008052": 1,
+    "cluster_009639": 2
+  },
+  "genus_positive_counts": {
+    "Cognaticolwellia": 12,
+    "Colwellia_A": 11,
+    "Colwellia": 2
+  },
+  "changed_genomes_vs_previous_PF11999_union": 11,
+  "selected_families": [
+    {
+      "family": "cluster_003874",
+      "label": "IBP_selected",
+      "genes": 27,
+      "genomes": 13,
+      "domain_supported_genes": 22,
+      "near_btuCF": 0,
+      "near_cntLM": 0,
+      "near_mobile_keyword": 3,
+      "product_counts": "{\"UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase\": 22, \"hypothetical protein\": 5}"
+    },
+    {
+      "family": "cluster_002403",
+      "label": "BtuD_selected",
+      "genes": 64,
+      "genomes": 62,
+      "domain_supported_genes": 64,
+      "near_btuCF": 4,
+      "near_cntLM": 0,
+      "near_mobile_keyword": 2,
+      "product_counts": "{\"Vitamin B12 import ATP-binding protein BtuD\": 62, \"ABC transporter ATP-binding protein YtrB\": 1, \"Linearmycin resistance ATP-binding protein LnrL\": 1}"
+    },
+    {
+      "family": "cluster_009616",
+      "label": "CntI_selected",
+      "genes": 8,
+      "genomes": 8,
+      "domain_supported_genes": 8,
+      "near_btuCF": 0,
+      "near_cntLM": 0,
+      "near_mobile_keyword": 0,
+      "product_counts": "{\"Pseudopaline exporter CntI\": 8}"
+    },
+    {
+      "family": "cluster_004592",
+      "label": "cphA_selected",
+      "genes": 34,
+      "genomes": 34,
+      "domain_supported_genes": 34,
+      "near_btuCF": 0,
+      "near_cntLM": 0,
+      "near_mobile_keyword": 2,
+      "product_counts": "{\"Cyanophycin synthetase\": 34}"
+    },
+    {
+      "family": "cluster_005148",
+      "label": "cphB_selected",
+      "genes": 34,
+      "genomes": 34,
+      "domain_supported_genes": 34,
+      "near_btuCF": 0,
+      "near_cntLM": 0,
+      "near_mobile_keyword": 2,
+      "product_counts": "{\"Cyanophycinase\": 34}"
+    }
+  ],
+  "limitations": [
+    "No biochemical validation.",
+    "Prokka substrate assignments are hypotheses.",
+    "KO annotations propagated from family representatives.",
+    "No inferred absence of all alternative homologs from a selected family absence."
+  ]
+}

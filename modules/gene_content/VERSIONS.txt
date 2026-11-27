@@ -1,0 +1,16 @@
+Fig2_reproducibility — software versions at pack creation (2026-11-04)
+
+Python          3.12.0
+numpy           2.2.6
+pandas          3.0.5
+matplotlib      3.11.2
+scipy           1.14.0
+biopython       1.88
+pymupdf         1.28.2
+openpyxl        3.1.5
+
+Seeds / permutations
+  plot_fig2_accessory_variance.py : SEED=42, N_PERM=9999 (within-genus for source-after-genus)
+  plot_fig2a_pcoa_nature.py       : SEED=42, N_NULL=999 (histogram display); P floor 0.0001
+
+OS snapshot: macOS (darwin), Arial from /System/Library/Fonts/Supplemental/Arial.ttf

@@ -1,0 +1,13 @@
+donor_genus_scope	recipient_genus_scope	expected_transfers	edge_records	families	transfer_class
+Colwellia	Cognaticolwellia	6052.3	46843	6374	between_genera
+Cognaticolwellia	Colwellia	5998.0	46080	6534	between_genera
+Colwellia_A	Colwellia	4742.1	33033	5474	between_genera
+Colwellia	Colwellia_A	3974.7	29233	5103	between_genera
+Pseudocolwellia	Colwellia	2531.9	18122	4012	between_genera
+Colwellia_A	Cognaticolwellia	2136.8	15648	3992	between_genera
+Colwellia	Pseudocolwellia	2032.9	15082	3492	between_genera
+Cognaticolwellia	Colwellia_A	1990.8	14570	3917	between_genera
+Pseudocolwellia	Cognaticolwellia	1170.5	8795	2744	between_genera
+Cognaticolwellia	Pseudocolwellia	1002.8	7645	2566	between_genera
+Colwellia_A	Pseudocolwellia	427.4	3249	1668	between_genera
+Pseudocolwellia	Colwellia_A	423.7	3331	1671	between_genera

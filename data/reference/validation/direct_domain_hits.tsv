@@ -1,0 +1,934 @@
+gene	protein_length	domain	domain_name	model_length	full_E	full_score	i_E	domain_score	hmm_from	hmm_to	ali_from	ali_to	hmm_coverage	family	genome	genus	prokka_product	GA_pass
+X00014_12840	483	PF11999	Ice_binding	209	1.3e-61	212.4	1.3e-61	212.4	1	209	270	479	1.0	cluster_003930	GCF_003061515	Cognaticolwellia	hypothetical protein	True
+X00020_03705	483	PF11999	Ice_binding	209	3e-61	211.2	3e-61	211.2	1	209	270	479	1.0	cluster_003930	GCA_963977145	Cognaticolwellia	hypothetical protein	True
+X00082_11660	483	PF11999	Ice_binding	209	7.8e-61	209.8	7.8e-61	209.8	1	209	270	479	1.0	cluster_003930	GCA_963974965	Colwellia	hypothetical protein	True
+X00019_05375	485	PF11999	Ice_binding	209	7.8e-61	209.8	7.8e-61	209.8	1	209	272	481	1.0	cluster_003930	GCA_963977045	Cognaticolwellia	hypothetical protein	True
+X00023_20435	485	PF11999	Ice_binding	209	7.8e-61	209.8	7.8e-61	209.8	1	209	272	481	1.0	cluster_003930	GCF_024585285	Cognaticolwellia	hypothetical protein	True
+X00019_05365	809	PF11999	Ice_binding	209	7.1e-59	203.4	7.1e-59	203.4	1	208	596	804	0.9952153110047847	cluster_003930	GCA_963977045	Cognaticolwellia	hypothetical protein	True
+X00023_20445	809	PF11999	Ice_binding	209	7.1e-59	203.4	7.1e-59	203.4	1	208	596	804	0.9952153110047847	cluster_003930	GCF_024585285	Cognaticolwellia	hypothetical protein	True
+X00070_16605	246	PF11999	Ice_binding	209	1e-58	202.9	1.4e-58	202.5	1	209	43	242	1.0	cluster_003930	GCA_047633255	Colwellia	Ice-binding protein	True
+X00049_07485	253	PF11999	Ice_binding	209	2.2e-58	201.9	2.2e-58	201.9	1	209	43	242	1.0	cluster_003930	GCF_014076785	Colwellia_A	Ice-binding protein	True
+X00082_04305	246	PF11999	Ice_binding	209	2.3e-58	201.8	3.5e-58	201.2	1	209	43	242	1.0	cluster_003930	GCA_963974965	Colwellia	Ice-binding protein	True
+X00014_12820	246	PF11999	Ice_binding	209	4.2e-58	200.9	5.5e-58	200.5	1	209	43	242	1.0	cluster_003930	GCF_003061515	Cognaticolwellia	Ice-binding protein	True
+X00082_11630	246	PF11999	Ice_binding	209	5.1e-58	200.6	6.1e-58	200.4	1	209	43	242	1.0	cluster_003930	GCA_963974965	Colwellia	Ice-binding protein	True
+X00039_09655	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_014077405	Colwellia_A	Ice-binding protein	True
+X00040_17380	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_014077345	Colwellia_A	Ice-binding protein	True
+X00041_13180	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_014077325	Colwellia_A	Ice-binding protein	True
+X00042_14815	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_014077275	Colwellia_A	Ice-binding protein	True
+X00043_16175	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_014077245	Colwellia_A	Ice-binding protein	True
+X00044_16725	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_014077195	Colwellia_A	Ice-binding protein	True
+X00050_14005	253	PF11999	Ice_binding	209	5.3e-58	200.6	5.3e-58	200.6	1	209	43	242	1.0	cluster_003930	GCF_001767295	Colwellia_A	Ice-binding protein	True
+X00038_14410	253	PF11999	Ice_binding	209	6.7e-58	200.2	6.7e-58	200.2	1	209	43	242	1.0	cluster_003930	GCF_014077545	Colwellia_A	Ice-binding protein	True
+X00035_05650	254	PF11999	Ice_binding	209	8.3e-58	199.9	8.3e-58	199.9	1	209	43	242	1.0	cluster_003930	GCF_007954305	Colwellia_A	Ice-binding protein	True
+X00024_01500	1163	PF11999	Ice_binding	209	1.7e-57	198.9	8.2e-30	108.5	3	203	43	222	0.9617224880382775	cluster_000118	GCF_014077185	Cognaticolwellia	hypothetical protein	True
+X00024_01500	1163	PF11999	Ice_binding	209	1.7e-57	198.9	1.3e-28	104.6	4	208	266	452	0.9808612440191388	cluster_000118	GCF_014077185	Cognaticolwellia	hypothetical protein	True
+X00020_03685	246	PF11999	Ice_binding	209	3.1e-57	198.1	4.6e-57	197.5	1	209	43	242	1.0	cluster_003930	GCA_963977145	Cognaticolwellia	Ice-binding protein	True
+X00021_08195	247	PF11999	Ice_binding	209	8.1e-57	196.7	1.1e-56	196.3	1	209	44	243	1.0	cluster_003930	GCF_014077505	Cognaticolwellia	Ice-binding protein	True
+X00020_03700	800	PF11999	Ice_binding	209	2e-55	192.2	2e-55	192.2	1	209	578	797	1.0	cluster_004028	GCA_963977145	Cognaticolwellia	Ice-binding protein 1	True
+X00028_03880	254	PF11999	Ice_binding	209	2.7e-54	188.5	3.9e-54	187.9	1	209	48	245	1.0	cluster_003930	GCF_014077005	Cognaticolwellia	Ice-binding protein	True
+X00027_03505	254	PF11999	Ice_binding	209	5.6e-54	187.4	8e-54	186.9	1	209	48	245	1.0	cluster_003930	GCF_014077065	Cognaticolwellia	Ice-binding protein	True
+X00014_12835	800	PF11999	Ice_binding	209	6.7e-54	187.2	6.7e-54	187.2	1	209	578	797	1.0	cluster_004028	GCF_003061515	Cognaticolwellia	Ice-binding protein 1	True
+X00022_03110	254	PF11999	Ice_binding	209	7.1e-54	187.1	9.9e-54	186.6	1	209	48	245	1.0	cluster_003930	GCF_007954265	Cognaticolwellia	Ice-binding protein	True
+X00026_12860	254	PF11999	Ice_binding	209	7.3e-54	187.0	1e-53	186.5	1	209	48	245	1.0	cluster_003930	GCF_014077085	Cognaticolwellia	Ice-binding protein	True
+X00082_11655	800	PF11999	Ice_binding	209	1e-52	183.3	1e-52	183.3	1	209	578	797	1.0	cluster_004028	GCA_963974965	Colwellia	Ice-binding protein 1	True
+X00082_08305	293	PF11999	Ice_binding	209	8.9e-46	160.6	1.1e-45	160.4	1	207	38	235	0.9904306220095693	cluster_003930	GCA_963974965	Colwellia	hypothetical protein	True
+X00070_09135	480	PF11999	Ice_binding	209	5.7e-25	92.7	2e-24	90.9	7	204	67	275	0.9473684210526315	cluster_008052	GCA_047633255	Colwellia	hypothetical protein	True
+X00029_15590	414	PF11999	Ice_binding	209	7.6e-23	85.7	7.6e-23	85.7	15	190	160	330	0.8421052631578947	cluster_008238	GCF_014076985	Cognaticolwellia	hypothetical protein	True
+X00070_04150	285	PF11999	Ice_binding	209	2.3e-21	80.9	4.3e-20	76.7	3	202	39	237	0.9569377990430622	cluster_008238	GCA_047633255	Colwellia	hypothetical protein	True
+X00048_06825	354	PF11999	Ice_binding	209	7.9e-21	79.1	7.9e-21	79.1	21	204	114	308	0.8803827751196173	cluster_008238	GCF_014076845	Colwellia_A	hypothetical protein	True
+X00070_17965	557	PF11999	Ice_binding	209	1.5e-19	75.0	4.3e-19	73.4	22	192	136	304	0.8181818181818182	cluster_009639	GCA_047633255	Colwellia	hypothetical protein	True
+X00042_01315	383	PF11999	Ice_binding	209	2.6e-19	74.2	7e-17	66.2	43	208	173	350	0.7942583732057417	cluster_003874	GCF_014077275	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00070_18985	404	PF11999	Ice_binding	209	9e-19	72.4	7.6e-15	59.6	8	203	103	283	0.937799043062201	cluster_026681	GCA_047633255	Colwellia	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00038_02990	383	PF11999	Ice_binding	209	6.8e-18	69.5	1.8e-16	64.9	41	208	169	350	0.8038277511961722	cluster_003874	GCF_014077545	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00041_20080	383	PF11999	Ice_binding	209	6.8e-18	69.5	1.8e-16	64.9	41	208	169	350	0.8038277511961722	cluster_003874	GCF_014077325	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00050_05280	382	PF11999	Ice_binding	209	1e-17	69.0	2.9e-16	64.2	45	208	173	349	0.784688995215311	cluster_003874	GCF_001767295	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00040_19330	383	PF11999	Ice_binding	209	1.8e-17	68.1	5e-16	63.5	41	208	169	350	0.8038277511961722	cluster_003874	GCF_014077345	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00035_08980	382	PF11999	Ice_binding	209	1.9e-17	68.1	1.2e-15	62.2	44	206	173	347	0.7799043062200957	cluster_003874	GCF_007954305	Colwellia_A	hypothetical protein	True
+X00039_03680	383	PF11999	Ice_binding	209	7.3e-17	66.2	2.6e-16	64.4	41	208	169	350	0.8038277511961722	cluster_003874	GCF_014077405	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00044_02995	383	PF11999	Ice_binding	209	8.9e-17	65.9	4.8e-16	63.5	41	208	169	350	0.8038277511961722	cluster_003874	GCF_014077195	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00043_02345	383	PF11999	Ice_binding	209	1.2e-16	65.5	6.6e-16	63.1	41	208	169	350	0.8038277511961722	cluster_003874	GCF_014077245	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00048_04255	397	PF11999	Ice_binding	209	2.8e-16	64.3	1.7e-10	45.3	22	192	147	333	0.8181818181818182	cluster_003874	GCF_014076845	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00025_07765	377	PF11999	Ice_binding	209	1.9e-15	61.5	1.9e-15	61.5	38	208	149	334	0.8181818181818182	cluster_008238	GCF_014077095	Cognaticolwellia	hypothetical protein	True
+X00042_05740	1088	PF11999	Ice_binding	209	5.9e-15	59.9	3.8e-11	47.5	94	192	260	365	0.47368421052631576	cluster_002608	GCF_014077275	Colwellia_A	hypothetical protein	True
+X00049_09365	1088	PF11999	Ice_binding	209	3e-13	54.4	3.6e-10	44.3	94	192	260	365	0.47368421052631576	cluster_002608	GCF_014076785	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00070_09485	402	PF11999	Ice_binding	209	1.2e-12	52.4	2.2e-10	45.0	48	192	181	333	0.69377990430622	cluster_003874	GCA_047633255	Colwellia	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00038_02995	411	PF11999	Ice_binding	209	1.4e-12	52.2	7e-08	36.8	2	192	157	341	0.9138755980861244	cluster_003874	GCF_014077545	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00041_20085	411	PF11999	Ice_binding	209	1.4e-12	52.2	7e-08	36.8	2	192	157	341	0.9138755980861244	cluster_003874	GCF_014077325	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00042_01320	403	PF11999	Ice_binding	209	2.2e-12	51.6	9.1e-08	36.5	1	192	148	333	0.9186602870813397	cluster_003874	GCF_014077275	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00039_03685	411	PF11999	Ice_binding	209	2.9e-12	51.2	1.3e-07	35.9	2	192	157	341	0.9138755980861244	cluster_003874	GCF_014077405	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00040_19335	411	PF11999	Ice_binding	209	2.9e-12	51.2	1.3e-07	35.9	2	192	157	341	0.9138755980861244	cluster_003874	GCF_014077345	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00043_02350	411	PF11999	Ice_binding	209	2.9e-12	51.2	1.3e-07	35.9	2	192	157	341	0.9138755980861244	cluster_003874	GCF_014077245	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00044_02990	411	PF11999	Ice_binding	209	2.9e-12	51.2	1.3e-07	35.9	2	192	157	341	0.9138755980861244	cluster_003874	GCF_014077195	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00050_05285	411	PF11999	Ice_binding	209	1e-11	49.4	1.4e-07	35.9	2	192	157	341	0.9138755980861244	cluster_003874	GCF_001767295	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00035_11615	417	PF11999	Ice_binding	209	1.3e-11	49.0	1.5e-08	39.0	1	192	156	341	0.9186602870813397	cluster_003874	GCF_007954305	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00035_05990	418	PF11999	Ice_binding	209	2.6e-11	48.0	1.4e-07	35.9	26	192	174	348	0.7990430622009569	cluster_003874	GCF_007954305	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00036_08420	1087	PF11999	Ice_binding	209	3.2e-11	47.7	6.8e-11	46.7	95	192	260	364	0.4688995215311005	cluster_002608	GCA_036960545	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00039_18855	1088	PF11999	Ice_binding	209	4.3e-11	47.3	1.3e-10	45.8	95	192	261	365	0.4688995215311005	cluster_002608	GCF_014077405	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00041_07565	1088	PF11999	Ice_binding	209	4.3e-11	47.3	1.3e-10	45.8	95	192	261	365	0.4688995215311005	cluster_002608	GCF_014077325	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00044_00920	1088	PF11999	Ice_binding	209	4.3e-11	47.3	1.3e-10	45.8	95	192	261	365	0.4688995215311005	cluster_002608	GCF_014077195	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00040_10430	1088	PF11999	Ice_binding	209	1.1e-10	46.0	1.4e-10	45.7	95	192	261	365	0.4688995215311005	cluster_002608	GCF_014077345	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00070_02345	1088	PF11999	Ice_binding	209	1.3e-10	45.8	1.3e-08	39.2	2	192	181	365	0.9138755980861244	cluster_002608	GCA_047633255	Colwellia	hypothetical protein	True
+X00070_04140	203	PF11999	Ice_binding	209	1.4e-10	45.7	1.9e-10	45.2	40	205	23	195	0.7942583732057417	cluster_009639	GCA_047633255	Colwellia	hypothetical protein	True
+X00043_00060	1088	PF11999	Ice_binding	209	1.5e-10	45.6	1.7e-10	45.4	95	192	261	365	0.4688995215311005	cluster_002608	GCF_014077245	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00029_08170	380	PF11999	Ice_binding	209	2e-10	45.2	2e-10	45.2	95	192	210	314	0.4688995215311005	cluster_003874	GCF_014076985	Cognaticolwellia	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00050_20015	1088	PF11999	Ice_binding	209	2.4e-10	44.9	2.9e-10	44.6	95	192	261	365	0.4688995215311005	cluster_002608	GCF_001767295	Colwellia_A	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase	True
+X00049_09455	112	PF11999	Ice_binding	209	8.2e-10	43.1	9e-10	43.0	95	165	22	92	0.3397129186602871	cluster_003874	GCF_014076785	Colwellia_A	hypothetical protein	True
+X00070_17715	119	PF11999	Ice_binding	209	7.4e-09	40.0	8.6e-09	39.8	108	203	4	111	0.45933014354066987	cluster_009639	GCA_047633255	Colwellia	hypothetical protein	True
+X00022_10955	1095	PF11999	Ice_binding	209	1.2e-07	36.1	1.2e-07	36.1	22	206	199	387	0.8851674641148325	cluster_000118	GCF_007954265	Cognaticolwellia	hypothetical protein	True
+X00035_05985	1676	PF11999	Ice_binding	209	4e-07	34.4	4e-07	34.4	49	208	248	415	0.7655502392344498	cluster_000118	GCF_007954305	Colwellia_A	hypothetical protein	True
+X00028_08815	1551	PF11999	Ice_binding	209	7.6e-07	33.5	7.6e-07	33.5	44	206	218	387	0.7799043062200957	cluster_000118	GCF_014077005	Cognaticolwellia	hypothetical protein	True
+X00027_05760	1554	PF11999	Ice_binding	209	1.1e-06	32.9	5.9e-06	30.5	38	206	212	387	0.8086124401913876	cluster_000118	GCF_014077065	Cognaticolwellia	hypothetical protein	True
+X00039_10065	1502	PF11999	Ice_binding	209	1.7e-06	32.4	1.7e-06	32.4	45	208	178	345	0.784688995215311	cluster_000118	GCF_014077405	Colwellia_A	hypothetical protein	True
+X00041_09390	1502	PF11999	Ice_binding	209	1.7e-06	32.4	1.7e-06	32.4	45	208	178	345	0.784688995215311	cluster_000118	GCF_014077325	Colwellia_A	hypothetical protein	True
+X00044_05730	1502	PF11999	Ice_binding	209	1.7e-06	32.4	1.7e-06	32.4	45	208	178	345	0.784688995215311	cluster_000118	GCF_014077195	Colwellia_A	hypothetical protein	True
+X00049_01400	156	PF11999	Ice_binding	209	2.1e-06	32.0	6.7e-06	30.4	1	154	13	153	0.7368421052631579	cluster_003874	GCF_014076785	Colwellia_A	hypothetical protein	True
+X00024_18905	1106	PF11999	Ice_binding	209	3.1e-06	31.4	3.1e-06	31.4	42	206	220	387	0.7894736842105263	cluster_000118	GCF_014077185	Cognaticolwellia	hypothetical protein	True
+X00026_17640	1546	PF11999	Ice_binding	209	3.5e-06	31.3	6.1e-06	30.5	48	206	221	387	0.7607655502392344	cluster_000118	GCF_014077085	Cognaticolwellia	hypothetical protein	True
+X00050_14300	1500	PF11999	Ice_binding	209	4.6e-06	30.9	4.6e-06	30.9	49	208	181	345	0.7655502392344498	cluster_000118	GCF_001767295	Colwellia_A	hypothetical protein	True
+X00025_09625	1119	PF11999	Ice_binding	209	1.4e-05	29.3	1.4e-05	29.3	38	206	212	387	0.8086124401913876	cluster_000118	GCF_014077095	Cognaticolwellia	hypothetical protein	True
+X00029_13320	1106	PF11999	Ice_binding	209	1.8e-05	28.9	1.8e-05	28.9	28	206	202	387	0.8564593301435407	cluster_000118	GCF_014076985	Cognaticolwellia	hypothetical protein	True
+X00056_12155	359	PF00005	ABC_tran	137	5e-39	131.7	2.4e-38	129.5	1	136	20	164	0.9927007299270073	cluster_000129	GCF_006439335	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00104_13510	374	PF00005	ABC_tran	137	8.1e-39	131.0	9.2e-38	127.6	1	136	20	164	0.9927007299270073	cluster_000129	GCF_001957175	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00055_15350	386	PF00005	ABC_tran	137	9.9e-39	130.8	1.8e-38	129.9	2	136	32	181	0.9854014598540146	cluster_000129	GCF_002843355	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_09255	372	PF00005	ABC_tran	137	1.5e-38	130.2	2.5e-38	129.5	2	136	33	176	0.9854014598540146	cluster_000129	GCF_002836775	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00098_13160	362	PF00005	ABC_tran	137	3.5e-38	129.0	5.9e-38	128.3	1	136	20	164	0.9927007299270073	cluster_000129	GCA_042091395	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00015_08490	368	PF00005	ABC_tran	137	1.3e-37	127.1	5.8e-37	125.1	1	136	20	168	0.9927007299270073	cluster_000129	GCA_913058395	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00006_08725	368	PF00005	ABC_tran	137	1.5e-37	126.9	6.1e-37	125.0	1	136	20	168	0.9927007299270073	cluster_000129	GCF_002104475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00054_20455	375	PF00005	ABC_tran	137	1.6e-37	126.8	2.8e-37	126.1	2	136	33	181	0.9854014598540146	cluster_000129	GCF_007954275	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00007_00900	369	PF00005	ABC_tran	137	2.2e-37	126.4	8.9e-37	124.4	1	136	20	168	0.9927007299270073	cluster_000129	GCA_051302675	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00008_14320	369	PF00005	ABC_tran	137	2.2e-37	126.4	8.9e-37	124.4	1	136	20	168	0.9927007299270073	cluster_000129	GCA_036960245	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00009_01200	369	PF00005	ABC_tran	137	2.2e-37	126.4	8.9e-37	124.4	1	136	20	168	0.9927007299270073	cluster_000129	GCA_913060935	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00010_02430	369	PF00005	ABC_tran	137	2.2e-37	126.4	8.9e-37	124.4	1	136	20	168	0.9927007299270073	cluster_000129	GCF_002104515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00030_10105	367	PF00005	ABC_tran	137	2.5e-37	126.2	5.8e-37	125.1	1	136	20	168	0.9927007299270073	cluster_000129	GCA_049614565	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00102_03900	289	PF00005	ABC_tran	137	3.2e-37	125.9	4.7e-37	125.3	1	136	65	212	0.9927007299270073	cluster_000007	GCA_003521815	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00005_14850	370	PF00005	ABC_tran	137	4e-37	125.6	7.2e-37	124.8	1	136	20	167	0.9927007299270073	cluster_000129	GCF_002104455	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00019_06945	366	PF00005	ABC_tran	137	4.6e-37	125.4	8.2e-37	124.6	1	136	20	167	0.9927007299270073	cluster_000129	GCA_963977045	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00023_13810	366	PF00005	ABC_tran	137	4.6e-37	125.4	8.2e-37	124.6	1	136	20	167	0.9927007299270073	cluster_000129	GCF_024585285	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00075_06035	381	PF00005	ABC_tran	137	5.7e-37	125.1	9.3e-37	124.4	2	136	37	185	0.9854014598540146	cluster_000129	GCA_913049915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00108_08825	364	PF00005	ABC_tran	137	8.1e-37	124.6	2.4e-36	123.0	1	136	20	164	0.9927007299270073	cluster_000129	GCA_947500805	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00109_19085	374	PF00005	ABC_tran	137	8.4e-37	124.5	2.7e-36	122.9	1	136	20	164	0.9927007299270073	cluster_000129	GCF_049932575	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00091_05200	354	PF00005	ABC_tran	137	8.7e-37	124.5	2.8e-36	122.9	1	136	20	164	0.9927007299270073	cluster_000129	GCA_030754235	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00016_11190	369	PF00005	ABC_tran	137	9.5e-37	124.3	3.8e-36	122.4	1	136	20	168	0.9927007299270073	cluster_000129	GCA_913061445	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00018_08380	369	PF00005	ABC_tran	137	1e-36	124.3	4.2e-36	122.3	1	136	20	168	0.9927007299270073	cluster_000129	GCA_963974095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00014_16655	369	PF00005	ABC_tran	137	1e-36	124.2	3.8e-36	122.4	1	136	20	168	0.9927007299270073	cluster_000129	GCF_003061515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00012_10335	369	PF00005	ABC_tran	137	1.1e-36	124.2	4.6e-36	122.1	1	136	20	168	0.9927007299270073	cluster_000129	GCF_014077595	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00105_17165	364	PF00005	ABC_tran	137	1.3e-36	123.9	4e-36	122.3	1	136	20	164	0.9927007299270073	cluster_000129	GCF_038900155	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00110_00955	374	PF00005	ABC_tran	137	1.4e-36	123.8	4.8e-36	122.1	1	136	20	164	0.9927007299270073	cluster_000129	GCF_049933045	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00017_11040	362	PF00005	ABC_tran	137	1.4e-36	123.8	2.3e-36	123.1	1	136	20	167	0.9927007299270073	cluster_000129	GCA_913061475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00020_13785	365	PF00005	ABC_tran	137	1.4e-36	123.8	2.4e-36	123.1	1	136	20	168	0.9927007299270073	cluster_000129	GCA_963977145	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00112_00930	364	PF00005	ABC_tran	137	2.2e-36	123.1	6.7e-36	121.6	1	136	20	164	0.9927007299270073	cluster_000129	GCF_052061675	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00033_11540	367	PF00005	ABC_tran	137	2.3e-36	123.1	3.6e-36	122.5	1	136	20	167	0.9927007299270073	cluster_000129	GCA_041613215	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_12540	379	PF00005	ABC_tran	137	2.3e-36	123.1	4.7e-36	122.1	1	136	22	179	0.9927007299270073	cluster_000129	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00032_03470	368	PF00005	ABC_tran	137	2.4e-36	123.1	5.7e-36	121.8	1	136	20	167	0.9927007299270073	cluster_000129	GCA_041616855	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_18660	388	PF00005	ABC_tran	137	3.2e-36	122.6	6.3e-36	121.7	1	136	20	168	0.9927007299270073	cluster_000129	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00084_12605	273	PF00005	ABC_tran	137	4.3e-36	122.2	5.9e-36	121.8	1	136	50	197	0.9927007299270073	cluster_000007	GCA_965261045	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00106_08400	364	PF00005	ABC_tran	137	4.8e-36	122.1	1.4e-35	120.5	1	136	20	164	0.9927007299270073	cluster_000129	GCA_947488735	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00099_00920	357	PF00005	ABC_tran	137	6.2e-36	121.7	1.5e-35	120.5	1	136	20	164	0.9927007299270073	cluster_000129	GCF_003545765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00027_08540	269	PF00005	ABC_tran	137	7e-36	121.5	1.3e-35	120.7	1	137	19	163	1.0	cluster_000128	GCF_014077065	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00002_10830	366	PF00005	ABC_tran	137	7.3e-36	121.5	1.3e-35	120.7	1	136	20	167	0.9927007299270073	cluster_000129	GCA_965199085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00001_00520	366	PF00005	ABC_tran	137	7.3e-36	121.5	1.3e-35	120.7	1	136	20	167	0.9927007299270073	cluster_000129	GCA_963974895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00003_00945	366	PF00005	ABC_tran	137	7.4e-36	121.5	1.3e-35	120.7	1	136	20	167	0.9927007299270073	cluster_000129	GCF_002104435	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00028_00810	294	PF00005	ABC_tran	137	7.8e-36	121.4	1.7e-35	120.3	1	137	19	163	1.0	cluster_000128	GCF_014077005	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00024_02435	279	PF00005	ABC_tran	137	1.3e-35	120.7	2.6e-35	119.7	1	137	19	163	1.0	cluster_000128	GCF_014077185	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00029_15785	290	PF00005	ABC_tran	137	1.3e-35	120.7	2.9e-35	119.5	1	137	19	163	1.0	cluster_000128	GCF_014076985	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00086_06400	366	PF00005	ABC_tran	137	1.5e-35	120.5	3e-35	119.5	1	136	22	173	0.9927007299270073	cluster_000129	GCF_030547295	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00092_05230	366	PF00005	ABC_tran	137	1.5e-35	120.5	3e-35	119.5	1	136	22	173	0.9927007299270073	cluster_000129	GCF_030547125	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00093_08265	366	PF00005	ABC_tran	137	1.5e-35	120.5	3e-35	119.5	1	136	22	173	0.9927007299270073	cluster_000129	GCF_030547765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00025_00820	275	PF00005	ABC_tran	137	1.6e-35	120.4	3.1e-35	119.4	1	137	19	163	1.0	cluster_000128	GCF_014077095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00026_01000	269	PF00005	ABC_tran	137	1.8e-35	120.2	3.4e-35	119.3	2	137	20	163	0.9927007299270073	cluster_000128	GCF_014077085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00015_09990	385	PF00005	ABC_tran	137	1.8e-35	120.2	3.4e-35	119.3	6	136	33	172	0.9562043795620438	cluster_000224	GCA_913058395	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00003_14400	401	PF00005	ABC_tran	137	2.2e-35	119.9	4.4e-35	118.9	5	136	48	188	0.9635036496350365	cluster_000224	GCF_002104435	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00069_12350	366	PF00005	ABC_tran	137	3.2e-35	119.4	1.3e-34	117.5	1	136	22	173	0.9927007299270073	cluster_000129	GCF_009832865	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00001_12800	401	PF00005	ABC_tran	137	4.4e-35	119.0	9.1e-35	117.9	7	136	50	188	0.948905109489051	cluster_000224	GCA_963974895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00022_02510	280	PF00005	ABC_tran	137	4.7e-35	118.9	9.8e-35	117.8	1	137	19	163	1.0	cluster_000128	GCF_007954265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00083_12430	366	PF00005	ABC_tran	137	4.8e-35	118.8	1.9e-34	116.9	1	136	22	173	0.9927007299270073	cluster_000129	GCA_964022375	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00002_09005	401	PF00005	ABC_tran	137	5.2e-35	118.7	1e-34	117.8	7	136	50	188	0.948905109489051	cluster_000224	GCA_965199085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00004_11870	414	PF00005	ABC_tran	137	5.4e-35	118.7	1.2e-34	117.5	6	136	54	193	0.9562043795620438	cluster_000224	GCF_002076895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00055_07600	280	PF00005	ABC_tran	137	6.8e-35	118.3	1.3e-34	117.5	1	137	57	204	1.0	cluster_000007	GCF_002843355	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00055_10980	267	PF00005	ABC_tran	137	8.5e-35	118.0	1.2e-34	117.5	1	136	19	168	0.9927007299270073	cluster_001261	GCF_002843355	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00082_07510	661	PF00005	ABC_tran	137	9.7e-35	117.9	1.9e-34	116.9	1	137	28	177	1.0	cluster_001072	GCA_963974965	Colwellia	Vitamin B12 import system permease protein BtuC	True
+X00031_08795	298	PF00005	ABC_tran	137	1.1e-34	117.7	3.4e-34	116.1	1	136	83	231	0.9927007299270073	cluster_000007	GCA_049642265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00032_11735	253	PF00005	ABC_tran	137	1.1e-34	117.7	1.8e-34	117.0	1	136	11	157	0.9927007299270073	cluster_000007	GCA_041616855	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00090_03800	267	PF00005	ABC_tran	137	1.3e-34	117.5	1.8e-34	117.0	1	136	19	168	0.9927007299270073	cluster_001261	GCF_018860585	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00016_02150	257	PF00005	ABC_tran	137	1.4e-34	117.4	2.3e-34	116.6	1	136	28	174	0.9927007299270073	cluster_000007	GCA_913061445	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00014_06140	257	PF00005	ABC_tran	137	1.4e-34	117.4	2.3e-34	116.6	1	136	28	174	0.9927007299270073	cluster_000007	GCF_003061515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00012_13650	257	PF00005	ABC_tran	137	1.4e-34	117.4	2.3e-34	116.6	1	136	28	174	0.9927007299270073	cluster_000007	GCF_014077595	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00018_06410	257	PF00005	ABC_tran	137	1.4e-34	117.4	2.3e-34	116.6	1	136	28	174	0.9927007299270073	cluster_000007	GCA_963974095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00062_05800	263	PF00005	ABC_tran	137	1.5e-34	117.3	2.4e-34	116.5	2	136	45	185	0.9854014598540146	cluster_000007	GCF_002836245	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00061_11565	263	PF00005	ABC_tran	137	1.5e-34	117.2	2.4e-34	116.5	2	136	45	185	0.9854014598540146	cluster_000007	GCF_000012325	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00030_06760	261	PF00005	ABC_tran	137	1.7e-34	117.1	3e-34	116.2	1	136	28	174	0.9927007299270073	cluster_000007	GCA_049614565	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00035_07950	381	PF00005	ABC_tran	137	1.7e-34	117.0	3.3e-34	116.1	1	136	22	179	0.9927007299270073	cluster_000129	GCF_007954305	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_06750	591	PF00005	ABC_tran	137	2e-34	116.9	4.4e-34	115.7	2	137	378	527	0.9927007299270073	cluster_000367	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00019_12435	401	PF00005	ABC_tran	137	2e-34	116.8	4.2e-34	115.8	7	136	50	188	0.948905109489051	cluster_000224	GCA_963977045	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00023_16260	401	PF00005	ABC_tran	137	2e-34	116.8	4.2e-34	115.8	7	136	50	188	0.948905109489051	cluster_000224	GCF_024585285	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00074_14340	260	PF00005	ABC_tran	137	2.2e-34	116.7	3.6e-34	116.0	2	136	40	180	0.9854014598540146	cluster_000007	GCA_029938115	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00037_12230	381	PF00005	ABC_tran	137	2.3e-34	116.6	3.7e-34	116.0	1	136	22	179	0.9927007299270073	cluster_000129	GCF_014076955	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00036_13335	381	PF00005	ABC_tran	137	2.3e-34	116.6	3.7e-34	116.0	1	136	22	179	0.9927007299270073	cluster_000129	GCA_036960545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_07980	249	PF00005	ABC_tran	137	2.5e-34	116.5	4.7e-34	115.6	1	136	11	157	0.9927007299270073	cluster_000007	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00065_05760	258	PF00005	ABC_tran	137	2.6e-34	116.5	4.1e-34	115.8	2	136	40	180	0.9854014598540146	cluster_000007	GCF_000764225	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00031_02010	423	PF00005	ABC_tran	137	3e-34	116.2	7.9e-34	114.9	4	136	69	210	0.9708029197080292	cluster_000224	GCA_049642265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00007_09240	261	PF00005	ABC_tran	137	3.1e-34	116.2	5.2e-34	115.5	1	136	28	174	0.9927007299270073	cluster_000007	GCA_051302675	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00008_11090	261	PF00005	ABC_tran	137	3.1e-34	116.2	5.2e-34	115.5	1	136	28	174	0.9927007299270073	cluster_000007	GCA_036960245	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00009_18030	261	PF00005	ABC_tran	137	3.1e-34	116.2	5.2e-34	115.5	1	136	28	174	0.9927007299270073	cluster_000007	GCA_913060935	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00010_17085	261	PF00005	ABC_tran	137	3.1e-34	116.2	5.2e-34	115.5	1	136	28	174	0.9927007299270073	cluster_000007	GCF_002104515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00021_07225	266	PF00005	ABC_tran	137	3.2e-34	116.2	6.3e-34	115.2	1	136	28	174	0.9927007299270073	cluster_000007	GCF_014077505	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00046_20135	277	PF00005	ABC_tran	137	3.7e-34	116.0	6e-34	115.3	1	136	61	207	0.9927007299270073	cluster_000007	GCA_013215385	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00026_01960	284	PF00005	ABC_tran	137	3.9e-34	115.9	5.9e-34	115.3	1	136	69	217	0.9927007299270073	cluster_000007	GCF_014077085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00006_10955	382	PF00005	ABC_tran	137	4.3e-34	115.8	7.9e-34	114.9	4	136	31	172	0.9708029197080292	cluster_000224	GCF_002104475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00034_12420	410	PF00005	ABC_tran	137	4.6e-34	115.7	9.5e-34	114.6	6	136	54	193	0.9562043795620438	cluster_000224	GCF_002077175	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00024_13395	280	PF00005	ABC_tran	137	5.2e-34	115.5	7.8e-34	114.9	1	136	65	213	0.9927007299270073	cluster_000007	GCF_014077185	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00007_16380	280	PF00005	ABC_tran	137	5.2e-34	115.5	1.1e-33	114.5	1	136	65	213	0.9927007299270073	cluster_000007	GCA_051302675	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00009_15525	280	PF00005	ABC_tran	137	5.2e-34	115.5	1.1e-33	114.5	1	136	65	213	0.9927007299270073	cluster_000007	GCA_913060935	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00010_05000	280	PF00005	ABC_tran	137	5.2e-34	115.5	1.1e-33	114.5	1	136	65	213	0.9927007299270073	cluster_000007	GCF_002104515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00111_17135	366	PF00005	ABC_tran	137	5.3e-34	115.4	9.5e-34	114.6	4	136	19	160	0.9708029197080292	cluster_000224	GCA_020630795	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00020_08140	400	PF00005	ABC_tran	137	5.4e-34	115.4	1.2e-33	114.3	7	136	49	187	0.948905109489051	cluster_000224	GCA_963977145	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00100_01705	368	PF00005	ABC_tran	137	5.8e-34	115.3	1.3e-33	114.2	1	136	20	180	0.9927007299270073	cluster_000129	GCA_051531915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00074_04540	334	PF00005	ABC_tran	137	5.9e-34	115.3	1.1e-33	114.4	1	136	21	165	0.9927007299270073	cluster_000129	GCA_029938115	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00001_07250	280	PF00005	ABC_tran	137	6.1e-34	115.3	1.3e-33	114.2	1	136	58	206	0.9927007299270073	cluster_000007	GCA_963974895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00002_19110	280	PF00005	ABC_tran	137	6.1e-34	115.3	1.3e-33	114.2	1	136	58	206	0.9927007299270073	cluster_000007	GCA_965199085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00022_05210	409	PF00005	ABC_tran	137	6.2e-34	115.2	1.6e-33	113.9	7	136	52	190	0.948905109489051	cluster_000224	GCF_007954265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00027_01045	284	PF00005	ABC_tran	137	6.5e-34	115.2	9.7e-34	114.6	1	136	69	217	0.9927007299270073	cluster_000007	GCF_014077065	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_09590	265	PF00005	ABC_tran	137	6.7e-34	115.1	1.4e-33	114.1	2	137	20	163	0.9927007299270073	cluster_000128	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00025_08800	276	PF00005	ABC_tran	137	7e-34	115.1	1.1e-33	114.5	1	136	61	209	0.9927007299270073	cluster_000007	GCF_014077095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00022_16995	276	PF00005	ABC_tran	137	8.9e-34	114.7	1.3e-33	114.2	1	136	61	209	0.9927007299270073	cluster_000007	GCF_007954265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_04075	423	PF00005	ABC_tran	137	1e-33	114.5	2.7e-33	113.2	11	136	76	210	0.9197080291970803	cluster_000224	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00029_09405	284	PF00005	ABC_tran	137	1e-33	114.5	1.6e-33	113.9	1	136	69	217	0.9927007299270073	cluster_000007	GCF_014076985	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00007_15250	393	PF00005	ABC_tran	137	1.1e-33	114.5	2e-33	113.6	7	136	38	176	0.948905109489051	cluster_000224	GCA_051302675	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00009_02525	393	PF00005	ABC_tran	137	1.1e-33	114.5	2e-33	113.6	7	136	38	176	0.948905109489051	cluster_000224	GCA_913060935	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00010_04055	393	PF00005	ABC_tran	137	1.1e-33	114.5	2e-33	113.6	7	136	38	176	0.948905109489051	cluster_000224	GCF_002104515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00032_08830	403	PF00005	ABC_tran	137	1.1e-33	114.4	2.3e-33	113.4	5	136	50	190	0.9635036496350365	cluster_000224	GCA_041616855	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00008_12830	393	PF00005	ABC_tran	137	1.1e-33	114.4	2e-33	113.6	7	136	38	176	0.948905109489051	cluster_000224	GCA_036960245	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00078_17745	263	PF00005	ABC_tran	137	1.1e-33	114.4	2.1e-33	113.5	2	136	45	185	0.9854014598540146	cluster_000007	GCA_913058405	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00059_22280	319	PF00005	ABC_tran	137	1.3e-33	114.2	2.4e-33	113.3	3	137	32	174	0.9854014598540146	cluster_000153	GCF_000378625	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00054_01200	261	PF00005	ABC_tran	137	1.4e-33	114.1	2.6e-33	113.2	2	136	35	175	0.9854014598540146	cluster_000007	GCF_007954275	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00028_08655	284	PF00005	ABC_tran	137	1.4e-33	114.1	2.1e-33	113.5	1	136	69	217	0.9927007299270073	cluster_000007	GCF_014077005	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00016_14875	393	PF00005	ABC_tran	137	1.5e-33	114.0	2.7e-33	113.2	6	136	37	176	0.9562043795620438	cluster_000224	GCA_913061445	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00018_12905	393	PF00005	ABC_tran	137	1.5e-33	114.0	2.7e-33	113.2	6	136	37	176	0.9562043795620438	cluster_000224	GCA_963974095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00012_11950	393	PF00005	ABC_tran	137	1.5e-33	114.0	2.7e-33	113.2	6	136	37	176	0.9562043795620438	cluster_000224	GCF_014077595	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00014_15700	401	PF00005	ABC_tran	137	1.5e-33	114.0	2.8e-33	113.1	6	136	37	176	0.9562043795620438	cluster_000224	GCF_003061515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00049_19825	381	PF00005	ABC_tran	137	1.8e-33	113.7	3e-33	113.0	3	136	24	179	0.9781021897810219	cluster_000129	GCF_014076785	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00005_08435	393	PF00005	ABC_tran	137	1.9e-33	113.7	3.8e-33	112.7	12	136	47	180	0.9124087591240876	cluster_000224	GCF_002104455	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00067_06990	239	PF00005	ABC_tran	137	2e-33	113.6	4.4e-33	112.5	1	136	32	164	0.9927007299270073	cluster_000191	GCF_004295665	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00091_10165	379	PF00005	ABC_tran	137	2.4e-33	113.3	6.1e-33	112.0	4	136	29	170	0.9708029197080292	cluster_000224	GCA_030754235	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00003_17910	280	PF00005	ABC_tran	137	2.5e-33	113.3	5.1e-33	112.3	1	136	58	206	0.9927007299270073	cluster_000007	GCF_002104435	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_07595	381	PF00005	ABC_tran	137	2.5e-33	113.3	4.3e-33	112.5	3	136	24	179	0.9781021897810219	cluster_000129	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00032_09345	278	PF00005	ABC_tran	137	2.5e-33	113.3	5e-33	112.3	1	136	58	206	0.9927007299270073	cluster_000007	GCA_041616855	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00026_13465	404	PF00005	ABC_tran	137	2.5e-33	113.3	6e-33	112.0	3	136	47	189	0.9781021897810219	cluster_000224	GCF_014077085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00055_09810	300	PF00005	ABC_tran	137	2.9e-33	113.1	4.5e-33	112.5	1	137	20	174	1.0	cluster_000445	GCF_002843355	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00073_05785	391	PF00005	ABC_tran	137	3.4e-33	112.8	8.4e-33	111.6	7	136	28	166	0.948905109489051	cluster_000224	GCA_016745015	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00027_07275	404	PF00005	ABC_tran	137	3.5e-33	112.8	8.4e-33	111.6	3	136	47	189	0.9781021897810219	cluster_000224	GCF_014077065	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00094_05100	317	PF00005	ABC_tran	137	3.6e-33	112.8	1.1e-32	111.2	2	137	18	161	0.9927007299270073	cluster_000128	GCF_040362745	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00021_15455	404	PF00005	ABC_tran	137	4.1e-33	112.6	8.3e-33	111.6	7	136	53	191	0.948905109489051	cluster_000224	GCF_014077505	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00017_01545	377	PF00005	ABC_tran	137	4.4e-33	112.5	9.1e-33	111.5	5	136	24	164	0.9635036496350365	cluster_000224	GCA_913061475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00100_04510	383	PF00005	ABC_tran	137	5.9e-33	112.1	5.9e-33	112.1	5	136	21	161	0.9635036496350365	cluster_000224	GCA_051531915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00011_10890	282	PF00005	ABC_tran	137	7.2e-33	111.8	1.2e-32	111.0	1	136	54	202	0.9927007299270073	cluster_000007	GCA_002104535	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00056_03240	336	PF00005	ABC_tran	137	7.3e-33	111.8	1.8e-32	110.5	2	136	35	189	0.9854014598540146	cluster_000153	GCF_006439335	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00097_04585	370	PF00005	ABC_tran	137	8.1e-33	111.6	1.6e-32	110.7	4	136	19	160	0.9708029197080292	cluster_000224	GCA_002733765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00029_09840	402	PF00005	ABC_tran	137	8.2e-33	111.6	2.2e-32	110.2	7	136	49	187	0.948905109489051	cluster_000224	GCF_014076985	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00059_13555	267	PF00005	ABC_tran	137	9.3e-33	111.4	1.8e-32	110.5	1	137	17	161	1.0	cluster_000128	GCF_000378625	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00028_10280	405	PF00005	ABC_tran	137	1e-32	111.3	2.5e-32	110.1	7	136	52	190	0.948905109489051	cluster_000224	GCF_014077005	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00066_01005	321	PF00005	ABC_tran	137	1.1e-32	111.2	2.6e-32	110.0	2	137	18	161	0.9927007299270073	cluster_000128	GCA_030431915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00025_10530	396	PF00005	ABC_tran	137	1.4e-32	110.9	3.3e-32	109.6	7	136	45	183	0.948905109489051	cluster_000224	GCF_014077095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00024_14255	404	PF00005	ABC_tran	137	1.5e-32	110.7	3.6e-32	109.5	3	136	47	189	0.9781021897810219	cluster_000224	GCF_014077185	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_14635	298	PF00005	ABC_tran	137	1.6e-32	110.7	2.3e-32	110.2	1	137	20	169	1.0	cluster_000445	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00069_17585	387	PF00005	ABC_tran	137	1.6e-32	110.6	3.9e-32	109.4	7	136	40	178	0.948905109489051	cluster_000224	GCF_009832865	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00102_07940	370	PF00005	ABC_tran	137	1.6e-32	110.6	3.7e-32	109.5	8	136	23	160	0.9416058394160584	cluster_000224	GCA_003521815	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00056_12210	360	PF00005	ABC_tran	137	1.8e-32	110.5	4.2e-32	109.3	3	136	21	163	0.9781021897810219	cluster_000224	GCF_006439335	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00073_11020	380	PF00005	ABC_tran	137	1.8e-32	110.5	4.3e-32	109.3	7	136	28	166	0.948905109489051	cluster_000224	GCA_016745015	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00082_09140	388	PF00005	ABC_tran	137	2.9e-32	109.8	6.6e-32	108.7	7	136	35	173	0.948905109489051	cluster_000224	GCA_963974965	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00096_10850	367	PF00005	ABC_tran	137	3e-32	109.8	7e-32	108.6	4	136	18	159	0.9708029197080292	cluster_000224	GCA_026196955	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00052_11880	406	PF00005	ABC_tran	137	3.5e-32	109.6	6.3e-32	108.7	9	136	42	178	0.9343065693430657	cluster_000224	GCF_018860755	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00104_15620	303	PF00005	ABC_tran	137	3.9e-32	109.4	7.2e-32	108.5	1	136	22	168	0.9927007299270073	cluster_000089	GCF_001957175	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00051_14220	370	PF00005	ABC_tran	137	3.9e-32	109.4	8.8e-32	108.3	11	136	26	160	0.9197080291970803	cluster_000224	GCF_003333305	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00113_06800	303	PF00005	ABC_tran	137	4.3e-32	109.3	8.2e-32	108.4	1	136	22	168	0.9927007299270073	cluster_000089	GCA_048296855	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00067_07525	321	PF00005	ABC_tran	137	4.9e-32	109.1	1.3e-31	107.7	2	137	18	161	0.9927007299270073	cluster_000128	GCF_004295665	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00066_09210	330	PF00005	ABC_tran	137	5.1e-32	109.0	6.5e-31	105.5	2	136	31	176	0.9854014598540146	cluster_000153	GCA_030431915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00001_07230	333	PF00005	ABC_tran	137	6e-32	108.8	8.7e-32	108.3	1	137	77	226	1.0	cluster_000445	GCA_963974895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00067_15590	330	PF00005	ABC_tran	137	6.1e-32	108.8	1e-31	108.0	2	136	31	176	0.9854014598540146	cluster_000153	GCF_004295665	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00083_04445	387	PF00005	ABC_tran	137	7e-32	108.6	1.4e-31	107.6	7	136	40	178	0.948905109489051	cluster_000224	GCA_964022375	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00030_03470	385	PF00005	ABC_tran	137	7.2e-32	108.6	1.6e-31	107.4	7	136	34	172	0.948905109489051	cluster_000224	GCA_049614565	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00092_02825	277	PF00005	ABC_tran	137	7.5e-32	108.5	1.2e-31	107.8	1	136	29	178	0.9927007299270073	cluster_002583	GCF_030547125	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00109_09960	300	PF00005	ABC_tran	137	7.8e-32	108.4	1.6e-31	107.5	1	136	22	168	0.9927007299270073	cluster_000153	GCF_049932575	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00110_10070	300	PF00005	ABC_tran	137	7.8e-32	108.4	1.6e-31	107.5	1	136	22	168	0.9927007299270073	cluster_000153	GCF_049933045	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00086_14290	382	PF00005	ABC_tran	137	8.6e-32	108.3	1.8e-31	107.2	7	136	35	173	0.948905109489051	cluster_000224	GCF_030547295	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00092_10140	382	PF00005	ABC_tran	137	8.6e-32	108.3	1.8e-31	107.2	7	136	35	173	0.948905109489051	cluster_000224	GCF_030547125	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00045_05290	373	PF00005	ABC_tran	137	8.8e-32	108.3	2e-31	107.1	8	136	23	160	0.9416058394160584	cluster_000224	GCA_013215655	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00050_07860	362	PF00005	ABC_tran	137	9.8e-32	108.1	3e-31	106.5	7	136	22	160	0.948905109489051	cluster_000224	GCF_001767295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00084_11500	370	PF00005	ABC_tran	137	1e-31	108.0	1.9e-31	107.2	7	136	22	160	0.948905109489051	cluster_000224	GCA_965261045	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00038_07830	362	PF00005	ABC_tran	137	1.2e-31	107.9	3.1e-31	106.5	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00053_16245	406	PF00005	ABC_tran	137	1.2e-31	107.8	2.1e-31	107.1	9	136	42	178	0.9343065693430657	cluster_000224	GCF_039523295	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00070_21375	239	PF00005	ABC_tran	137	1.2e-31	107.8	2e-31	107.1	5	137	29	175	0.9708029197080292	cluster_003995	GCA_047633255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_00835	301	PF00005	ABC_tran	137	1.3e-31	107.8	1.9e-31	107.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00103_09705	303	PF00005	ABC_tran	137	1.3e-31	107.7	2.3e-31	106.9	1	136	22	168	0.9927007299270073	cluster_000089	GCF_002000085	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00099_00975	360	PF00005	ABC_tran	137	1.3e-31	107.7	2.5e-31	106.8	3	136	21	163	0.9781021897810219	cluster_000224	GCF_003545765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00031_07930	301	PF00005	ABC_tran	137	1.3e-31	107.7	1.9e-31	107.2	2	136	23	164	0.9854014598540146	cluster_000128	GCA_049642265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_03060	307	PF00005	ABC_tran	137	1.3e-31	107.7	4.2e-31	106.1	1	137	27	169	1.0	cluster_002403	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00036_04610	307	PF00005	ABC_tran	137	1.3e-31	107.7	4.2e-31	106.1	1	137	27	169	1.0	cluster_002403	GCA_036960545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00037_01240	307	PF00005	ABC_tran	137	1.3e-31	107.7	4.2e-31	106.1	1	137	27	169	1.0	cluster_002403	GCF_014076955	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00104_07755	376	PF00005	ABC_tran	137	1.4e-31	107.7	2.8e-31	106.6	5	136	24	164	0.9635036496350365	cluster_000224	GCF_001957175	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00105_09145	384	PF00005	ABC_tran	137	1.4e-31	107.7	1.4e-31	107.7	4	136	36	177	0.9708029197080292	cluster_000224	GCF_038900155	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00042_12090	362	PF00005	ABC_tran	137	1.4e-31	107.6	3.7e-31	106.2	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077275	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00039_11185	362	PF00005	ABC_tran	137	1.4e-31	107.6	3.7e-31	106.2	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077405	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00040_14080	362	PF00005	ABC_tran	137	1.4e-31	107.6	3.7e-31	106.2	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077345	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00043_07280	362	PF00005	ABC_tran	137	1.4e-31	107.6	3.7e-31	106.2	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077245	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00041_07120	362	PF00005	ABC_tran	137	1.4e-31	107.6	3.7e-31	106.2	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077325	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00044_11120	362	PF00005	ABC_tran	137	1.4e-31	107.6	3.7e-31	106.2	7	136	22	160	0.948905109489051	cluster_000224	GCF_014077195	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00074_11850	375	PF00005	ABC_tran	137	1.4e-31	107.6	2.7e-31	106.7	5	136	19	159	0.9635036496350365	cluster_000224	GCA_029938115	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00035_14140	360	PF00005	ABC_tran	137	1.5e-31	107.6	3e-31	106.6	6	136	21	164	0.9562043795620438	cluster_000224	GCF_007954305	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00033_07665	301	PF00005	ABC_tran	137	1.6e-31	107.4	2.4e-31	106.9	2	136	23	164	0.9854014598540146	cluster_000128	GCA_041613215	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00086_02810	277	PF00005	ABC_tran	137	1.8e-31	107.3	2.9e-31	106.6	1	136	29	178	0.9927007299270073	cluster_002583	GCF_030547295	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00093_18805	277	PF00005	ABC_tran	137	1.8e-31	107.3	2.9e-31	106.6	1	136	29	178	0.9927007299270073	cluster_002583	GCF_030547765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_21915	307	PF00005	ABC_tran	137	1.8e-31	107.2	6e-31	105.6	1	137	27	169	1.0	cluster_002403	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00011_01570	392	PF00005	ABC_tran	137	1.8e-31	107.2	3.8e-31	106.2	5	136	41	181	0.9635036496350365	cluster_000224	GCA_002104535	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00088_06215	370	PF00005	ABC_tran	137	1.9e-31	107.2	3.9e-31	106.2	12	136	27	160	0.9124087591240876	cluster_000224	GCA_013215465	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_15410	356	PF00005	ABC_tran	137	2.2e-31	107.0	6e-31	105.6	5	136	20	160	0.9635036496350365	cluster_000224	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00049_18375	362	PF00005	ABC_tran	137	2.5e-31	106.8	6.1e-31	105.5	7	136	22	160	0.948905109489051	cluster_000224	GCF_014076785	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00036_09580	356	PF00005	ABC_tran	137	2.5e-31	106.8	6.9e-31	105.4	7	136	22	160	0.948905109489051	cluster_000224	GCA_036960545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00037_10190	356	PF00005	ABC_tran	137	2.5e-31	106.8	6.9e-31	105.4	7	136	22	160	0.948905109489051	cluster_000224	GCF_014076955	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_01295	269	PF00005	ABC_tran	137	2.7e-31	106.7	4.5e-31	106.0	1	136	47	195	0.9927007299270073	cluster_000007	GCF_002836775	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00099_03655	301	PF00005	ABC_tran	137	2.7e-31	106.7	5.7e-30	102.4	1	137	18	162	1.0	cluster_000089	GCF_003545765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00079_04100	370	PF00005	ABC_tran	137	2.7e-31	106.7	2.7e-31	106.7	4	136	19	160	0.9708029197080292	cluster_000224	GCA_913061365	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00045_23080	301	PF00005	ABC_tran	137	2.9e-31	106.6	1.5e-30	104.2	1	136	20	161	0.9927007299270073	cluster_002403	GCA_013215655	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00093_14265	382	PF00005	ABC_tran	137	3.1e-31	106.5	6.6e-31	105.4	7	136	35	173	0.948905109489051	cluster_000224	GCF_030547765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00046_19875	307	PF00005	ABC_tran	137	3.2e-31	106.5	1e-30	104.8	1	137	27	169	1.0	cluster_002403	GCA_013215385	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00087_15180	306	PF00005	ABC_tran	137	3.3e-31	106.4	4e-30	102.9	1	137	18	162	1.0	cluster_000089	GCF_013215345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00108_02950	384	PF00005	ABC_tran	137	3.4e-31	106.4	4e-31	106.1	4	136	36	177	0.9708029197080292	cluster_000224	GCA_947500805	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00106_18050	384	PF00005	ABC_tran	137	3.7e-31	106.2	3.7e-31	106.2	4	136	36	177	0.9708029197080292	cluster_000224	GCA_947488735	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00094_11215	365	PF00005	ABC_tran	137	4e-31	106.2	1.5e-30	104.2	3	136	17	159	0.9781021897810219	cluster_000224	GCF_040362745	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00056_02080	301	PF00005	ABC_tran	137	4.4e-31	106.0	5.2e-30	102.5	1	137	18	162	1.0	cluster_000089	GCF_006439335	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_24065	288	PF00005	ABC_tran	137	4.7e-31	105.9	1.7e-30	104.1	1	137	18	162	1.0	cluster_000089	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00046_20860	368	PF00005	ABC_tran	137	4.8e-31	105.9	9.8e-31	104.9	4	136	19	168	0.9708029197080292	cluster_000224	GCA_013215385	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00067_07430	380	PF00005	ABC_tran	137	5e-31	105.8	1.2e-30	104.6	4	136	42	183	0.9708029197080292	cluster_000224	GCF_004295665	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00112_15740	384	PF00005	ABC_tran	137	5e-31	105.8	7.9e-31	105.2	4	136	36	177	0.9708029197080292	cluster_000224	GCF_052061675	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00015_06520	291	PF00005	ABC_tran	137	5.2e-31	105.8	1.7e-30	104.1	1	137	18	162	1.0	cluster_000089	GCA_913058395	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00006_11735	291	PF00005	ABC_tran	137	5.2e-31	105.8	1.7e-30	104.1	1	137	18	162	1.0	cluster_000089	GCF_002104475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00011_08680	303	PF00005	ABC_tran	137	5.2e-31	105.8	1.1e-30	104.7	1	137	19	161	1.0	cluster_002403	GCA_002104535	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00085_17040	387	PF00005	ABC_tran	137	5.4e-31	105.7	5.5e-31	105.7	8	136	30	167	0.9416058394160584	cluster_000224	GCA_965305135	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00080_20925	364	PF00005	ABC_tran	137	5.5e-31	105.7	1.3e-30	104.5	7	136	22	160	0.948905109489051	cluster_000224	GCA_913062815	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00085_13945	316	PF00005	ABC_tran	137	6e-31	105.6	1.3e-30	104.5	1	137	17	161	1.0	cluster_000128	GCA_965305135	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_01745	234	PF00005	ABC_tran	137	6.1e-31	105.5	9e-31	105.0	7	137	31	175	0.9562043795620438	cluster_003995	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00077_03975	370	PF00005	ABC_tran	137	6.4e-31	105.5	1.5e-30	104.3	8	136	23	160	0.9416058394160584	cluster_000224	GCA_913058145	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00006_11750	307	PF00005	ABC_tran	137	6.4e-31	105.5	1.6e-29	101.0	2	137	19	162	0.9927007299270073	cluster_000128	GCF_002104475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00066_01085	380	PF00005	ABC_tran	137	6.8e-31	105.4	1.4e-30	104.3	4	136	42	183	0.9708029197080292	cluster_000224	GCA_030431915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00113_02260	299	PF00005	ABC_tran	137	7.8e-31	105.2	1.7e-30	104.1	1	137	20	162	1.0	cluster_002403	GCA_048296855	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_06365	305	PF00005	ABC_tran	137	8e-31	105.2	1.7e-30	104.1	1	137	22	166	1.0	cluster_000128	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00101_18320	306	PF00005	ABC_tran	137	8.3e-31	105.1	7.9e-30	101.9	2	137	19	162	0.9927007299270073	cluster_000089	GCF_001440345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00090_16545	299	PF00005	ABC_tran	137	8.4e-31	105.1	2.3e-30	103.7	1	136	21	166	0.9927007299270073	cluster_000153	GCF_018860585	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00078_13680	231	PF00005	ABC_tran	137	8.9e-31	105.0	1.2e-30	104.6	5	137	29	175	0.9708029197080292	cluster_003995	GCA_913058405	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00006_04360	299	PF00005	ABC_tran	137	1.1e-30	104.8	2.7e-30	103.5	1	137	20	162	1.0	cluster_002403	GCF_002104475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_00475	313	PF00005	ABC_tran	137	1.2e-30	104.6	5e-30	102.6	1	137	18	162	1.0	cluster_000089	GCF_002836775	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00097_11470	237	PF00005	ABC_tran	137	1.2e-30	104.5	2.3e-30	103.7	2	136	30	161	0.9854014598540146	cluster_000191	GCA_002733765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00089_10495	300	PF00005	ABC_tran	137	1.3e-30	104.5	4.7e-30	102.7	1	137	18	162	1.0	cluster_000089	GCF_013214175	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00111_02450	299	PF00005	ABC_tran	137	1.4e-30	104.4	2.4e-30	103.6	1	137	20	162	1.0	cluster_002403	GCA_020630795	Pseudocolwellia	Linearmycin resistance ATP-binding protein LnrL	True
+X00107_17510	384	PF00005	ABC_tran	137	1.5e-30	104.3	1.5e-30	104.3	4	136	36	177	0.9708029197080292	cluster_000224	GCA_947500515	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_13400	368	PF00005	ABC_tran	137	1.5e-30	104.3	2.3e-30	103.7	4	136	19	168	0.9708029197080292	cluster_000224	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00021_03495	301	PF00005	ABC_tran	137	1.6e-30	104.2	2.5e-30	103.6	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077505	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00040_13650	307	PF00005	ABC_tran	137	1.7e-30	104.1	3.5e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077345	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00041_00630	307	PF00005	ABC_tran	137	1.7e-30	104.1	3.6e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077325	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00044_01905	307	PF00005	ABC_tran	137	1.7e-30	104.1	3.6e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077195	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00038_05055	307	PF00005	ABC_tran	137	1.8e-30	104.1	3.5e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00039_01170	307	PF00005	ABC_tran	137	1.8e-30	104.1	3.5e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077405	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00042_06615	307	PF00005	ABC_tran	137	1.8e-30	104.1	3.5e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077275	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00043_20040	307	PF00005	ABC_tran	137	1.8e-30	104.0	3.5e-30	103.1	1	137	27	169	1.0	cluster_002403	GCF_014077245	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00109_07195	384	PF00005	ABC_tran	137	1.8e-30	104.0	3.9e-30	102.9	4	136	36	177	0.9708029197080292	cluster_000224	GCF_049932575	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00110_12840	384	PF00005	ABC_tran	137	1.8e-30	104.0	3.9e-30	102.9	4	136	36	177	0.9708029197080292	cluster_000224	GCF_049933045	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00081_10910	414	PF00005	ABC_tran	137	1.9e-30	104.0	2.2e-30	103.7	8	136	36	196	0.9416058394160584	cluster_000224	GCA_963933725	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_04820	291	PF00005	ABC_tran	137	2.1e-30	103.8	1.2e-29	101.4	1	137	18	162	1.0	cluster_000089	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00057_16105	306	PF00005	ABC_tran	137	2.2e-30	103.7	7.9e-30	101.9	2	137	19	162	0.9927007299270073	cluster_000089	GCF_001432325	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00059_14555	301	PF00005	ABC_tran	137	2.4e-30	103.6	2e-29	100.6	1	137	18	162	1.0	cluster_000089	GCF_000378625	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00058_14520	306	PF00005	ABC_tran	137	2.6e-30	103.5	9.3e-30	101.7	2	137	19	162	0.9927007299270073	cluster_000089	GCF_001444365	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00105_04660	299	PF00005	ABC_tran	137	2.7e-30	103.5	5.6e-30	102.4	1	137	20	162	1.0	cluster_002403	GCF_038900155	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00031_04450	299	PF00005	ABC_tran	137	2.7e-30	103.5	4.5e-30	102.8	1	137	20	162	1.0	cluster_002403	GCA_049642265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00072_03475	309	PF00005	ABC_tran	137	2.7e-30	103.4	1.1e-29	101.5	1	137	18	162	1.0	cluster_000089	GCF_002836255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00076_14130	313	PF00005	ABC_tran	137	2.7e-30	103.4	1.1e-29	101.5	1	137	18	162	1.0	cluster_000089	GCA_913057925	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00042_00715	301	PF00005	ABC_tran	137	2.9e-30	103.4	5.4e-30	102.5	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077275	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_19445	301	PF00005	ABC_tran	137	3.1e-30	103.2	5e-30	102.6	2	136	23	164	0.9854014598540146	cluster_000128	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00103_04035	299	PF00005	ABC_tran	137	3.1e-30	103.2	6.7e-30	102.2	1	137	20	162	1.0	cluster_002403	GCF_002000085	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00020_14970	301	PF00005	ABC_tran	137	3.2e-30	103.2	5.1e-30	102.6	2	136	23	164	0.9854014598540146	cluster_000128	GCA_963977145	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00072_11845	286	PF00005	ABC_tran	137	3.2e-30	103.2	9.4e-30	101.7	1	137	18	162	1.0	cluster_000089	GCF_002836255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00104_06770	299	PF00005	ABC_tran	137	3.7e-30	103.0	7.8e-30	102.0	1	137	20	162	1.0	cluster_002403	GCF_001957175	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00038_00495	301	PF00005	ABC_tran	137	3.8e-30	103.0	7e-30	102.1	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00036_13110	301	PF00005	ABC_tran	137	3.8e-30	103.0	5.9e-30	102.4	3	136	24	164	0.9781021897810219	cluster_000128	GCA_036960545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_08090	301	PF00005	ABC_tran	137	3.9e-30	103.0	5.9e-30	102.4	3	136	24	164	0.9781021897810219	cluster_000128	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00107_17800	299	PF00005	ABC_tran	137	3.9e-30	102.9	8.7e-30	101.8	1	137	20	162	1.0	cluster_002403	GCA_947500515	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00015_17365	299	PF00005	ABC_tran	137	4.1e-30	102.9	7.8e-30	102.0	1	137	20	162	1.0	cluster_002403	GCA_913058395	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00106_01340	299	PF00005	ABC_tran	137	4.1e-30	102.9	8.7e-30	101.8	1	137	20	162	1.0	cluster_002403	GCA_947488735	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00046_02515	288	PF00005	ABC_tran	137	4.3e-30	102.8	9.7e-30	101.7	1	137	18	162	1.0	cluster_000089	GCA_013215385	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00011_06915	301	PF00005	ABC_tran	137	4.7e-30	102.7	7.6e-30	102.0	2	136	23	164	0.9854014598540146	cluster_000128	GCA_002104535	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_16365	309	PF00005	ABC_tran	137	5.2e-30	102.5	1.1e-29	101.5	2	136	19	160	0.9854014598540146	cluster_001637	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00046_16775	291	PF00005	ABC_tran	137	5.6e-30	102.4	2.4e-29	100.4	1	137	18	162	1.0	cluster_000089	GCA_013215385	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00100_01820	253	PF00005	ABC_tran	137	5.6e-30	102.4	1.4e-29	101.1	2	136	35	166	0.9854014598540146	cluster_000191	GCA_051531915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00070_11505	770	PF00005	ABC_tran	137	5.7e-30	102.4	1.8e-29	100.8	4	137	525	670	0.9781021897810219	cluster_001780	GCA_047633255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00080_21830	300	PF00005	ABC_tran	137	6e-30	102.3	4e-29	99.7	1	137	20	162	1.0	cluster_002403	GCA_913062815	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00074_11770	299	PF00005	ABC_tran	137	6.3e-30	102.3	1.2e-29	101.3	1	137	20	162	1.0	cluster_002403	GCA_029938115	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00034_20075	299	PF00005	ABC_tran	137	6.4e-30	102.2	3.4e-29	99.9	1	137	20	162	1.0	cluster_002403	GCF_002077175	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00049_06135	307	PF00005	ABC_tran	137	6.8e-30	102.2	1.3e-29	101.2	1	137	27	169	1.0	cluster_002403	GCF_014076785	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00040_17755	301	PF00005	ABC_tran	137	6.9e-30	102.1	1.3e-29	101.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077345	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00039_18930	301	PF00005	ABC_tran	137	7e-30	102.1	1.3e-29	101.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077405	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00041_06225	301	PF00005	ABC_tran	137	7e-30	102.1	1.3e-29	101.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077325	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00043_08210	301	PF00005	ABC_tran	137	7e-30	102.1	1.3e-29	101.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077245	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00044_08760	301	PF00005	ABC_tran	137	7e-30	102.1	1.3e-29	101.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014077195	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00050_01255	307	PF00005	ABC_tran	137	7e-30	102.1	1.5e-29	101.0	1	137	27	169	1.0	cluster_002403	GCF_001767295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00037_12005	301	PF00005	ABC_tran	137	7.1e-30	102.1	1.1e-29	101.5	3	136	24	164	0.9781021897810219	cluster_000128	GCF_014076955	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00108_17800	299	PF00005	ABC_tran	137	7.1e-30	102.1	1.5e-29	101.0	1	137	20	162	1.0	cluster_002403	GCA_947500805	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00112_11645	299	PF00005	ABC_tran	137	7.3e-30	102.0	1.5e-29	101.0	1	137	20	162	1.0	cluster_002403	GCF_052061675	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00004_18905	299	PF00005	ABC_tran	137	7.8e-30	102.0	1.5e-29	101.1	1	137	20	162	1.0	cluster_002403	GCF_002076895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00019_18450	299	PF00005	ABC_tran	137	8.4e-30	101.8	1.3e-29	101.3	2	136	23	164	0.9854014598540146	cluster_000128	GCA_963977045	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00023_06945	299	PF00005	ABC_tran	137	8.4e-30	101.8	1.3e-29	101.3	2	136	23	164	0.9854014598540146	cluster_000128	GCF_024585285	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00094_07655	239	PF00005	ABC_tran	137	8.6e-30	101.8	2.5e-29	100.3	1	136	26	158	0.9927007299270073	cluster_000191	GCF_040362745	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00071_14015	398	PF00005	ABC_tran	137	9.5e-30	101.7	2.5e-29	100.3	8	136	22	162	0.9416058394160584	cluster_000224	GCA_002162675	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00072_20230	330	PF00005	ABC_tran	137	9.9e-30	101.6	1.9e-29	100.7	2	136	47	192	0.9854014598540146	cluster_000153	GCF_002836255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00018_05395	299	PF00005	ABC_tran	137	1.1e-29	101.5	3.3e-29	99.9	1	137	20	162	1.0	cluster_002403	GCA_963974095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00035_03825	307	PF00005	ABC_tran	137	1.1e-29	101.4	2.4e-29	100.4	1	137	27	169	1.0	cluster_002403	GCF_007954305	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00021_03040	299	PF00005	ABC_tran	137	1.2e-29	101.4	2e-29	100.6	1	137	20	162	1.0	cluster_002403	GCF_014077505	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00008_05505	299	PF00005	ABC_tran	137	1.3e-29	101.3	3e-29	100.1	1	137	20	162	1.0	cluster_002403	GCA_036960245	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00014_10675	299	PF00005	ABC_tran	137	1.3e-29	101.2	4.2e-29	99.6	1	137	20	162	1.0	cluster_002403	GCF_003061515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00016_16380	299	PF00005	ABC_tran	137	1.3e-29	101.2	4.2e-29	99.6	1	137	20	162	1.0	cluster_002403	GCA_913061445	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00085_16815	299	PF00005	ABC_tran	137	1.3e-29	101.2	5e-29	99.4	1	136	21	166	0.9927007299270073	cluster_000153	GCA_965305135	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00007_19990	299	PF00005	ABC_tran	137	1.4e-29	101.1	3.4e-29	99.9	1	137	20	162	1.0	cluster_002403	GCA_051302675	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00009_09255	299	PF00005	ABC_tran	137	1.4e-29	101.1	3.4e-29	99.9	1	137	20	162	1.0	cluster_002403	GCA_913060935	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00010_07905	299	PF00005	ABC_tran	137	1.4e-29	101.1	3.4e-29	99.9	1	137	20	162	1.0	cluster_002403	GCF_002104515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00095_12695	377	PF00005	ABC_tran	137	1.5e-29	101.0	3e-29	100.1	10	136	38	173	0.927007299270073	cluster_000224	GCA_040779365	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00064_07330	767	PF00005	ABC_tran	137	1.7e-29	100.9	4.2e-29	99.6	5	137	523	667	0.9708029197080292	cluster_001780	GCA_002163005	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00052_09210	302	PF00005	ABC_tran	137	1.7e-29	100.9	3.7e-29	99.8	1	137	18	162	1.0	cluster_000089	GCF_018860755	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00029_15170	301	PF00005	ABC_tran	137	1.8e-29	100.8	2.8e-29	100.2	2	136	23	164	0.9854014598540146	cluster_000128	GCF_014076985	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00063_14375	369	PF00005	ABC_tran	137	1.8e-29	100.8	3.7e-29	99.8	10	136	33	168	0.927007299270073	cluster_000224	GCF_000764185	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00012_07830	299	PF00005	ABC_tran	137	1.9e-29	100.7	6.1e-29	99.1	1	137	20	162	1.0	cluster_002403	GCF_014077595	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00004_11030	301	PF00005	ABC_tran	137	2.5e-29	100.3	4e-29	99.7	2	136	23	164	0.9854014598540146	cluster_000128	GCF_002076895	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00111_11200	297	PF00005	ABC_tran	137	2.5e-29	100.3	4.9e-29	99.4	1	136	22	167	0.9927007299270073	cluster_000153	GCA_020630795	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_09755	291	PF00005	ABC_tran	137	2.7e-29	100.2	1.2e-28	98.1	1	136	18	161	0.9927007299270073	cluster_000089	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00028_12645	299	PF00005	ABC_tran	137	3e-29	100.1	6.2e-29	99.0	1	137	20	162	1.0	cluster_002403	GCF_014077005	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00029_16400	299	PF00005	ABC_tran	137	3.1e-29	100.0	5.6e-29	99.2	1	137	20	162	1.0	cluster_002403	GCF_014076985	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00091_02555	302	PF00005	ABC_tran	137	3.1e-29	100.0	5.8e-29	99.2	1	137	18	162	1.0	cluster_000089	GCA_030754235	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00026_10285	299	PF00005	ABC_tran	137	3.2e-29	100.0	6.2e-29	99.0	1	137	20	162	1.0	cluster_002403	GCF_014077085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00027_15265	299	PF00005	ABC_tran	137	3.2e-29	100.0	6.2e-29	99.0	1	137	20	162	1.0	cluster_002403	GCF_014077065	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00033_10980	299	PF00005	ABC_tran	137	3.7e-29	99.8	8.2e-29	98.6	1	137	20	162	1.0	cluster_002403	GCA_041613215	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00020_03820	302	PF00005	ABC_tran	137	4e-29	99.7	6.4e-29	99.0	1	136	19	162	0.9927007299270073	cluster_000128	GCA_963977145	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00090_02870	372	PF00005	ABC_tran	137	4.1e-29	99.6	9.9e-29	98.4	10	136	29	164	0.927007299270073	cluster_000224	GCF_018860585	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00076_09400	373	PF00005	ABC_tran	137	4.1e-29	99.6	1.1e-28	98.3	8	136	35	172	0.9416058394160584	cluster_000224	GCA_913057925	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00025_16595	299	PF00005	ABC_tran	137	4.7e-29	99.4	8.5e-29	98.6	1	137	20	162	1.0	cluster_002403	GCF_014077095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00024_11215	299	PF00005	ABC_tran	137	4.9e-29	99.4	8.5e-29	98.6	1	137	20	162	1.0	cluster_002403	GCF_014077185	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00096_07090	299	PF00005	ABC_tran	137	5.1e-29	99.3	1e-28	98.3	1	137	20	162	1.0	cluster_002403	GCA_026196955	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00020_12945	299	PF00005	ABC_tran	137	6.1e-29	99.1	1.5e-28	97.8	1	137	20	162	1.0	cluster_002403	GCA_963977145	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00046_08890	288	PF00005	ABC_tran	137	6.5e-29	99.0	3.6e-26	90.1	2	136	21	158	0.9854014598540146	cluster_004777	GCA_013215385	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_03620	389	PF00005	ABC_tran	137	6.7e-29	98.9	1.6e-28	97.7	4	136	42	188	0.9708029197080292	cluster_000224	GCF_002836775	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00017_10065	299	PF00005	ABC_tran	137	7.3e-29	98.8	1.4e-28	97.9	1	137	20	162	1.0	cluster_002403	GCA_913061475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00054_14845	767	PF00005	ABC_tran	137	9.1e-29	98.5	2e-28	97.4	6	137	524	667	0.9635036496350365	cluster_001780	GCF_007954275	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00032_07855	299	PF00005	ABC_tran	137	9.9e-29	98.4	3e-28	96.8	1	137	20	162	1.0	cluster_002403	GCA_041616855	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00022_08980	299	PF00005	ABC_tran	137	1.1e-28	98.3	2.5e-28	97.1	1	137	20	162	1.0	cluster_002403	GCF_007954265	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00087_00415	394	PF00005	ABC_tran	137	1.1e-28	98.2	3e-28	96.8	6	136	44	193	0.9562043795620438	cluster_000224	GCF_013215345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00033_13635	299	PF00005	ABC_tran	137	1.1e-28	98.2	3e-28	96.8	1	137	20	162	1.0	cluster_002403	GCA_041613215	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00019_16775	299	PF00005	ABC_tran	137	1.1e-28	98.2	2.3e-28	97.2	1	137	20	162	1.0	cluster_002403	GCA_963977045	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00023_03885	299	PF00005	ABC_tran	137	1.1e-28	98.2	2.3e-28	97.2	1	137	20	162	1.0	cluster_002403	GCF_024585285	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00002_04435	299	PF00005	ABC_tran	137	1.2e-28	98.1	2.3e-28	97.2	1	137	20	162	1.0	cluster_002403	GCA_965199085	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00059_08725	369	PF00005	ABC_tran	137	1.2e-28	98.1	2.5e-28	97.1	8	136	31	168	0.9416058394160584	cluster_000224	GCF_000378625	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00063_18350	304	PF00005	ABC_tran	137	1.2e-28	98.1	2.3e-28	97.2	1	136	20	167	0.9927007299270073	cluster_001637	GCF_000764185	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_12475	299	PF00005	ABC_tran	137	1.3e-28	98.0	2.7e-28	97.0	1	137	20	162	1.0	cluster_002403	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00051_10320	266	PF00005	ABC_tran	137	1.4e-28	97.9	2.1e-28	97.3	2	136	75	215	0.9854014598540146	cluster_000561	GCF_003333305	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00058_16950	379	PF00005	ABC_tran	137	1.5e-28	97.8	3.9e-28	96.5	7	136	40	178	0.948905109489051	cluster_000224	GCF_001444365	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00057_17070	379	PF00005	ABC_tran	137	1.5e-28	97.8	3.9e-28	96.5	7	136	40	178	0.948905109489051	cluster_000224	GCF_001432325	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00109_13600	299	PF00005	ABC_tran	137	1.6e-28	97.8	3.3e-28	96.7	1	137	20	162	1.0	cluster_002403	GCF_049932575	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00110_06210	299	PF00005	ABC_tran	137	1.6e-28	97.8	3.3e-28	96.7	1	137	20	162	1.0	cluster_002403	GCF_049933045	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00072_01705	389	PF00005	ABC_tran	137	1.8e-28	97.6	7.6e-28	95.5	4	136	42	188	0.9708029197080292	cluster_000224	GCF_002836255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00003_15060	299	PF00005	ABC_tran	137	2.1e-28	97.3	3.7e-28	96.5	1	137	20	162	1.0	cluster_002403	GCF_002104435	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00071_03510	261	PF00005	ABC_tran	137	2.4e-28	97.1	3.7e-28	96.5	2	136	70	210	0.9854014598540146	cluster_000561	GCA_002162675	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00077_03145	270	PF00005	ABC_tran	137	2.9e-28	96.9	4.1e-28	96.4	2	136	79	219	0.9854014598540146	cluster_000561	GCA_913058145	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_11025	286	PF00005	ABC_tran	137	3e-28	96.8	4.3e-28	96.3	1	137	18	161	1.0	cluster_000128	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00064_13300	381	PF00005	ABC_tran	137	3.7e-28	96.5	8.3e-28	95.4	4	136	34	180	0.9708029197080292	cluster_000224	GCA_002163005	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00065_20035	247	PF00005	ABC_tran	137	3.8e-28	96.5	6.1e-28	95.8	2	136	34	165	0.9854014598540146	cluster_000191	GCF_000764225	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00070_19615	270	PF00005	ABC_tran	137	4.4e-28	96.3	6.4e-28	95.8	2	136	79	219	0.9854014598540146	cluster_000561	GCA_047633255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00065_02785	376	PF00005	ABC_tran	137	4.6e-28	96.2	9.4e-28	95.2	4	136	34	175	0.9708029197080292	cluster_000224	GCF_000764225	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00103_14980	621	PF00005	ABC_tran	137	6.2e-28	95.8	1.2e-27	94.8	1	137	399	544	1.0	cluster_001780	GCF_002000085	Pseudocolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00075_14335	389	PF00005	ABC_tran	137	6.2e-28	95.8	1.5e-27	94.5	11	136	49	188	0.9197080291970803	cluster_000224	GCA_913049915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00094_15645	316	PF00005	ABC_tran	137	6.3e-28	95.8	3e-27	93.6	1	136	20	160	0.9927007299270073	cluster_000153	GCF_040362745	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_02430	312	PF00005	ABC_tran	137	7.6e-28	95.5	1.8e-27	94.3	1	137	40	184	1.0	cluster_000089	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00078_01185	376	PF00005	ABC_tran	137	8e-28	95.4	2.3e-27	94.0	4	136	34	175	0.9708029197080292	cluster_000224	GCA_913058405	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00060_02885	386	PF00005	ABC_tran	137	8.3e-28	95.4	2e-27	94.1	4	136	39	185	0.9708029197080292	cluster_000224	GCF_005885605	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00101_13545	389	PF00005	ABC_tran	137	1e-27	95.1	1.9e-27	94.2	8	136	41	188	0.9416058394160584	cluster_000224	GCF_001440345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00089_07745	399	PF00005	ABC_tran	137	2.1e-27	94.1	5.8e-27	92.7	6	136	49	198	0.9562043795620438	cluster_000224	GCF_013214175	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_22155	312	PF00005	ABC_tran	137	2.2e-27	94.1	5.2e-27	92.8	1	137	40	184	1.0	cluster_000089	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00100_00220	298	PF00005	ABC_tran	137	2.2e-27	94.0	3.3e-27	93.4	1	136	21	159	0.9927007299270073	cluster_001261	GCA_051531915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00070_20405	374	PF00005	ABC_tran	137	2.6e-27	93.8	5.7e-27	92.7	5	136	33	173	0.9635036496350365	cluster_000224	GCA_047633255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00059_13090	294	PF00005	ABC_tran	137	4.3e-27	93.1	9e-27	92.0	1	136	18	161	0.9927007299270073	cluster_000089	GCF_000378625	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00074_10780	304	PF00005	ABC_tran	137	4.7e-27	93.0	6.6e-26	89.2	1	137	20	162	1.0	cluster_002403	GCA_029938115	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00055_00690	368	PF00005	ABC_tran	137	5.1e-27	92.8	1.3e-26	91.6	8	136	27	164	0.9416058394160584	cluster_000224	GCF_002843355	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00100_13675	299	PF00005	ABC_tran	137	5.9e-27	92.6	9.1e-27	92.0	1	137	27	171	1.0	cluster_000089	GCA_051531915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_01165	334	PF00005	ABC_tran	137	1.1e-26	91.8	1.5e-26	91.3	2	137	43	184	0.9927007299270073	cluster_000128	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00054_09020	386	PF00005	ABC_tran	137	2.9e-26	90.4	6.4e-26	89.3	4	136	34	185	0.9708029197080292	cluster_000224	GCF_007954275	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00100_01350	297	PF00005	ABC_tran	137	3.8e-26	90.0	9.1e-26	88.8	1	136	20	158	0.9927007299270073	cluster_004777	GCA_051531915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00012_06145	308	PF00005	ABC_tran	137	5e-26	89.6	1e-25	88.6	1	136	27	168	0.9927007299270073	cluster_002243	GCF_014077595	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00084_00225	584	PF00005	ABC_tran	137	1.4e-25	88.2	1.9e-24	84.5	3	136	384	529	0.9781021897810219	cluster_001780	GCA_965261045	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00053_03685	258	PF00005	ABC_tran	137	6.7e-25	86.0	4.3e-24	83.4	1	136	30	169	0.9927007299270073	cluster_003350	GCF_039523295	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00052_16075	258	PF00005	ABC_tran	137	7e-25	85.9	3.3e-24	83.7	1	136	30	169	0.9927007299270073	cluster_003350	GCF_018860755	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00056_10325	289	PF00005	ABC_tran	137	2.9e-24	83.9	6.9e-24	82.7	1	136	20	158	0.9927007299270073	cluster_004777	GCF_006439335	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00056_15470	285	PF00005	ABC_tran	137	2.9e-24	83.9	5.5e-24	83.0	1	136	20	157	0.9927007299270073	cluster_003154	GCF_006439335	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00076_16305	288	PF00005	ABC_tran	137	5.1e-24	83.1	1.1e-23	82.0	1	136	20	158	0.9927007299270073	cluster_004777	GCA_913057925	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_01175	354	PF00005	ABC_tran	137	6.6e-24	82.8	1.2e-23	82.0	10	137	77	212	0.9343065693430657	cluster_000153	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00099_06380	285	PF00005	ABC_tran	137	9.8e-24	82.2	1.7e-23	81.4	1	136	20	157	0.9927007299270073	cluster_003154	GCF_003545765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00066_15155	285	PF00005	ABC_tran	137	1.8e-23	81.4	4.1e-23	80.2	2	136	21	157	0.9854014598540146	cluster_003154	GCA_030431915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_22615	236	PF00005	ABC_tran	137	2.1e-23	81.2	5.6e-22	76.5	3	136	35	165	0.9781021897810219	cluster_003713	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00067_17555	285	PF00005	ABC_tran	137	3.7e-23	80.4	8.6e-23	79.2	2	136	21	157	0.9854014598540146	cluster_003154	GCF_004295665	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00062_03000	236	PF00005	ABC_tran	137	6.4e-23	79.6	6.1e-22	76.4	3	136	35	165	0.9781021897810219	cluster_003713	GCF_002836245	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00061_15130	236	PF00005	ABC_tran	137	6.8e-23	79.5	6e-22	76.4	3	136	35	165	0.9781021897810219	cluster_003713	GCF_000012325	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00054_02150	285	PF00005	ABC_tran	137	6.9e-23	79.5	1.8e-22	78.1	1	136	20	157	0.9927007299270073	cluster_003154	GCF_007954275	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00054_16950	236	PF00005	ABC_tran	137	6.9e-23	79.5	6.2e-22	76.4	3	136	35	165	0.9781021897810219	cluster_003713	GCF_007954275	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00048_03820	244	PF00005	ABC_tran	137	7.9e-23	79.3	1.7e-21	74.9	3	136	43	173	0.9781021897810219	cluster_003713	GCF_014076845	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00065_16770	285	PF00005	ABC_tran	137	9.8e-23	79.0	3e-22	77.4	1	136	20	157	0.9927007299270073	cluster_003154	GCF_000764225	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00064_18335	236	PF00005	ABC_tran	137	1e-22	78.9	9.2e-22	75.8	3	136	35	165	0.9781021897810219	cluster_003713	GCA_002163005	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00059_19580	286	PF00005	ABC_tran	137	1e-22	78.9	2.3e-22	77.8	1	136	21	158	0.9927007299270073	cluster_003154	GCF_000378625	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00089_03630	285	PF00005	ABC_tran	137	1e-22	78.9	2.9e-22	77.4	1	136	20	157	0.9927007299270073	cluster_003154	GCF_013214175	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00087_01545	285	PF00005	ABC_tran	137	1.3e-22	78.6	3.7e-22	77.1	1	136	20	157	0.9927007299270073	cluster_003154	GCF_013215345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00015_03310	285	PF00005	ABC_tran	137	1.5e-22	78.4	3.3e-22	77.3	2	136	21	157	0.9854014598540146	cluster_003154	GCA_913058395	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00035_15035	286	PF00005	ABC_tran	137	1.7e-22	78.2	3.8e-22	77.1	2	136	21	157	0.9854014598540146	cluster_003154	GCF_007954305	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00062_22860	285	PF00005	ABC_tran	137	1.8e-22	78.1	3.8e-22	77.1	1	136	20	157	0.9927007299270073	cluster_003154	GCF_002836245	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00076_11730	285	PF00005	ABC_tran	137	1.9e-22	78.0	4.9e-22	76.7	1	136	20	157	0.9927007299270073	cluster_003154	GCA_913057925	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00063_19160	285	PF00005	ABC_tran	137	2e-22	78.0	3.9e-22	77.0	1	136	20	157	0.9927007299270073	cluster_003154	GCF_000764185	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00061_02075	285	PF00005	ABC_tran	137	2.8e-22	77.5	6.2e-22	76.4	1	136	20	157	0.9927007299270073	cluster_003154	GCF_000012325	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00064_10000	285	PF00005	ABC_tran	137	2.9e-22	77.5	6.1e-22	76.4	1	136	20	157	0.9927007299270073	cluster_003154	GCA_002163005	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00101_05970	285	PF00005	ABC_tran	137	2.9e-22	77.4	7.5e-22	76.1	1	136	20	157	0.9927007299270073	cluster_003154	GCF_001440345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00006_16735	285	PF00005	ABC_tran	137	3.8e-22	77.1	8.7e-22	75.9	2	136	21	157	0.9854014598540146	cluster_003154	GCF_002104475	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00090_12795	297	PF00005	ABC_tran	137	4.3e-22	76.9	1.1e-21	75.6	1	136	20	157	0.9927007299270073	cluster_003154	GCF_018860585	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00058_01980	285	PF00005	ABC_tran	137	4.5e-22	76.8	1.1e-21	75.6	1	136	20	157	0.9927007299270073	cluster_003154	GCF_001444365	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00057_09475	285	PF00005	ABC_tran	137	4.7e-22	76.8	1.1e-21	75.6	1	136	20	157	0.9927007299270073	cluster_003154	GCF_001432325	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_11160	285	PF00005	ABC_tran	137	6.2e-22	76.4	2.2e-21	74.6	1	136	20	157	0.9927007299270073	cluster_003154	GCF_002836775	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00078_00980	285	PF00005	ABC_tran	137	7.1e-22	76.2	1.6e-21	75.0	1	136	20	157	0.9927007299270073	cluster_003154	GCA_913058405	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00052_11555	290	PF00005	ABC_tran	137	7.7e-22	76.1	2e-21	74.7	1	136	20	157	0.9927007299270073	cluster_003154	GCF_018860755	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00053_16575	290	PF00005	ABC_tran	137	7.7e-22	76.1	2e-21	74.7	1	136	20	157	0.9927007299270073	cluster_003154	GCF_039523295	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00050_15725	286	PF00005	ABC_tran	137	8.2e-22	76.0	2.2e-21	74.6	2	136	21	157	0.9854014598540146	cluster_003154	GCF_001767295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00075_02800	285	PF00005	ABC_tran	137	8.9e-22	75.9	2.4e-21	74.5	1	136	20	157	0.9927007299270073	cluster_003154	GCA_913049915	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00072_07365	285	PF00005	ABC_tran	137	1.1e-21	75.5	4.1e-21	73.7	1	136	20	157	0.9927007299270073	cluster_003154	GCF_002836255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00049_04825	286	PF00005	ABC_tran	137	1.7e-21	75.0	4.6e-21	73.6	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014076785	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00039_05930	286	PF00005	ABC_tran	137	1.8e-21	74.8	5e-21	73.4	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077405	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00038_03705	286	PF00005	ABC_tran	137	2.6e-21	74.4	7.2e-21	72.9	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00041_03045	286	PF00005	ABC_tran	137	2.6e-21	74.4	7.2e-21	72.9	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077325	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00043_07850	286	PF00005	ABC_tran	137	2.6e-21	74.4	7.2e-21	72.9	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077245	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00044_03785	286	PF00005	ABC_tran	137	2.6e-21	74.4	7.2e-21	72.9	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077195	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00047_07590	286	PF00005	ABC_tran	137	2.7e-21	74.3	8e-21	72.8	2	136	21	157	0.9854014598540146	cluster_003154	GCA_013215295	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00040_02800	286	PF00005	ABC_tran	137	2.8e-21	74.2	7.2e-21	72.9	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077345	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00042_02725	286	PF00005	ABC_tran	137	5e-21	73.4	1.3e-20	72.1	2	136	21	157	0.9854014598540146	cluster_003154	GCF_014077275	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00091_08095	303	PF00005	ABC_tran	137	7.2e-21	72.9	1.5e-20	71.9	1	134	24	160	0.9781021897810219	cluster_002403	GCA_030754235	Colwellia	ABC transporter ATP-binding protein YtrB	True
+X00072_06175	236	PF00005	ABC_tran	137	6.4e-20	69.9	8.4e-20	69.5	6	136	30	181	0.9562043795620438	cluster_003846	GCF_002836255	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00045_05135	248	PF00005	ABC_tran	137	1.2e-19	69.0	1.7e-19	68.5	7	136	67	195	0.948905109489051	cluster_005399	GCA_013215655	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00062_12345	304	PF00005	ABC_tran	137	1.7e-19	68.5	2.7e-19	67.8	6	135	23	155	0.948905109489051	cluster_000153	GCF_002836245	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00103_00305	580	PF00005	ABC_tran	137	4.6e-19	67.1	9.4e-19	66.1	2	137	393	526	0.9927007299270073	cluster_000224	GCF_002000085	Pseudocolwellia	Vitamin B12 transport ATP-binding protein BacA	True
+X00078_10280	325	PF00005	ABC_tran	137	1.3e-18	65.6	7e-18	63.2	2	137	21	170	0.9927007299270073	cluster_001596	GCA_913058405	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00074_00150	344	PF00005	ABC_tran	137	2.6e-18	64.7	1.1e-17	62.6	2	137	168	302	0.9927007299270073	cluster_002231	GCA_029938115	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00087_17660	212	PF00005	ABC_tran	137	4.3e-13	47.7	1.1e-12	46.4	79	136	32	88	0.4233576642335766	cluster_001637	GCF_013215345	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_11880	91	PF00005	ABC_tran	137	1.8e-11	42.5	2.2e-11	42.2	87	136	4	49	0.36496350364963503	cluster_000007	GCF_002836775	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00088_00250	977	PF00005	ABC_tran	137	8e-11	40.4	2.3e-07	29.2	13	135	580	809	0.8978102189781022	cluster_009604	GCA_013215465	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00008_09335	518	PF00005	ABC_tran	137	3.8e-10	38.2	1.5e-09	36.2	1	127	15	224	0.927007299270073	cluster_028498	GCA_036960245	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00013_16445	458	PF00005	ABC_tran	137	1.8e-09	36.0	6.4e-09	34.2	4	134	18	212	0.9562043795620438	cluster_012629	GCF_003971255	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00079_02105	606	PF00005	ABC_tran	137	9.7e-09	33.6	2.1e-07	29.3	13	136	23	292	0.9051094890510949	cluster_013368	GCA_913061365	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00062_18910	487	PF00005	ABC_tran	137	4.8e-08	31.4	4.3e-07	28.3	2	90	17	116	0.6496350364963503	cluster_009603	GCF_002836245	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00038_15675	440	PF00005	ABC_tran	137	5.5e-08	31.2	3.2e-07	28.7	4	61	209	267	0.4233576642335766	cluster_004717	GCF_014077545	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00039_10895	440	PF00005	ABC_tran	137	5.5e-08	31.2	3.2e-07	28.7	4	61	209	267	0.4233576642335766	cluster_004717	GCF_014077405	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00040_06800	440	PF00005	ABC_tran	137	5.5e-08	31.2	3.2e-07	28.7	4	61	209	267	0.4233576642335766	cluster_004717	GCF_014077345	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00041_05230	440	PF00005	ABC_tran	137	5.5e-08	31.2	3.2e-07	28.7	4	61	209	267	0.4233576642335766	cluster_004717	GCF_014077325	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00043_12125	440	PF00005	ABC_tran	137	5.5e-08	31.2	3.2e-07	28.7	4	61	209	267	0.4233576642335766	cluster_004717	GCF_014077245	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00044_19625	440	PF00005	ABC_tran	137	5.5e-08	31.2	3.2e-07	28.7	4	61	209	267	0.4233576642335766	cluster_004717	GCF_014077195	Colwellia_A	Vitamin B12 import ATP-binding protein BtuD	True
+X00014_02725	443	PF00005	ABC_tran	137	2.4e-07	29.1	6.5e-07	27.7	3	65	207	278	0.45985401459854014	cluster_004717	GCF_003061515	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00018_07010	443	PF00005	ABC_tran	137	2.4e-07	29.1	6.5e-07	27.7	3	65	207	278	0.45985401459854014	cluster_004717	GCA_963974095	Cognaticolwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00097_08200	571	PF00005	ABC_tran	137	3.5e-07	28.6	2.1e-06	26.1	5	135	19	242	0.9562043795620438	cluster_010028	GCA_002733765	Colwellia	Vitamin B12 import ATP-binding protein BtuD	True
+X00068_12230	938	PF18921	Cyanophycin_syn	115	1.4e-34	116.3	5e-34	114.5	3	114	24	138	0.9739130434782609	cluster_004592	GCF_002836775	Colwellia	Cyanophycin synthetase	True
+X00011_01970	939	PF18921	Cyanophycin_syn	115	2.6e-34	115.4	7.1e-34	114.0	4	114	25	138	0.9652173913043478	cluster_004592	GCA_002104535	Cognaticolwellia	Cyanophycin synthetase	True
+X00025_10370	939	PF18921	Cyanophycin_syn	115	3.3e-34	115.1	8.5e-34	113.8	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077095	Cognaticolwellia	Cyanophycin synthetase	True
+X00082_00955	939	PF18921	Cyanophycin_syn	115	3.6e-34	115.0	9.8e-34	113.6	4	114	25	138	0.9652173913043478	cluster_004592	GCA_963974965	Colwellia	Cyanophycin synthetase	True
+X00029_14830	939	PF18921	Cyanophycin_syn	115	3.9e-34	114.8	1e-33	113.5	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014076985	Cognaticolwellia	Cyanophycin synthetase	True
+X00026_13635	939	PF18921	Cyanophycin_syn	115	4.4e-34	114.7	1.2e-33	113.3	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077085	Cognaticolwellia	Cyanophycin synthetase	True
+X00028_10450	939	PF18921	Cyanophycin_syn	115	4.4e-34	114.7	1.2e-33	113.3	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077005	Cognaticolwellia	Cyanophycin synthetase	True
+X00027_07440	939	PF18921	Cyanophycin_syn	115	4.4e-34	114.7	1.2e-33	113.3	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077065	Cognaticolwellia	Cyanophycin synthetase	True
+X00024_14420	939	PF18921	Cyanophycin_syn	115	7.1e-34	114.0	1.8e-33	112.7	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077185	Cognaticolwellia	Cyanophycin synthetase	True
+X00022_05375	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	3e-33	112.0	4	114	25	138	0.9652173913043478	cluster_004592	GCF_007954265	Cognaticolwellia	Cyanophycin synthetase	True
+X00050_13715	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_001767295	Colwellia_A	Cyanophycin synthetase	True
+X00039_19030	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077405	Colwellia_A	Cyanophycin synthetase	True
+X00040_17055	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077345	Colwellia_A	Cyanophycin synthetase	True
+X00041_12855	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077325	Colwellia_A	Cyanophycin synthetase	True
+X00043_16500	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077245	Colwellia_A	Cyanophycin synthetase	True
+X00044_17050	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077195	Colwellia_A	Cyanophycin synthetase	True
+X00042_14480	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.3	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077275	Colwellia_A	Cyanophycin synthetase	True
+X00038_14085	939	PF18921	Cyanophycin_syn	115	1.2e-33	113.2	4.1e-33	111.5	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014077545	Colwellia_A	Cyanophycin synthetase	True
+X00021_10775	939	PF18921	Cyanophycin_syn	115	1.3e-33	113.2	3.6e-33	111.7	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077505	Cognaticolwellia	Cyanophycin synthetase	True
+X00034_12135	939	PF18921	Cyanophycin_syn	115	1.6e-33	112.9	4.4e-33	111.4	4	114	25	138	0.9652173913043478	cluster_004592	GCF_002077175	Cognaticolwellia	Cyanophycin synthetase	True
+X00035_05400	939	PF18921	Cyanophycin_syn	115	1.7e-33	112.8	5.8e-33	111.1	4	112	25	136	0.9478260869565217	cluster_004592	GCF_007954305	Colwellia_A	Cyanophycin synthetase	True
+X00004_11760	939	PF18921	Cyanophycin_syn	115	1.8e-33	112.7	5e-33	111.3	4	114	25	138	0.9652173913043478	cluster_004592	GCF_002076895	Cognaticolwellia	Cyanophycin synthetase	True
+X00049_07810	939	PF18921	Cyanophycin_syn	115	2e-33	112.6	6.6e-33	110.9	4	112	25	136	0.9478260869565217	cluster_004592	GCF_014076785	Colwellia_A	Cyanophycin synthetase	True
+X00012_13590	939	PF18921	Cyanophycin_syn	115	2e-33	112.5	5.5e-33	111.1	4	114	25	138	0.9652173913043478	cluster_004592	GCF_014077595	Cognaticolwellia	Cyanophycin synthetase	True
+X00014_03135	939	PF18921	Cyanophycin_syn	115	2.2e-33	112.4	5.9e-33	111.0	4	114	25	138	0.9652173913043478	cluster_004592	GCF_003061515	Cognaticolwellia	Cyanophycin synthetase	True
+X00016_05270	939	PF18921	Cyanophycin_syn	115	2.2e-33	112.4	5.9e-33	111.0	4	114	25	138	0.9652173913043478	cluster_004592	GCA_913061445	Cognaticolwellia	Cyanophycin synthetase	True
+X00018_12850	939	PF18921	Cyanophycin_syn	115	2.2e-33	112.4	5.9e-33	111.0	4	114	25	138	0.9652173913043478	cluster_004592	GCA_963974095	Cognaticolwellia	Cyanophycin synthetase	True
+X00020_12030	939	PF18921	Cyanophycin_syn	115	3.5e-33	111.8	9.6e-33	110.4	4	114	25	138	0.9652173913043478	cluster_004592	GCA_963977145	Cognaticolwellia	Cyanophycin synthetase	True
+X00070_18280	939	PF18921	Cyanophycin_syn	115	4.2e-33	111.5	1.1e-32	110.2	3	114	24	138	0.9739130434782609	cluster_004592	GCA_047633255	Colwellia	Cyanophycin synthetase	True
+X00064_16150	939	PF18921	Cyanophycin_syn	115	6.1e-33	111.0	2.1e-32	109.3	4	114	25	138	0.9652173913043478	cluster_004592	GCA_002163005	Colwellia	Cyanophycin synthetase	True
+X00047_04350	939	PF18921	Cyanophycin_syn	115	6.7e-33	110.9	1.9e-32	109.4	3	114	24	138	0.9739130434782609	cluster_004592	GCA_013215295	Colwellia_A	Cyanophycin synthetase	True
+X00054_07325	939	PF18921	Cyanophycin_syn	115	1.3e-32	109.9	4.1e-32	108.3	4	114	25	138	0.9652173913043478	cluster_004592	GCF_007954275	Colwellia	Cyanophycin synthetase	True
+X00061_08510	939	PF18921	Cyanophycin_syn	115	1.6e-32	109.6	4.8e-32	108.1	4	114	25	138	0.9652173913043478	cluster_004592	GCF_000012325	Colwellia	Cyanophycin synthetase	True
+X00062_22215	939	PF18921	Cyanophycin_syn	115	1.6e-32	109.6	4.8e-32	108.1	4	114	25	138	0.9652173913043478	cluster_004592	GCF_002836245	Colwellia	Cyanophycin synthetase	True
+X00063_04835	297	PF00892	EamA	137	2.3e-36	122.8	2.3e-16	58.0	4	135	18	146	0.9635036496350365	cluster_001900	GCF_000764185	Colwellia	Pseudopaline exporter CntI	True
+X00063_04835	297	PF00892	EamA	137	2.3e-36	122.8	2.4e-20	70.9	2	134	158	287	0.9708029197080292	cluster_001900	GCF_000764185	Colwellia	Pseudopaline exporter CntI	True
+X00087_12195	297	PF00892	EamA	137	2.9e-36	122.4	4.1e-16	57.2	5	135	19	146	0.9562043795620438	cluster_001900	GCF_013215345	Colwellia	Pseudopaline exporter CntI	True
+X00087_12195	297	PF00892	EamA	137	2.9e-36	122.4	1.9e-20	71.2	2	133	158	286	0.9635036496350365	cluster_001900	GCF_013215345	Colwellia	Pseudopaline exporter CntI	True
+X00057_07450	297	PF00892	EamA	137	9e-36	120.9	2.5e-16	57.9	5	135	19	146	0.9562043795620438	cluster_001900	GCF_001432325	Colwellia	Pseudopaline exporter CntI	True
+X00057_07450	297	PF00892	EamA	137	9e-36	120.9	9.3e-20	69.0	2	133	158	286	0.9635036496350365	cluster_001900	GCF_001432325	Colwellia	Pseudopaline exporter CntI	True
+X00101_09485	297	PF00892	EamA	137	1.2e-35	120.5	3.3e-16	57.5	5	135	19	146	0.9562043795620438	cluster_001900	GCF_001440345	Colwellia	Pseudopaline exporter CntI	True
+X00101_09485	297	PF00892	EamA	137	1.2e-35	120.5	9.3e-20	69.0	2	133	158	286	0.9635036496350365	cluster_001900	GCF_001440345	Colwellia	Pseudopaline exporter CntI	True
+X00061_16040	298	PF00892	EamA	137	2.8e-35	119.2	1.4e-15	55.5	5	135	20	147	0.9562043795620438	cluster_001900	GCF_000012325	Colwellia	Pseudopaline exporter CntI	True
+X00061_16040	298	PF00892	EamA	137	2.8e-35	119.2	5.3e-20	69.8	2	133	159	287	0.9635036496350365	cluster_001900	GCF_000012325	Colwellia	Pseudopaline exporter CntI	True
+X00062_01840	298	PF00892	EamA	137	2.8e-35	119.2	1.4e-15	55.5	5	135	20	147	0.9562043795620438	cluster_001900	GCF_002836245	Colwellia	Pseudopaline exporter CntI	True
+X00062_01840	298	PF00892	EamA	137	2.8e-35	119.2	5.3e-20	69.8	2	133	159	287	0.9635036496350365	cluster_001900	GCF_002836245	Colwellia	Pseudopaline exporter CntI	True
+X00068_13005	298	PF00892	EamA	137	3.7e-35	118.9	1.3e-15	55.5	5	135	20	147	0.9562043795620438	cluster_001900	GCF_002836775	Colwellia	Pseudopaline exporter CntI	True
+X00068_13005	298	PF00892	EamA	137	3.7e-35	118.9	7.2e-20	69.3	2	133	159	287	0.9635036496350365	cluster_001900	GCF_002836775	Colwellia	Pseudopaline exporter CntI	True
+X00076_10135	291	PF00892	EamA	137	3.9e-35	118.8	1.6e-16	58.5	5	135	13	140	0.9562043795620438	cluster_001900	GCA_913057925	Colwellia	Pseudopaline exporter CntI	True
+X00076_10135	291	PF00892	EamA	137	3.9e-35	118.8	6.1e-19	66.3	2	134	152	281	0.9708029197080292	cluster_001900	GCA_913057925	Colwellia	Pseudopaline exporter CntI	True
+X00058_12435	297	PF00892	EamA	137	5.7e-35	118.3	1.4e-15	55.5	5	135	19	146	0.9562043795620438	cluster_001900	GCF_001444365	Colwellia	Pseudopaline exporter CntI	True
+X00058_12435	297	PF00892	EamA	137	5.7e-35	118.3	1.1e-19	68.8	2	133	158	286	0.9635036496350365	cluster_001900	GCF_001444365	Colwellia	Pseudopaline exporter CntI	True
+X00064_04755	298	PF00892	EamA	137	9.7e-35	117.5	1.1e-15	55.7	5	135	20	147	0.9562043795620438	cluster_001900	GCA_002163005	Colwellia	Pseudopaline exporter CntI	True
+X00064_04755	298	PF00892	EamA	137	9.7e-35	117.5	2.2e-19	67.8	2	133	159	287	0.9635036496350365	cluster_001900	GCA_002163005	Colwellia	Pseudopaline exporter CntI	True
+X00089_01650	297	PF00892	EamA	137	1.3e-34	117.1	3.3e-15	54.2	5	135	19	146	0.9562043795620438	cluster_001900	GCF_013214175	Colwellia	Pseudopaline exporter CntI	True
+X00089_01650	297	PF00892	EamA	137	1.3e-34	117.1	1e-19	68.9	2	134	158	287	0.9708029197080292	cluster_001900	GCF_013214175	Colwellia	Pseudopaline exporter CntI	True
+X00037_06295	283	PF00892	EamA	137	3.4e-32	109.3	2.2e-12	45.1	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014076955	Colwellia_A	Pseudopaline exporter CntI	True
+X00037_06295	283	PF00892	EamA	137	3.4e-32	109.3	3.7e-20	70.3	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014076955	Colwellia_A	Pseudopaline exporter CntI	True
+X00036_10890	283	PF00892	EamA	137	4.6e-32	108.8	3e-12	44.7	8	136	12	137	0.9416058394160584	cluster_001900	GCA_036960545	Colwellia_A	Pseudopaline exporter CntI	True
+X00036_10890	283	PF00892	EamA	137	4.6e-32	108.8	3.7e-20	70.3	3	130	149	273	0.9343065693430657	cluster_001900	GCA_036960545	Colwellia_A	Pseudopaline exporter CntI	True
+X00091_09710	290	PF00892	EamA	137	1.6e-31	107.1	2.9e-14	51.2	4	135	8	140	0.9635036496350365	cluster_001900	GCA_030754235	Colwellia	Pseudopaline exporter CntI	True
+X00091_09710	290	PF00892	EamA	137	1.6e-31	107.1	1.2e-17	62.1	2	134	152	281	0.9708029197080292	cluster_001900	GCA_030754235	Colwellia	Pseudopaline exporter CntI	True
+X00048_13000	283	PF00892	EamA	137	1.9e-31	106.8	3e-12	44.7	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014076845	Colwellia_A	Pseudopaline exporter CntI	True
+X00048_13000	283	PF00892	EamA	137	1.9e-31	106.8	1.6e-19	68.3	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014076845	Colwellia_A	Pseudopaline exporter CntI	True
+X00071_04605	290	PF00892	EamA	137	4.2e-31	105.7	8.4e-14	49.7	5	135	9	140	0.9562043795620438	cluster_001900	GCA_002162675	Colwellia	Pseudopaline exporter CntI	True
+X00071_04605	290	PF00892	EamA	137	4.2e-31	105.7	1.4e-17	62.0	2	134	152	281	0.9708029197080292	cluster_001900	GCA_002162675	Colwellia	Pseudopaline exporter CntI	True
+X00047_00395	283	PF00892	EamA	137	8.3e-31	104.8	1.4e-11	42.5	8	136	12	137	0.9416058394160584	cluster_001900	GCA_013215295	Colwellia_A	Pseudopaline exporter CntI	True
+X00047_00395	283	PF00892	EamA	137	8.3e-31	104.8	1.4e-19	68.4	3	130	149	273	0.9343065693430657	cluster_001900	GCA_013215295	Colwellia_A	Pseudopaline exporter CntI	True
+X00077_04865	293	PF00892	EamA	137	1.1e-30	104.4	4.9e-11	40.7	5	135	9	144	0.9562043795620438	cluster_001900	GCA_913058145	Colwellia	Pseudopaline exporter CntI	True
+X00077_04865	293	PF00892	EamA	137	1.1e-30	104.4	3.2e-19	67.3	2	134	156	285	0.9708029197080292	cluster_001900	GCA_913058145	Colwellia	Pseudopaline exporter CntI	True
+X00082_06610	290	PF00892	EamA	137	2.3e-30	103.3	2.3e-13	48.3	4	135	8	140	0.9635036496350365	cluster_001900	GCA_963974965	Colwellia	Pseudopaline exporter CntI	True
+X00082_06610	290	PF00892	EamA	137	2.3e-30	103.3	2.5e-17	61.1	2	134	152	281	0.9708029197080292	cluster_001900	GCA_963974965	Colwellia	Pseudopaline exporter CntI	True
+X00045_10615	283	PF00892	EamA	137	1.4e-29	100.8	2.6e-11	41.6	9	136	13	137	0.9343065693430657	cluster_001900	GCA_013215655	Colwellia_A	Pseudopaline exporter CntI	True
+X00045_10615	283	PF00892	EamA	137	1.4e-29	100.8	1.3e-18	65.2	2	130	148	273	0.9416058394160584	cluster_001900	GCA_013215655	Colwellia_A	Pseudopaline exporter CntI	True
+X00049_16010	283	PF00892	EamA	137	1.5e-29	100.7	9.3e-11	39.8	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014076785	Colwellia_A	Pseudopaline exporter CntI	True
+X00049_16010	283	PF00892	EamA	137	1.5e-29	100.7	4e-19	66.9	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014076785	Colwellia_A	Pseudopaline exporter CntI	True
+X00041_15695	283	PF00892	EamA	137	1.8e-29	100.4	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077325	Colwellia_A	Pseudopaline exporter CntI	True
+X00041_15695	283	PF00892	EamA	137	1.8e-29	100.4	4e-19	66.9	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077325	Colwellia_A	Pseudopaline exporter CntI	True
+X00042_03995	283	PF00892	EamA	137	1.8e-29	100.4	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077275	Colwellia_A	Pseudopaline exporter CntI	True
+X00042_03995	283	PF00892	EamA	137	1.8e-29	100.4	4e-19	66.9	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077275	Colwellia_A	Pseudopaline exporter CntI	True
+X00038_17915	283	PF00892	EamA	137	1.9e-29	100.3	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077545	Colwellia_A	Pseudopaline exporter CntI	True
+X00038_17915	283	PF00892	EamA	137	1.9e-29	100.3	4.3e-19	66.8	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077545	Colwellia_A	Pseudopaline exporter CntI	True
+X00039_03910	283	PF00892	EamA	137	1.9e-29	100.3	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077405	Colwellia_A	Pseudopaline exporter CntI	True
+X00039_03910	283	PF00892	EamA	137	1.9e-29	100.3	4.3e-19	66.8	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077405	Colwellia_A	Pseudopaline exporter CntI	True
+X00040_09785	283	PF00892	EamA	137	1.9e-29	100.3	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077345	Colwellia_A	Pseudopaline exporter CntI	True
+X00040_09785	283	PF00892	EamA	137	1.9e-29	100.3	4.3e-19	66.8	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077345	Colwellia_A	Pseudopaline exporter CntI	True
+X00043_13420	283	PF00892	EamA	137	1.9e-29	100.3	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077245	Colwellia_A	Pseudopaline exporter CntI	True
+X00043_13420	283	PF00892	EamA	137	1.9e-29	100.3	4.3e-19	66.8	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077245	Colwellia_A	Pseudopaline exporter CntI	True
+X00044_14930	283	PF00892	EamA	137	2e-29	100.3	1.1e-10	39.6	8	136	12	137	0.9416058394160584	cluster_001900	GCF_014077195	Colwellia_A	Pseudopaline exporter CntI	True
+X00044_14930	283	PF00892	EamA	137	2e-29	100.3	4.3e-19	66.8	3	130	149	273	0.9343065693430657	cluster_001900	GCF_014077195	Colwellia_A	Pseudopaline exporter CntI	True
+X00050_10990	283	PF00892	EamA	137	2e-29	100.3	1.3e-10	39.4	8	136	12	137	0.9416058394160584	cluster_001900	GCF_001767295	Colwellia_A	Pseudopaline exporter CntI	True
+X00050_10990	283	PF00892	EamA	137	2e-29	100.3	4e-19	66.9	3	130	149	273	0.9343065693430657	cluster_001900	GCF_001767295	Colwellia_A	Pseudopaline exporter CntI	True
+X00035_09275	283	PF00892	EamA	137	4.3e-29	99.2	1.5e-10	39.1	8	136	12	137	0.9416058394160584	cluster_001900	GCF_007954305	Colwellia_A	Pseudopaline exporter CntI	True
+X00035_09275	283	PF00892	EamA	137	4.3e-29	99.2	6.9e-19	66.2	3	130	149	273	0.9343065693430657	cluster_001900	GCF_007954305	Colwellia_A	Pseudopaline exporter CntI	True
+X00046_16875	283	PF00892	EamA	137	1.6e-28	97.3	4.8e-11	40.8	8	136	12	137	0.9416058394160584	cluster_001900	GCA_013215385	Colwellia_A	Pseudopaline exporter CntI	True
+X00046_16875	283	PF00892	EamA	137	1.6e-28	97.3	8.6e-18	62.6	3	130	149	273	0.9343065693430657	cluster_001900	GCA_013215385	Colwellia_A	Pseudopaline exporter CntI	True
+X00109_20200	287	PF00892	EamA	137	4.9e-27	92.6	3.1e-14	51.1	2	136	11	141	0.9854014598540146	cluster_009616	GCF_049932575	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00109_20200	287	PF00892	EamA	137	4.9e-27	92.6	3.1e-13	47.8	2	135	150	281	0.9781021897810219	cluster_009616	GCF_049932575	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00110_19760	287	PF00892	EamA	137	4.9e-27	92.6	3.1e-14	51.1	2	136	11	141	0.9854014598540146	cluster_009616	GCF_049933045	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00110_19760	287	PF00892	EamA	137	4.9e-27	92.6	3.1e-13	47.8	2	135	150	281	0.9781021897810219	cluster_009616	GCF_049933045	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00106_14865	287	PF00892	EamA	137	3.1e-26	90.0	1.8e-13	48.6	2	136	11	141	0.9854014598540146	cluster_009616	GCA_947488735	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00106_14865	287	PF00892	EamA	137	3.1e-26	90.0	3.4e-13	47.7	3	135	151	281	0.9708029197080292	cluster_009616	GCA_947488735	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00107_08785	287	PF00892	EamA	137	5.1e-26	89.3	1.9e-13	48.6	2	136	11	141	0.9854014598540146	cluster_009616	GCA_947500515	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00107_08785	287	PF00892	EamA	137	5.1e-26	89.3	5.4e-13	47.1	2	135	150	281	0.9781021897810219	cluster_009616	GCA_947500515	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00108_11905	287	PF00892	EamA	137	6e-26	89.0	1.8e-13	48.6	2	136	11	141	0.9854014598540146	cluster_009616	GCA_947500805	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00108_11905	287	PF00892	EamA	137	6e-26	89.0	6.6e-13	46.8	3	135	151	281	0.9708029197080292	cluster_009616	GCA_947500805	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00105_16000	287	PF00892	EamA	137	7.1e-26	88.8	1.9e-13	48.5	2	136	11	141	0.9854014598540146	cluster_009616	GCF_038900155	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00105_16000	287	PF00892	EamA	137	7.1e-26	88.8	7.4e-13	46.6	3	135	151	281	0.9708029197080292	cluster_009616	GCF_038900155	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00047_12480	289	PF00892	EamA	137	1.5e-25	87.8	4.4e-12	44.1	3	136	6	136	0.9781021897810219	cluster_004134	GCA_013215295	Colwellia_A	Pseudopaline exporter CntI	True
+X00047_12480	289	PF00892	EamA	137	1.5e-25	87.8	7.2e-14	49.9	2	134	143	271	0.9708029197080292	cluster_004134	GCA_013215295	Colwellia_A	Pseudopaline exporter CntI	True
+X00112_14465	287	PF00892	EamA	137	1.7e-25	87.6	9.8e-13	46.2	2	136	11	141	0.9854014598540146	cluster_009616	GCF_052061675	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00112_14465	287	PF00892	EamA	137	1.7e-25	87.6	3.4e-13	47.7	3	135	151	281	0.9708029197080292	cluster_009616	GCF_052061675	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00061_22580	298	PF00892	EamA	137	3.6e-25	86.5	2.2e-13	48.4	29	136	37	144	0.7883211678832117	cluster_014344	GCF_000012325	Colwellia	Pseudopaline exporter CntI	True
+X00061_22580	298	PF00892	EamA	137	3.6e-25	86.5	2.5e-11	41.7	2	134	154	280	0.9708029197080292	cluster_014344	GCF_000012325	Colwellia	Pseudopaline exporter CntI	True
+X00062_15520	298	PF00892	EamA	137	3.6e-25	86.5	2.2e-13	48.4	29	136	37	144	0.7883211678832117	cluster_014344	GCF_002836245	Colwellia	Pseudopaline exporter CntI	True
+X00062_15520	298	PF00892	EamA	137	3.6e-25	86.5	2.5e-11	41.7	2	134	154	280	0.9708029197080292	cluster_014344	GCF_002836245	Colwellia	Pseudopaline exporter CntI	True
+X00111_01750	279	PF00892	EamA	137	8.1e-25	85.4	5.8e-14	50.2	12	136	2	127	0.9124087591240876	cluster_002375	GCA_020630795	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00111_01750	279	PF00892	EamA	137	8.1e-25	85.4	3e-11	41.4	7	136	150	275	0.948905109489051	cluster_002375	GCA_020630795	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00073_12715	293	PF00892	EamA	137	2.6e-24	83.7	3.5e-16	57.4	2	136	10	146	0.9854014598540146	cluster_009616	GCA_016745015	Colwellia	Pseudopaline exporter CntI	True
+X00073_12715	293	PF00892	EamA	137	2.6e-24	83.7	1.5e-08	32.6	3	135	156	284	0.9708029197080292	cluster_009616	GCA_016745015	Colwellia	Pseudopaline exporter CntI	True
+X00109_09145	295	PF00892	EamA	137	3.5e-24	83.3	2.2e-14	51.6	4	136	13	142	0.9708029197080292	cluster_002375	GCF_049932575	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00109_09145	295	PF00892	EamA	137	3.5e-24	83.3	3.9e-10	37.8	6	136	165	291	0.9562043795620438	cluster_002375	GCF_049932575	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00110_10875	295	PF00892	EamA	137	3.5e-24	83.3	2.2e-14	51.6	4	136	13	142	0.9708029197080292	cluster_002375	GCF_049933045	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00110_10875	295	PF00892	EamA	137	3.5e-24	83.3	3.9e-10	37.8	6	136	165	291	0.9562043795620438	cluster_002375	GCF_049933045	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00098_01120	291	PF00892	EamA	137	4.1e-24	83.1	1.2e-15	55.6	4	136	13	142	0.9708029197080292	cluster_002375	GCA_042091395	Colwellia	Pseudopaline exporter CntI	True
+X00098_01120	291	PF00892	EamA	137	4.1e-24	83.1	1.8e-08	32.4	7	136	162	287	0.948905109489051	cluster_002375	GCA_042091395	Colwellia	Pseudopaline exporter CntI	True
+X00089_09715	276	PF00892	EamA	137	6.7e-24	82.4	2.5e-13	48.2	7	136	1	127	0.948905109489051	cluster_002375	GCF_013214175	Colwellia	Pseudopaline exporter CntI	True
+X00089_09715	276	PF00892	EamA	137	6.7e-24	82.4	1.9e-10	38.9	7	136	147	272	0.948905109489051	cluster_002375	GCF_013214175	Colwellia	Pseudopaline exporter CntI	True
+X00088_03320	276	PF00892	EamA	137	7e-24	82.3	3.3e-15	54.2	7	136	1	127	0.948905109489051	cluster_002375	GCA_013215465	Colwellia	Pseudopaline exporter CntI	True
+X00088_03320	276	PF00892	EamA	137	7e-24	82.3	7.1e-09	33.7	3	136	143	272	0.9781021897810219	cluster_002375	GCA_013215465	Colwellia	Pseudopaline exporter CntI	True
+X00065_01275	276	PF00892	EamA	137	1e-23	81.8	1e-14	52.6	7	136	1	127	0.948905109489051	cluster_002375	GCF_000764225	Colwellia	Pseudopaline exporter CntI	True
+X00065_01275	276	PF00892	EamA	137	1e-23	81.8	2.1e-09	35.4	4	136	144	272	0.9708029197080292	cluster_002375	GCF_000764225	Colwellia	Pseudopaline exporter CntI	True
+X00105_00690	295	PF00892	EamA	137	1.4e-23	81.4	5.6e-14	50.3	4	136	13	142	0.9708029197080292	cluster_002375	GCF_038900155	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00105_00690	295	PF00892	EamA	137	1.4e-23	81.4	5.8e-10	37.3	6	136	165	291	0.9562043795620438	cluster_002375	GCF_038900155	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00104_15985	295	PF00892	EamA	137	1.5e-23	81.3	1.3e-14	52.3	4	136	13	142	0.9708029197080292	cluster_002375	GCF_001957175	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00104_15985	295	PF00892	EamA	137	1.5e-23	81.3	2.8e-09	35.1	4	136	163	291	0.9708029197080292	cluster_002375	GCF_001957175	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00103_09255	295	PF00892	EamA	137	1.8e-23	81.0	1.7e-14	52.0	4	136	13	142	0.9708029197080292	cluster_002375	GCF_002000085	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00103_09255	295	PF00892	EamA	137	1.8e-23	81.0	2.8e-09	35.1	4	136	163	291	0.9708029197080292	cluster_002375	GCF_002000085	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00097_01600	276	PF00892	EamA	137	2e-23	80.8	1.6e-14	52.0	7	136	1	127	0.948905109489051	cluster_002375	GCA_002733765	Colwellia	Pseudopaline exporter CntI	True
+X00097_01600	276	PF00892	EamA	137	2e-23	80.8	3e-09	35.0	7	136	147	272	0.948905109489051	cluster_002375	GCA_002733765	Colwellia	Pseudopaline exporter CntI	True
+X00079_06095	276	PF00892	EamA	137	2.2e-23	80.8	2.4e-15	54.7	7	136	1	127	0.948905109489051	cluster_002375	GCA_913061365	Colwellia	Pseudopaline exporter CntI	True
+X00079_06095	276	PF00892	EamA	137	2.2e-23	80.8	3.1e-08	31.7	6	136	146	272	0.9562043795620438	cluster_002375	GCA_913061365	Colwellia	Pseudopaline exporter CntI	True
+X00106_18630	295	PF00892	EamA	137	2.3e-23	80.7	5.6e-14	50.3	4	136	13	142	0.9708029197080292	cluster_002375	GCA_947488735	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00106_18630	295	PF00892	EamA	137	2.3e-23	80.7	9.7e-10	36.5	6	136	165	291	0.9562043795620438	cluster_002375	GCA_947488735	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00112_17535	295	PF00892	EamA	137	2.3e-23	80.7	5.6e-14	50.3	4	136	13	142	0.9708029197080292	cluster_002375	GCF_052061675	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00112_17535	295	PF00892	EamA	137	2.3e-23	80.7	9.7e-10	36.5	6	136	165	291	0.9562043795620438	cluster_002375	GCF_052061675	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00107_07900	295	PF00892	EamA	137	2.5e-23	80.5	5.6e-14	50.3	4	136	13	142	0.9708029197080292	cluster_002375	GCA_947500515	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00107_07900	295	PF00892	EamA	137	2.5e-23	80.5	1.3e-09	36.1	6	136	165	291	0.9562043795620438	cluster_002375	GCA_947500515	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00051_03845	276	PF00892	EamA	137	3.1e-23	80.2	5.6e-15	53.5	7	136	1	127	0.948905109489051	cluster_002375	GCF_003333305	Colwellia	Pseudopaline exporter CntI	True
+X00051_03845	276	PF00892	EamA	137	3.1e-23	80.2	1.5e-08	32.7	3	136	143	272	0.9781021897810219	cluster_002375	GCF_003333305	Colwellia	Pseudopaline exporter CntI	True
+X00072_22210	296	PF00892	EamA	137	4.2e-23	79.8	7.5e-15	53.1	4	136	13	142	0.9708029197080292	cluster_002375	GCF_002836255	Colwellia	Pseudopaline exporter CntI	True
+X00072_22210	296	PF00892	EamA	137	4.2e-23	79.8	1.3e-08	32.9	6	136	166	292	0.9562043795620438	cluster_002375	GCF_002836255	Colwellia	Pseudopaline exporter CntI	True
+X00108_06815	295	PF00892	EamA	137	4.6e-23	79.7	5.6e-14	50.3	4	136	13	142	0.9708029197080292	cluster_002375	GCA_947500805	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00108_06815	295	PF00892	EamA	137	4.6e-23	79.7	2.2e-09	35.4	6	136	165	291	0.9562043795620438	cluster_002375	GCA_947500805	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00087_13585	276	PF00892	EamA	137	4.7e-23	79.7	2.9e-13	48.0	8	136	2	127	0.9416058394160584	cluster_002375	GCF_013215345	Colwellia	Pseudopaline exporter CntI	True
+X00087_13585	276	PF00892	EamA	137	4.7e-23	79.7	1.4e-09	36.1	7	136	147	272	0.948905109489051	cluster_002375	GCF_013215345	Colwellia	Pseudopaline exporter CntI	True
+X00068_01705	291	PF00892	EamA	137	5.1e-23	79.5	1.1e-14	52.6	4	136	13	142	0.9708029197080292	cluster_002375	GCF_002836775	Colwellia	Pseudopaline exporter CntI	True
+X00068_01705	291	PF00892	EamA	137	5.1e-23	79.5	1.4e-08	32.8	6	136	161	287	0.9562043795620438	cluster_002375	GCF_002836775	Colwellia	Pseudopaline exporter CntI	True
+X00063_19715	276	PF00892	EamA	137	5.6e-23	79.4	1.7e-13	48.7	7	136	1	127	0.948905109489051	cluster_002375	GCF_000764185	Colwellia	Pseudopaline exporter CntI	True
+X00063_19715	276	PF00892	EamA	137	5.6e-23	79.4	1.5e-09	36.0	7	136	147	272	0.948905109489051	cluster_002375	GCF_000764185	Colwellia	Pseudopaline exporter CntI	True
+X00113_20665	295	PF00892	EamA	137	5.7e-23	79.4	5.2e-14	50.4	4	136	13	142	0.9708029197080292	cluster_002375	GCA_048296855	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00113_20665	295	PF00892	EamA	137	5.7e-23	79.4	2.8e-09	35.1	4	136	163	291	0.9708029197080292	cluster_002375	GCA_048296855	Pseudocolwellia	Pseudopaline exporter CntI	True
+X00070_04405	281	PF00892	EamA	137	1e-22	78.6	7.3e-15	53.1	7	136	1	127	0.948905109489051	cluster_002375	GCA_047633255	Colwellia	Pseudopaline exporter CntI	True
+X00070_04405	281	PF00892	EamA	137	1e-22	78.6	4.7e-08	31.1	6	136	151	277	0.9562043795620438	cluster_002375	GCA_047633255	Colwellia	Pseudopaline exporter CntI	True
+X00064_06950	276	PF00892	EamA	137	1.4e-22	78.1	1.4e-14	52.2	7	136	1	127	0.948905109489051	cluster_002375	GCA_002163005	Colwellia	Pseudopaline exporter CntI	True
+X00064_06950	276	PF00892	EamA	137	1.4e-22	78.1	2.7e-08	31.9	6	136	146	272	0.9562043795620438	cluster_002375	GCA_002163005	Colwellia	Pseudopaline exporter CntI	True
+X00090_05325	310	PF00892	EamA	137	1.5e-22	78.0	4.2e-13	47.4	7	136	16	142	0.948905109489051	cluster_002375	GCF_018860585	Colwellia	Pseudopaline exporter CntI	True
+X00090_05325	310	PF00892	EamA	137	1.5e-22	78.0	2.5e-09	35.2	6	136	180	306	0.9562043795620438	cluster_002375	GCF_018860585	Colwellia	Pseudopaline exporter CntI	True
+X00076_05370	281	PF00892	EamA	137	1.9e-22	77.7	1.2e-12	45.9	11	136	6	132	0.9197080291970803	cluster_002375	GCA_913057925	Colwellia	Pseudopaline exporter CntI	True
+X00076_05370	281	PF00892	EamA	137	1.9e-22	77.7	6.9e-10	37.0	6	136	151	277	0.9562043795620438	cluster_002375	GCA_913057925	Colwellia	Pseudopaline exporter CntI	True
+X00075_10115	281	PF00892	EamA	137	3.4e-22	76.9	1.3e-14	52.3	7	136	1	127	0.948905109489051	cluster_002375	GCA_913049915	Colwellia	Pseudopaline exporter CntI	True
+X00075_10115	281	PF00892	EamA	137	3.4e-22	76.9	5.9e-08	30.8	6	136	151	277	0.9562043795620438	cluster_002375	GCA_913049915	Colwellia	Pseudopaline exporter CntI	True
+X00061_19400	276	PF00892	EamA	137	3.4e-22	76.9	2.3e-14	51.5	7	136	1	127	0.948905109489051	cluster_002375	GCF_000012325	Colwellia	Pseudopaline exporter CntI	True
+X00061_19400	276	PF00892	EamA	137	3.4e-22	76.9	6.8e-08	30.6	6	136	146	272	0.9562043795620438	cluster_002375	GCF_000012325	Colwellia	Pseudopaline exporter CntI	True
+X00062_11990	276	PF00892	EamA	137	3.4e-22	76.9	2.3e-14	51.5	7	136	1	127	0.948905109489051	cluster_002375	GCF_002836245	Colwellia	Pseudopaline exporter CntI	True
+X00062_11990	276	PF00892	EamA	137	3.4e-22	76.9	6.8e-08	30.6	6	136	146	272	0.9562043795620438	cluster_002375	GCF_002836245	Colwellia	Pseudopaline exporter CntI	True
+X00071_00030	291	PF00892	EamA	137	3.9e-22	76.7	2.2e-13	48.3	7	136	1	127	0.948905109489051	cluster_002375	GCA_002162675	Colwellia	Pseudopaline exporter CntI	True
+X00071_00030	291	PF00892	EamA	137	3.9e-22	76.7	4e-09	34.5	6	136	161	287	0.9562043795620438	cluster_002375	GCA_002162675	Colwellia	Pseudopaline exporter CntI	True
+X00054_15235	276	PF00892	EamA	137	5.7e-22	76.1	7.6e-14	49.8	7	136	1	127	0.948905109489051	cluster_002375	GCF_007954275	Colwellia	Pseudopaline exporter CntI	True
+X00054_15235	276	PF00892	EamA	137	5.7e-22	76.1	1.7e-08	32.5	6	136	146	272	0.9562043795620438	cluster_002375	GCF_007954275	Colwellia	Pseudopaline exporter CntI	True
+X00085_14795	286	PF00892	EamA	137	6.2e-22	76.0	1.5e-13	48.9	8	136	2	127	0.9416058394160584	cluster_002375	GCA_965305135	Colwellia	Pseudopaline exporter CntI	True
+X00085_14795	286	PF00892	EamA	137	6.2e-22	76.0	1.7e-08	32.5	6	136	156	282	0.9562043795620438	cluster_002375	GCA_965305135	Colwellia	Pseudopaline exporter CntI	True
+X00082_09470	281	PF00892	EamA	137	7.9e-22	75.7	3.6e-13	47.7	8	136	2	127	0.9416058394160584	cluster_002375	GCA_963974965	Colwellia	Pseudopaline exporter CntI	True
+X00082_09470	281	PF00892	EamA	137	7.9e-22	75.7	5.9e-09	34.0	4	136	149	277	0.9708029197080292	cluster_002375	GCA_963974965	Colwellia	Pseudopaline exporter CntI	True
+X00077_07070	281	PF00892	EamA	137	9e-22	75.5	4.2e-14	50.7	7	136	1	127	0.948905109489051	cluster_002375	GCA_913058145	Colwellia	Pseudopaline exporter CntI	True
+X00077_07070	281	PF00892	EamA	137	9e-22	75.5	1e-07	30.0	6	136	151	277	0.9562043795620438	cluster_002375	GCA_913058145	Colwellia	Pseudopaline exporter CntI	True
+X00084_09725	291	PF00892	EamA	137	9.6e-22	75.4	1.3e-13	49.1	4	136	13	142	0.9708029197080292	cluster_002375	GCA_965261045	Colwellia	Pseudopaline exporter CntI	True
+X00084_09725	291	PF00892	EamA	137	9.6e-22	75.4	2.9e-08	31.7	7	136	162	287	0.948905109489051	cluster_002375	GCA_965261045	Colwellia	Pseudopaline exporter CntI	True
+X00102_10275	281	PF00892	EamA	137	9.7e-22	75.4	2.8e-14	51.3	7	136	1	127	0.948905109489051	cluster_002375	GCA_003521815	Colwellia	Pseudopaline exporter CntI	True
+X00055_02400	311	PF00892	EamA	137	1e-21	75.4	1.9e-12	45.3	4	136	13	142	0.9708029197080292	cluster_002375	GCF_002843355	Colwellia	Pseudopaline exporter CntI	True
+X00055_02400	311	PF00892	EamA	137	1e-21	75.4	1.4e-09	36.0	6	136	181	307	0.9562043795620438	cluster_002375	GCF_002843355	Colwellia	Pseudopaline exporter CntI	True
+X00078_13055	276	PF00892	EamA	137	1.1e-21	75.2	7.8e-14	49.8	7	136	1	127	0.948905109489051	cluster_002375	GCA_913058405	Colwellia	Pseudopaline exporter CntI	True
+X00078_13055	276	PF00892	EamA	137	1.1e-21	75.2	3.4e-08	31.6	6	136	146	272	0.9562043795620438	cluster_002375	GCA_913058405	Colwellia	Pseudopaline exporter CntI	True
+X00069_17655	301	PF00892	EamA	137	1.3e-21	75.0	1.8e-13	48.6	4	136	13	142	0.9708029197080292	cluster_002375	GCF_009832865	Colwellia	Pseudopaline exporter CntI	True
+X00069_17655	301	PF00892	EamA	137	1.3e-21	75.0	1.7e-08	32.5	4	136	169	297	0.9708029197080292	cluster_002375	GCF_009832865	Colwellia	Pseudopaline exporter CntI	True
+X00059_13860	276	PF00892	EamA	137	1.6e-21	74.7	8.8e-13	46.4	8	136	2	127	0.9416058394160584	cluster_002375	GCF_000378625	Colwellia	Pseudopaline exporter CntI	True
+X00059_13860	276	PF00892	EamA	137	1.6e-21	74.7	9e-09	33.4	7	136	147	272	0.948905109489051	cluster_002375	GCF_000378625	Colwellia	Pseudopaline exporter CntI	True
+X00095_08980	276	PF00892	EamA	137	1.8e-21	74.6	7.6e-14	49.8	7	136	1	127	0.948905109489051	cluster_002375	GCA_040779365	Colwellia	Pseudopaline exporter CntI	True
+X00095_08980	276	PF00892	EamA	137	1.8e-21	74.6	3.1e-07	28.4	2	136	142	272	0.9854014598540146	cluster_002375	GCA_040779365	Colwellia	Pseudopaline exporter CntI	True
+X00083_00615	306	PF00892	EamA	137	2.3e-21	74.2	1.9e-13	48.6	4	136	13	142	0.9708029197080292	cluster_002375	GCA_964022375	Colwellia	Pseudopaline exporter CntI	True
+X00083_00615	306	PF00892	EamA	137	2.3e-21	74.2	2.8e-08	31.8	4	136	174	302	0.9708029197080292	cluster_002375	GCA_964022375	Colwellia	Pseudopaline exporter CntI	True
+X00055_02360	290	PF00892	EamA	137	3.5e-21	73.6	2.6e-12	44.8	3	136	9	139	0.9781021897810219	cluster_004134	GCF_002843355	Colwellia	Pseudopaline exporter CntI	True
+X00055_02360	290	PF00892	EamA	137	3.5e-21	73.6	2.9e-09	35.0	1	130	145	270	0.948905109489051	cluster_004134	GCF_002843355	Colwellia	Pseudopaline exporter CntI	True
+X00060_00750	291	PF00892	EamA	137	7.8e-21	72.5	2.3e-14	51.5	4	136	13	142	0.9708029197080292	cluster_002375	GCF_005885605	Colwellia	Pseudopaline exporter CntI	True
+X00101_11730	291	PF00892	EamA	137	8e-21	72.4	2e-13	48.5	4	135	13	141	0.9635036496350365	cluster_002375	GCF_001440345	Colwellia	Pseudopaline exporter CntI	True
+X00101_11730	291	PF00892	EamA	137	8e-21	72.4	1.8e-07	29.2	7	136	162	287	0.948905109489051	cluster_002375	GCF_001440345	Colwellia	Pseudopaline exporter CntI	True
+X00092_10080	306	PF00892	EamA	137	1.5e-20	71.6	4.4e-13	47.4	4	136	13	142	0.9708029197080292	cluster_002375	GCF_030547125	Colwellia	Pseudopaline exporter CntI	True
+X00092_10080	306	PF00892	EamA	137	1.5e-20	71.6	1.1e-07	29.8	4	136	174	302	0.9708029197080292	cluster_002375	GCF_030547125	Colwellia	Pseudopaline exporter CntI	True
+X00093_14325	306	PF00892	EamA	137	1.5e-20	71.6	4.4e-13	47.4	4	136	13	142	0.9708029197080292	cluster_002375	GCF_030547765	Colwellia	Pseudopaline exporter CntI	True
+X00093_14325	306	PF00892	EamA	137	1.5e-20	71.6	1.1e-07	29.8	4	136	174	302	0.9708029197080292	cluster_002375	GCF_030547765	Colwellia	Pseudopaline exporter CntI	True
+X00086_14350	316	PF00892	EamA	137	1.8e-20	71.3	4.7e-13	47.3	4	136	13	142	0.9708029197080292	cluster_002375	GCF_030547295	Colwellia	Pseudopaline exporter CntI	True
+X00086_14350	316	PF00892	EamA	137	1.8e-20	71.3	1.3e-07	29.7	4	136	184	312	0.9708029197080292	cluster_002375	GCF_030547295	Colwellia	Pseudopaline exporter CntI	True
+X00094_00350	291	PF00892	EamA	137	2e-20	71.2	6.2e-13	46.9	8	136	2	127	0.9416058394160584	cluster_002375	GCF_040362745	Colwellia	Pseudopaline exporter CntI	True
+X00094_00350	291	PF00892	EamA	137	2e-20	71.2	2e-07	29.1	7	136	162	287	0.948905109489051	cluster_002375	GCF_040362745	Colwellia	Pseudopaline exporter CntI	True
+X00057_12545	276	PF00892	EamA	137	6.1e-20	69.6	9.5e-13	46.3	7	136	1	127	0.948905109489051	cluster_002375	GCF_001432325	Colwellia	Pseudopaline exporter CntI	True
+X00057_12545	276	PF00892	EamA	137	6.1e-20	69.6	3.4e-07	28.3	7	136	147	272	0.948905109489051	cluster_002375	GCF_001432325	Colwellia	Pseudopaline exporter CntI	True
+X00058_15130	276	PF00892	EamA	137	6.1e-20	69.6	9.5e-13	46.3	7	136	1	127	0.948905109489051	cluster_002375	GCF_001444365	Colwellia	Pseudopaline exporter CntI	True
+X00058_15130	276	PF00892	EamA	137	6.1e-20	69.6	3.4e-07	28.3	7	136	147	272	0.948905109489051	cluster_002375	GCF_001444365	Colwellia	Pseudopaline exporter CntI	True
+X00060_04660	290	PF00892	EamA	137	2.7e-17	61.0	2.5e-11	41.7	3	136	9	138	0.9781021897810219	cluster_004134	GCF_005885605	Colwellia	Pseudopaline exporter CntI	True
+X00085_10680	292	PF00892	EamA	137	1.7e-16	58.4	7.7e-13	46.6	3	136	9	138	0.9781021897810219	cluster_004134	GCA_965305135	Colwellia	Pseudopaline exporter CntI	True
+X00007_11615	290	PF00892	EamA	137	1.8e-16	58.4	2.6e-11	41.6	3	136	9	138	0.9781021897810219	cluster_004134	GCA_051302675	Cognaticolwellia	Pseudopaline exporter CntI	True
+X00009_10575	290	PF00892	EamA	137	1.8e-16	58.4	2.6e-11	41.6	3	136	9	138	0.9781021897810219	cluster_004134	GCA_913060935	Cognaticolwellia	Pseudopaline exporter CntI	True
+X00010_13510	290	PF00892	EamA	137	1.8e-16	58.4	2.6e-11	41.6	3	136	9	138	0.9781021897810219	cluster_004134	GCF_002104515	Cognaticolwellia	Pseudopaline exporter CntI	True
+X00012_01890	290	PF00892	EamA	137	1.8e-16	58.4	2.6e-11	41.6	3	136	9	138	0.9781021897810219	cluster_004134	GCF_014077595	Cognaticolwellia	Pseudopaline exporter CntI	True
+X00016_15750	290	PF00892	EamA	137	1.8e-16	58.4	2.6e-11	41.6	3	136	9	138	0.9781021897810219	cluster_004134	GCA_913061445	Cognaticolwellia	Pseudopaline exporter CntI	True
+X00072_08160	289	PF00892	EamA	137	5.1e-16	56.9	1.4e-10	39.3	2	136	8	138	0.9854014598540146	cluster_004134	GCF_002836255	Colwellia	Pseudopaline exporter CntI	True
+X00087_07405	286	PF00892	EamA	137	1e-15	55.9	4e-09	34.5	4	136	10	138	0.9708029197080292	cluster_004134	GCF_013215345	Colwellia	Pseudopaline exporter CntI	True
+X00087_07405	286	PF00892	EamA	137	1e-15	55.9	5.8e-07	27.5	2	131	145	270	0.948905109489051	cluster_004134	GCF_013215345	Colwellia	Pseudopaline exporter CntI	True
+X00089_02200	286	PF00892	EamA	137	2e-15	54.9	1.2e-08	33.0	4	136	10	138	0.9708029197080292	cluster_004134	GCF_013214175	Colwellia	Pseudopaline exporter CntI	True
+X00089_02200	286	PF00892	EamA	137	2e-15	54.9	3.9e-07	28.1	2	131	145	270	0.948905109489051	cluster_004134	GCF_013214175	Colwellia	Pseudopaline exporter CntI	True
+X00068_19340	289	PF00892	EamA	137	4.9e-15	53.7	7.6e-10	36.9	2	136	8	138	0.9854014598540146	cluster_004134	GCF_002836775	Colwellia	Pseudopaline exporter CntI	True
+X00068_12235	273	PF03575	Peptidase_S51	206	1.4e-30	104.3	1.7e-30	104.0	5	204	19	217	0.970873786407767	cluster_005148	GCF_002836775	Colwellia	Cyanophycinase	True
+X00022_05380	274	PF03575	Peptidase_S51	206	2.5e-26	90.4	3e-26	90.1	15	199	27	212	0.8980582524271845	cluster_005148	GCF_007954265	Cognaticolwellia	Cyanophycinase	True
+X00029_14835	274	PF03575	Peptidase_S51	206	3.8e-26	89.8	4.8e-26	89.5	15	202	27	215	0.912621359223301	cluster_005148	GCF_014076985	Cognaticolwellia	Cyanophycinase	True
+X00024_14425	274	PF03575	Peptidase_S51	206	6.9e-26	89.0	8.5e-26	88.7	15	199	27	212	0.8980582524271845	cluster_005148	GCF_014077185	Cognaticolwellia	Cyanophycinase	True
+X00011_01975	274	PF03575	Peptidase_S51	206	9e-26	88.6	1.1e-25	88.3	14	201	26	214	0.912621359223301	cluster_005148	GCA_002104535	Cognaticolwellia	Cyanophycinase	True
+X00025_10365	274	PF03575	Peptidase_S51	206	1e-25	88.4	1.2e-25	88.1	15	201	27	214	0.9077669902912622	cluster_005148	GCF_014077095	Cognaticolwellia	Cyanophycinase	True
+X00021_10780	274	PF03575	Peptidase_S51	206	1.1e-25	88.3	1.3e-25	88.0	15	201	27	214	0.9077669902912622	cluster_005148	GCF_014077505	Cognaticolwellia	Cyanophycinase	True
+X00012_13585	274	PF03575	Peptidase_S51	206	1.1e-25	88.2	1.4e-25	88.0	15	201	27	214	0.9077669902912622	cluster_005148	GCF_014077595	Cognaticolwellia	Cyanophycinase	True
+X00028_10455	274	PF03575	Peptidase_S51	206	1.9e-25	87.5	2.3e-25	87.2	15	201	27	214	0.9077669902912622	cluster_005148	GCF_014077005	Cognaticolwellia	Cyanophycinase	True
+X00026_13640	274	PF03575	Peptidase_S51	206	2.1e-25	87.4	2.7e-25	87.1	15	201	27	214	0.9077669902912622	cluster_005148	GCF_014077085	Cognaticolwellia	Cyanophycinase	True
+X00027_07445	274	PF03575	Peptidase_S51	206	2.1e-25	87.4	2.7e-25	87.1	15	201	27	214	0.9077669902912622	cluster_005148	GCF_014077065	Cognaticolwellia	Cyanophycinase	True
+X00016_05265	274	PF03575	Peptidase_S51	206	2.9e-25	86.9	3.6e-25	86.6	15	201	27	214	0.9077669902912622	cluster_005148	GCA_913061445	Cognaticolwellia	Cyanophycinase	True
+X00018_12855	274	PF03575	Peptidase_S51	206	2.9e-25	86.9	3.6e-25	86.6	15	201	27	214	0.9077669902912622	cluster_005148	GCA_963974095	Cognaticolwellia	Cyanophycinase	True
+X00020_12035	274	PF03575	Peptidase_S51	206	4.2e-25	86.4	5.2e-25	86.1	16	201	28	214	0.9029126213592233	cluster_005148	GCA_963977145	Cognaticolwellia	Cyanophycinase	True
+X00038_14090	275	PF03575	Peptidase_S51	206	9.9e-25	85.2	1.3e-24	84.8	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077545	Colwellia_A	Cyanophycinase	True
+X00039_19025	275	PF03575	Peptidase_S51	206	9.9e-25	85.2	1.3e-24	84.8	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077405	Colwellia_A	Cyanophycinase	True
+X00040_17060	275	PF03575	Peptidase_S51	206	9.9e-25	85.2	1.3e-24	84.8	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077345	Colwellia_A	Cyanophycinase	True
+X00042_14485	275	PF03575	Peptidase_S51	206	9.9e-25	85.2	1.3e-24	84.8	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077275	Colwellia_A	Cyanophycinase	True
+X00004_11755	274	PF03575	Peptidase_S51	206	1.1e-24	85.1	1.3e-24	84.8	15	198	27	211	0.8932038834951457	cluster_005148	GCF_002076895	Cognaticolwellia	Cyanophycinase	True
+X00041_12860	275	PF03575	Peptidase_S51	206	1.1e-24	85.1	1.4e-24	84.7	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077325	Colwellia_A	Cyanophycinase	True
+X00043_16495	275	PF03575	Peptidase_S51	206	1.1e-24	85.1	1.4e-24	84.7	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077245	Colwellia_A	Cyanophycinase	True
+X00044_17045	275	PF03575	Peptidase_S51	206	1.1e-24	85.1	1.4e-24	84.7	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014077195	Colwellia_A	Cyanophycinase	True
+X00070_18285	274	PF03575	Peptidase_S51	206	1.1e-24	85.0	1.4e-24	84.7	16	201	28	214	0.9029126213592233	cluster_005148	GCA_047633255	Colwellia	Cyanophycinase	True
+X00049_07805	275	PF03575	Peptidase_S51	206	1.2e-24	85.0	1.5e-24	84.6	16	201	28	214	0.9029126213592233	cluster_005148	GCF_014076785	Colwellia_A	Cyanophycinase	True
+X00061_08505	274	PF03575	Peptidase_S51	206	1.3e-24	84.8	1.6e-24	84.5	16	199	28	212	0.8932038834951457	cluster_005148	GCF_000012325	Colwellia	Cyanophycinase	True
+X00062_22210	274	PF03575	Peptidase_S51	206	1.3e-24	84.8	1.6e-24	84.5	16	199	28	212	0.8932038834951457	cluster_005148	GCF_002836245	Colwellia	Cyanophycinase	True
+X00035_05405	275	PF03575	Peptidase_S51	206	1.3e-24	84.8	1.7e-24	84.4	16	201	28	214	0.9029126213592233	cluster_005148	GCF_007954305	Colwellia_A	Cyanophycinase	True
+X00082_00950	274	PF03575	Peptidase_S51	206	1.4e-24	84.7	1.7e-24	84.4	16	201	28	214	0.9029126213592233	cluster_005148	GCA_963974965	Colwellia	Cyanophycinase	True
+X00054_07330	274	PF03575	Peptidase_S51	206	1.5e-24	84.6	1.9e-24	84.3	16	199	28	212	0.8932038834951457	cluster_005148	GCF_007954275	Colwellia	Cyanophycinase	True
+X00064_16155	274	PF03575	Peptidase_S51	206	2.6e-24	83.8	3.3e-24	83.5	16	199	28	212	0.8932038834951457	cluster_005148	GCA_002163005	Colwellia	Cyanophycinase	True
+X00047_04345	274	PF03575	Peptidase_S51	206	3.5e-24	83.4	4.5e-24	83.0	11	203	23	216	0.9368932038834952	cluster_005148	GCA_013215295	Colwellia_A	Cyanophycinase	True
+X00014_03130	229	PF03575	Peptidase_S51	206	1.3e-21	75.0	1.5e-21	74.8	36	201	3	169	0.8058252427184466	cluster_005148	GCF_003061515	Cognaticolwellia	Cyanophycinase	True
+X00050_13720	230	PF03575	Peptidase_S51	206	1.2e-20	71.8	1.5e-20	71.6	36	201	3	169	0.8058252427184466	cluster_005148	GCF_001767295	Colwellia_A	Cyanophycinase	True
+X00034_12130	205	PF03575	Peptidase_S51	206	8.3e-19	65.8	1e-18	65.5	76	199	21	143	0.6019417475728155	cluster_005148	GCF_002077175	Cognaticolwellia	Cyanophycinase	True
+X00022_05290	270	PF01497	Peripla_BP_2	236	2.3e-35	119.9	2.8e-35	119.7	1	234	13	241	0.9915254237288136	cluster_004894	GCF_007954265	Cognaticolwellia	Vitamin B12-binding protein	True
+X00020_13335	272	PF01497	Peripla_BP_2	236	2.9e-35	119.6	3.4e-35	119.4	1	234	13	241	0.9915254237288136	cluster_004894	GCA_963977145	Cognaticolwellia	Vitamin B12-binding protein	True
+X00007_06325	270	PF01497	Peripla_BP_2	236	3e-35	119.5	3.6e-35	119.3	1	234	13	241	0.9915254237288136	cluster_004894	GCA_051302675	Cognaticolwellia	Vitamin B12-binding protein	True
+X00008_05255	270	PF01497	Peripla_BP_2	236	3e-35	119.5	3.6e-35	119.3	1	234	13	241	0.9915254237288136	cluster_004894	GCA_036960245	Cognaticolwellia	Vitamin B12-binding protein	True
+X00009_05390	270	PF01497	Peripla_BP_2	236	3e-35	119.5	3.6e-35	119.3	1	234	13	241	0.9915254237288136	cluster_004894	GCA_913060935	Cognaticolwellia	Vitamin B12-binding protein	True
+X00010_09110	270	PF01497	Peripla_BP_2	236	3e-35	119.5	3.6e-35	119.3	1	234	13	241	0.9915254237288136	cluster_004894	GCF_002104515	Cognaticolwellia	Vitamin B12-binding protein	True
+X00034_14695	270	PF01497	Peripla_BP_2	236	4e-35	119.1	4.8e-35	118.9	1	234	13	241	0.9915254237288136	cluster_004894	GCF_002077175	Cognaticolwellia	Vitamin B12-binding protein	True
+X00021_10710	270	PF01497	Peripla_BP_2	236	5.1e-35	118.8	6.1e-35	118.5	1	234	13	241	0.9915254237288136	cluster_004894	GCF_014077505	Cognaticolwellia	Vitamin B12-binding protein	True
+X00012_12805	270	PF01497	Peripla_BP_2	236	5.7e-35	118.6	6.7e-35	118.4	1	234	13	241	0.9915254237288136	cluster_004894	GCF_014077595	Cognaticolwellia	Vitamin B12-binding protein	True
+X00018_02155	270	PF01497	Peripla_BP_2	236	8.7e-35	118.0	1e-34	117.8	1	234	13	241	0.9915254237288136	cluster_004894	GCA_963974095	Cognaticolwellia	Vitamin B12-binding protein	True
+X00026_13545	269	PF01497	Peripla_BP_2	236	1e-34	117.8	1.3e-34	117.5	1	234	12	240	0.9915254237288136	cluster_004894	GCF_014077085	Cognaticolwellia	Vitamin B12-binding protein	True
+X00014_03220	270	PF01497	Peripla_BP_2	236	1.3e-34	117.4	1.6e-34	117.2	1	234	13	241	0.9915254237288136	cluster_004894	GCF_003061515	Cognaticolwellia	Vitamin B12-binding protein	True
+X00016_13725	270	PF01497	Peripla_BP_2	236	1.3e-34	117.4	1.6e-34	117.2	1	234	13	241	0.9915254237288136	cluster_004894	GCA_913061445	Cognaticolwellia	Vitamin B12-binding protein	True
+X00030_10555	274	PF01497	Peripla_BP_2	236	1.4e-34	117.3	1.8e-34	117.0	1	234	13	241	0.9915254237288136	cluster_004894	GCA_049614565	Cognaticolwellia	Vitamin B12-binding protein	True
+X00001_08715	270	PF01497	Peripla_BP_2	236	2e-34	116.9	2.3e-34	116.6	1	233	13	240	0.9872881355932204	cluster_004894	GCA_963974895	Cognaticolwellia	Vitamin B12-binding protein	True
+X00002_09460	270	PF01497	Peripla_BP_2	236	2e-34	116.9	2.3e-34	116.6	1	233	13	240	0.9872881355932204	cluster_004894	GCA_965199085	Cognaticolwellia	Vitamin B12-binding protein	True
+X00029_14745	270	PF01497	Peripla_BP_2	236	3.9e-34	115.9	4.6e-34	115.7	1	234	13	241	0.9915254237288136	cluster_004894	GCF_014076985	Cognaticolwellia	Vitamin B12-binding protein	True
+X00025_10455	270	PF01497	Peripla_BP_2	236	4.3e-34	115.8	5.1e-34	115.5	1	234	13	241	0.9915254237288136	cluster_004894	GCF_014077095	Cognaticolwellia	Vitamin B12-binding protein	True
+X00024_14335	269	PF01497	Peripla_BP_2	236	7e-34	115.1	8.4e-34	114.8	1	234	12	240	0.9915254237288136	cluster_004894	GCF_014077185	Cognaticolwellia	Vitamin B12-binding protein	True
+X00003_04665	270	PF01497	Peripla_BP_2	236	7.2e-34	115.0	8.6e-34	114.8	1	233	13	240	0.9872881355932204	cluster_004894	GCF_002104435	Cognaticolwellia	Vitamin B12-binding protein	True
+X00027_07355	269	PF01497	Peripla_BP_2	236	7.7e-34	114.9	9.3e-34	114.7	1	234	12	240	0.9915254237288136	cluster_004894	GCF_014077065	Cognaticolwellia	Vitamin B12-binding protein	True
+X00004_14195	270	PF01497	Peripla_BP_2	236	7.9e-34	114.9	9.4e-34	114.7	1	234	13	241	0.9915254237288136	cluster_004894	GCF_002076895	Cognaticolwellia	Vitamin B12-binding protein	True
+X00028_10360	269	PF01497	Peripla_BP_2	236	8.2e-34	114.9	9.8e-34	114.6	1	234	12	240	0.9915254237288136	cluster_004894	GCF_014077005	Cognaticolwellia	Vitamin B12-binding protein	True
+X00019_14700	270	PF01497	Peripla_BP_2	236	1e-33	114.5	1.2e-33	114.3	1	233	13	240	0.9872881355932204	cluster_004894	GCA_963977045	Cognaticolwellia	Vitamin B12-binding protein	True
+X00082_07485	281	PF01497	Peripla_BP_2	236	1e-33	114.5	1.2e-33	114.3	1	235	28	257	0.9957627118644068	cluster_000424	GCA_963974965	Colwellia	Vitamin B12-binding protein	True
+X00023_15385	270	PF01497	Peripla_BP_2	236	1.2e-33	114.3	1.4e-33	114.0	1	233	13	240	0.9872881355932204	cluster_004894	GCF_024585285	Cognaticolwellia	Vitamin B12-binding protein	True
+X00031_08865	272	PF01497	Peripla_BP_2	236	1.3e-33	114.2	1.6e-33	113.9	1	234	13	241	0.9915254237288136	cluster_004894	GCA_049642265	Cognaticolwellia	Vitamin B12-binding protein	True
+X00015_00885	275	PF01497	Peripla_BP_2	236	1.5e-33	114.0	1.8e-33	113.8	1	233	13	240	0.9872881355932204	cluster_004894	GCA_913058395	Cognaticolwellia	Vitamin B12-binding protein	True
+X00033_03065	270	PF01497	Peripla_BP_2	236	6.4e-33	111.9	8e-33	111.6	1	233	13	240	0.9872881355932204	cluster_004894	GCA_041613215	Cognaticolwellia	Vitamin B12-binding protein	True
+X00013_03660	272	PF01497	Peripla_BP_2	236	9.9e-33	111.3	1.2e-32	111.1	1	234	13	241	0.9915254237288136	cluster_004894	GCF_003971255	Cognaticolwellia	Vitamin B12-binding protein	True
+X00021_01370	297	PF01497	Peripla_BP_2	236	5.3e-32	108.9	6.3e-32	108.7	1	234	40	263	0.9915254237288136	cluster_000424	GCF_014077505	Cognaticolwellia	Vitamin B12-binding protein	True
+X00056_07475	276	PF01497	Peripla_BP_2	236	8.6e-32	108.2	9.8e-32	108.1	1	235	28	252	0.9957627118644068	cluster_000424	GCF_006439335	Colwellia	Vitamin B12-binding protein	True
+X00030_09080	293	PF01497	Peripla_BP_2	236	1.4e-31	107.5	1.8e-31	107.2	1	235	37	261	0.9957627118644068	cluster_000424	GCA_049614565	Cognaticolwellia	Vitamin B12-binding protein	True
+X00085_09330	276	PF01497	Peripla_BP_2	236	1.6e-31	107.3	1.9e-31	107.1	1	235	28	252	0.9957627118644068	cluster_000424	GCA_965305135	Colwellia	Vitamin B12-binding protein	True
+X00012_18385	302	PF01497	Peripla_BP_2	236	2e-31	107.1	2.4e-31	106.8	1	235	40	264	0.9957627118644068	cluster_000424	GCF_014077595	Cognaticolwellia	Vitamin B12-binding protein	True
+X00016_08495	302	PF01497	Peripla_BP_2	236	2e-31	107.1	2.4e-31	106.8	1	235	40	264	0.9957627118644068	cluster_000424	GCA_913061445	Cognaticolwellia	Vitamin B12-binding protein	True
+X00071_09330	302	PF01497	Peripla_BP_2	236	3.3e-31	106.3	4e-31	106.1	1	235	54	278	0.9957627118644068	cluster_000424	GCA_002162675	Colwellia	Vitamin B12-binding protein	True
+X00018_08675	302	PF01497	Peripla_BP_2	236	4.6e-31	105.8	5.8e-31	105.5	1	235	40	264	0.9957627118644068	cluster_000424	GCA_963974095	Cognaticolwellia	Vitamin B12-binding protein	True
+X00014_13265	302	PF01497	Peripla_BP_2	236	4.7e-31	105.8	5.8e-31	105.5	1	235	40	264	0.9957627118644068	cluster_000424	GCF_003061515	Cognaticolwellia	Vitamin B12-binding protein	True
+X00099_16030	276	PF01497	Peripla_BP_2	236	9.6e-31	104.8	1.1e-30	104.6	1	235	28	252	0.9957627118644068	cluster_000424	GCF_003545765	Colwellia	Vitamin B12-binding protein	True
+X00090_12180	297	PF01497	Peripla_BP_2	236	1.9e-30	103.8	2.3e-30	103.6	1	231	29	249	0.9788135593220338	cluster_000424	GCF_018860585	Colwellia	Vitamin B12-binding protein	True
+X00041_09235	279	PF01497	Peripla_BP_2	236	2.5e-30	103.4	2.9e-30	103.2	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077325	Colwellia_A	Vitamin B12-binding protein	True
+X00049_15575	279	PF01497	Peripla_BP_2	236	3.3e-30	103.0	3.8e-30	102.8	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014076785	Colwellia_A	Vitamin B12-binding protein	True
+X00035_06070	279	PF01497	Peripla_BP_2	236	3.6e-30	102.9	4.1e-30	102.7	1	235	31	255	0.9957627118644068	cluster_000424	GCF_007954305	Colwellia_A	Vitamin B12-binding protein	True
+X00020_02950	297	PF01497	Peripla_BP_2	236	3.7e-30	102.9	4.4e-30	102.7	1	235	40	264	0.9957627118644068	cluster_000424	GCA_963977145	Cognaticolwellia	Vitamin B12-binding protein	True
+X00038_10540	279	PF01497	Peripla_BP_2	236	3.9e-30	102.8	4.5e-30	102.6	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077545	Colwellia_A	Vitamin B12-binding protein	True
+X00040_06110	279	PF01497	Peripla_BP_2	236	3.9e-30	102.8	4.5e-30	102.6	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077345	Colwellia_A	Vitamin B12-binding protein	True
+X00042_08750	279	PF01497	Peripla_BP_2	236	3.9e-30	102.8	4.5e-30	102.6	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077275	Colwellia_A	Vitamin B12-binding protein	True
+X00043_17885	279	PF01497	Peripla_BP_2	236	3.9e-30	102.8	4.5e-30	102.6	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077245	Colwellia_A	Vitamin B12-binding protein	True
+X00044_05580	279	PF01497	Peripla_BP_2	236	3.9e-30	102.8	4.5e-30	102.6	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077195	Colwellia_A	Vitamin B12-binding protein	True
+X00050_14380	279	PF01497	Peripla_BP_2	236	3.9e-30	102.8	4.5e-30	102.6	1	235	31	255	0.9957627118644068	cluster_000424	GCF_001767295	Colwellia_A	Vitamin B12-binding protein	True
+X00036_03345	279	PF01497	Peripla_BP_2	236	4.9e-30	102.5	5.7e-30	102.3	1	235	31	255	0.9957627118644068	cluster_000424	GCA_036960545	Colwellia_A	Vitamin B12-binding protein	True
+X00037_04425	279	PF01497	Peripla_BP_2	236	4.9e-30	102.5	5.7e-30	102.3	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014076955	Colwellia_A	Vitamin B12-binding protein	True
+X00048_17740	283	PF01497	Peripla_BP_2	236	5.1e-30	102.4	5.9e-30	102.2	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014076845	Colwellia_A	Vitamin B12-binding protein	True
+X00039_09255	279	PF01497	Peripla_BP_2	236	5.2e-30	102.4	6e-30	102.2	1	235	31	255	0.9957627118644068	cluster_000424	GCF_014077405	Colwellia_A	Vitamin B12-binding protein	True
+X00051_04930	275	PF01497	Peripla_BP_2	236	5.3e-30	102.4	6.2e-30	102.2	1	235	27	251	0.9957627118644068	cluster_000424	GCF_003333305	Colwellia	Vitamin B12-binding protein	True
+X00031_08830	297	PF01497	Peripla_BP_2	236	6.9e-30	102.0	8.5e-30	101.7	1	235	40	264	0.9957627118644068	cluster_000424	GCA_049642265	Cognaticolwellia	Vitamin B12-binding protein	True
+X00047_09205	279	PF01497	Peripla_BP_2	236	8.7e-30	101.7	9.9e-30	101.5	1	235	31	255	0.9957627118644068	cluster_000424	GCA_013215295	Colwellia_A	Vitamin B12-binding protein	True
+X00094_01295	286	PF01497	Peripla_BP_2	236	1.3e-29	101.1	1.6e-29	100.8	1	230	32	251	0.9745762711864406	cluster_000424	GCF_040362745	Colwellia	Vitamin B12-binding protein	True
+X00100_03895	297	PF01497	Peripla_BP_2	236	1.3e-29	101.1	1.8e-29	100.6	1	230	40	259	0.9745762711864406	cluster_000424	GCA_051531915	Colwellia	Vitamin B12-binding protein	True
+X00013_14650	297	PF01497	Peripla_BP_2	236	1.6e-29	100.8	2e-29	100.5	1	235	40	264	0.9957627118644068	cluster_000424	GCF_003971255	Cognaticolwellia	Vitamin B12-binding protein	True
+X00015_07365	294	PF01497	Peripla_BP_2	236	2.2e-29	100.4	2.7e-29	100.1	1	235	38	262	0.9957627118644068	cluster_000424	GCA_913058395	Cognaticolwellia	Vitamin B12-binding protein	True
+X00079_02290	284	PF01497	Peripla_BP_2	236	2.5e-29	100.1	2.9e-29	100.0	1	235	36	260	0.9957627118644068	cluster_000424	GCA_913061365	Colwellia	Vitamin B12-binding protein	True
+X00046_15975	284	PF01497	Peripla_BP_2	236	3.1e-29	99.9	3.6e-29	99.6	1	235	36	260	0.9957627118644068	cluster_000424	GCA_013215385	Colwellia_A	Vitamin B12-binding protein	True
+X00091_07495	292	PF01497	Peripla_BP_2	236	3.8e-29	99.6	4.4e-29	99.4	1	231	34	254	0.9788135593220338	cluster_000424	GCA_030754235	Colwellia	Vitamin B12-binding protein	True
+X00080_01255	294	PF01497	Peripla_BP_2	236	4.4e-29	99.4	5.2e-29	99.1	1	230	32	251	0.9745762711864406	cluster_000424	GCA_913062815	Colwellia	Vitamin B12-binding protein	True
+X00081_08270	274	PF01497	Peripla_BP_2	236	5.4e-29	99.1	6.1e-29	98.9	1	235	26	250	0.9957627118644068	cluster_000424	GCA_963933725	Colwellia	Vitamin B12-binding protein	True
+X00073_07625	284	PF01497	Peripla_BP_2	236	1.2e-28	97.9	1.5e-28	97.6	1	231	29	249	0.9788135593220338	cluster_000424	GCA_016745015	Colwellia	Vitamin B12-binding protein	True
+X00111_07380	297	PF01497	Peripla_BP_2	236	2.1e-28	97.2	2.6e-28	96.9	1	230	40	259	0.9745762711864406	cluster_000424	GCA_020630795	Pseudocolwellia	Vitamin B12-binding protein	True
+X00097_16325	289	PF01497	Peripla_BP_2	236	2.1e-28	97.1	2.4e-28	96.9	1	235	41	265	0.9957627118644068	cluster_000424	GCA_002733765	Colwellia	Vitamin B12-binding protein	True
+X00017_11910	294	PF01497	Peripla_BP_2	236	2.5e-28	96.9	3.1e-28	96.6	1	235	37	261	0.9957627118644068	cluster_000424	GCA_913061475	Cognaticolwellia	Vitamin B12-binding protein	True
+X00069_03205	297	PF01497	Peripla_BP_2	236	3e-28	96.7	3.7e-28	96.3	1	230	36	255	0.9745762711864406	cluster_000424	GCF_009832865	Colwellia	Vitamin B12-binding protein	True
+X00096_16650	288	PF01497	Peripla_BP_2	236	3.2e-28	96.5	3.8e-28	96.3	1	231	31	251	0.9788135593220338	cluster_000424	GCA_026196955	Colwellia	Vitamin B12-binding protein	True
+X00007_16415	298	PF01497	Peripla_BP_2	236	4.5e-28	96.1	5.4e-28	95.8	1	235	40	264	0.9957627118644068	cluster_000424	GCA_051302675	Cognaticolwellia	Vitamin B12-binding protein	True
+X00008_01275	298	PF01497	Peripla_BP_2	236	4.5e-28	96.1	5.4e-28	95.8	1	235	40	264	0.9957627118644068	cluster_000424	GCA_036960245	Cognaticolwellia	Vitamin B12-binding protein	True
+X00009_15490	298	PF01497	Peripla_BP_2	236	4.5e-28	96.1	5.4e-28	95.8	1	235	40	264	0.9957627118644068	cluster_000424	GCA_913060935	Cognaticolwellia	Vitamin B12-binding protein	True
+X00010_04965	298	PF01497	Peripla_BP_2	236	4.5e-28	96.1	5.4e-28	95.8	1	235	40	264	0.9957627118644068	cluster_000424	GCF_002104515	Cognaticolwellia	Vitamin B12-binding protein	True
+X00054_13065	295	PF01497	Peripla_BP_2	236	4.9e-28	95.9	6e-28	95.7	1	231	39	259	0.9788135593220338	cluster_000424	GCF_007954275	Colwellia	Vitamin B12-binding protein	True
+X00019_17395	288	PF01497	Peripla_BP_2	236	5.3e-28	95.8	6.3e-28	95.6	1	235	34	258	0.9957627118644068	cluster_000424	GCA_963977045	Cognaticolwellia	Vitamin B12-binding protein	True
+X00023_04890	288	PF01497	Peripla_BP_2	236	5.3e-28	95.8	6.3e-28	95.6	1	235	34	258	0.9957627118644068	cluster_000424	GCF_024585285	Cognaticolwellia	Vitamin B12-binding protein	True
+X00003_17945	288	PF01497	Peripla_BP_2	236	5.3e-28	95.8	6.5e-28	95.5	1	235	34	258	0.9957627118644068	cluster_000424	GCF_002104435	Cognaticolwellia	Vitamin B12-binding protein	True
+X00063_13385	298	PF01497	Peripla_BP_2	236	5.4e-28	95.8	6.5e-28	95.5	1	233	42	264	0.9872881355932204	cluster_000424	GCF_000764185	Colwellia	Vitamin B12-binding protein	True
+X00001_07215	288	PF01497	Peripla_BP_2	236	7.3e-28	95.4	8.9e-28	95.1	1	235	34	258	0.9957627118644068	cluster_000424	GCA_963974895	Cognaticolwellia	Vitamin B12-binding protein	True
+X00002_19075	288	PF01497	Peripla_BP_2	236	7.3e-28	95.4	8.9e-28	95.1	1	235	34	258	0.9957627118644068	cluster_000424	GCA_965199085	Cognaticolwellia	Vitamin B12-binding protein	True
+X00051_03360	302	PF01497	Peripla_BP_2	236	8.1e-28	95.2	9.4e-28	95.0	1	231	48	268	0.9788135593220338	cluster_000424	GCF_003333305	Colwellia	Vitamin B12-binding protein	True
+X00006_05460	292	PF01497	Peripla_BP_2	236	1.4e-27	94.4	2e-27	94.0	1	235	38	262	0.9957627118644068	cluster_000424	GCF_002104475	Cognaticolwellia	Vitamin B12-binding protein	True
+X00059_18945	285	PF01497	Peripla_BP_2	236	1.5e-27	94.4	1.8e-27	94.1	1	233	29	251	0.9872881355932204	cluster_000424	GCF_000378625	Colwellia	Vitamin B12-binding protein	True
+X00095_14740	288	PF01497	Peripla_BP_2	236	1.7e-27	94.2	1.9e-27	94.0	1	233	30	252	0.9872881355932204	cluster_000424	GCA_040779365	Colwellia	Vitamin B12-binding protein	True
+X00055_09795	298	PF01497	Peripla_BP_2	236	2e-27	93.9	2.9e-27	93.4	1	231	42	262	0.9788135593220338	cluster_000424	GCF_002843355	Colwellia	Vitamin B12-binding protein	True
+X00066_19130	289	PF01497	Peripla_BP_2	236	2.4e-27	93.7	2.8e-27	93.5	2	230	33	251	0.9703389830508474	cluster_000424	GCA_030431915	Colwellia	Vitamin B12-binding protein	True
+X00070_01435	293	PF01497	Peripla_BP_2	236	2.6e-27	93.6	3e-27	93.3	1	231	36	256	0.9788135593220338	cluster_000424	GCA_047633255	Colwellia	Vitamin B12-binding protein	True
+X00077_04765	292	PF01497	Peripla_BP_2	236	2.7e-27	93.5	3.1e-27	93.3	1	231	36	256	0.9788135593220338	cluster_000424	GCA_913058145	Colwellia	Vitamin B12-binding protein	True
+X00011_10925	299	PF01497	Peripla_BP_2	236	3e-27	93.4	3.6e-27	93.1	1	235	43	267	0.9957627118644068	cluster_000424	GCA_002104535	Cognaticolwellia	Vitamin B12-binding protein	True
+X00061_05290	294	PF01497	Peripla_BP_2	236	3.4e-27	93.2	4.2e-27	92.9	1	231	38	258	0.9788135593220338	cluster_000424	GCF_000012325	Colwellia	Vitamin B12-binding protein	True
+X00062_16915	294	PF01497	Peripla_BP_2	236	3.4e-27	93.2	4.2e-27	92.9	1	231	38	258	0.9788135593220338	cluster_000424	GCF_002836245	Colwellia	Vitamin B12-binding protein	True
+X00102_06120	296	PF01497	Peripla_BP_2	236	4e-27	93.0	4.7e-27	92.7	1	231	39	259	0.9788135593220338	cluster_000424	GCA_003521815	Colwellia	Vitamin B12-binding protein	True
+X00083_05950	297	PF01497	Peripla_BP_2	236	4e-27	92.9	5.1e-27	92.6	1	230	36	255	0.9745762711864406	cluster_000424	GCA_964022375	Colwellia	Vitamin B12-binding protein	True
+X00004_14695	297	PF01497	Peripla_BP_2	236	4.2e-27	92.9	5.3e-27	92.6	1	235	40	264	0.9957627118644068	cluster_000424	GCF_002076895	Cognaticolwellia	Vitamin B12-binding protein	True
+X00060_11840	294	PF01497	Peripla_BP_2	236	4.7e-27	92.7	6.1e-27	92.4	1	233	38	260	0.9872881355932204	cluster_000424	GCF_005885605	Colwellia	Vitamin B12-binding protein	True
+X00029_09465	297	PF01497	Peripla_BP_2	236	4.7e-27	92.7	6.1e-27	92.3	1	231	40	260	0.9788135593220338	cluster_000424	GCF_014076985	Cognaticolwellia	Vitamin B12-binding protein	True
+X00028_08600	297	PF01497	Peripla_BP_2	236	5.3e-27	92.6	6.9e-27	92.2	1	234	40	263	0.9915254237288136	cluster_000424	GCF_014077005	Cognaticolwellia	Vitamin B12-binding protein	True
+X00068_09905	301	PF01497	Peripla_BP_2	236	5.8e-27	92.4	7.7e-27	92.0	1	233	46	268	0.9872881355932204	cluster_000424	GCF_002836775	Colwellia	Vitamin B12-binding protein	True
+X00112_16515	298	PF01497	Peripla_BP_2	236	6.6e-27	92.2	8.3e-27	91.9	1	230	42	261	0.9745762711864406	cluster_000424	GCF_052061675	Pseudocolwellia	Vitamin B12-binding protein	True
+X00078_07350	290	PF01497	Peripla_BP_2	236	6.8e-27	92.2	8.3e-27	91.9	1	230	34	253	0.9745762711864406	cluster_000424	GCA_913058405	Colwellia	Vitamin B12-binding protein	True
+X00034_15100	297	PF01497	Peripla_BP_2	236	7e-27	92.2	8.4e-27	91.9	1	235	40	264	0.9957627118644068	cluster_000424	GCF_002077175	Cognaticolwellia	Vitamin B12-binding protein	True
+X00072_15315	339	PF01497	Peripla_BP_2	236	7.5e-27	92.1	9e-27	91.8	1	233	83	305	0.9872881355932204	cluster_000424	GCF_002836255	Colwellia	Vitamin B12-binding protein	True
+X00052_13830	282	PF01497	Peripla_BP_2	236	9.7e-27	91.7	1.2e-26	91.4	1	231	33	253	0.9788135593220338	cluster_000424	GCF_018860755	Colwellia	Vitamin B12-binding protein	True
+X00108_03550	298	PF01497	Peripla_BP_2	236	1.6e-26	91.0	2e-26	90.6	1	230	42	261	0.9745762711864406	cluster_000424	GCA_947500805	Pseudocolwellia	Vitamin B12-binding protein	True
+X00064_06130	290	PF01497	Peripla_BP_2	236	1.7e-26	90.9	2e-26	90.7	1	231	34	254	0.9788135593220338	cluster_000424	GCA_002163005	Colwellia	Vitamin B12-binding protein	True
+X00105_09740	298	PF01497	Peripla_BP_2	236	2e-26	90.7	2.5e-26	90.4	1	230	42	261	0.9745762711864406	cluster_000424	GCF_038900155	Pseudocolwellia	Vitamin B12-binding protein	True
+X00025_08855	297	PF01497	Peripla_BP_2	236	2.5e-26	90.4	3.3e-26	90.0	1	206	40	236	0.8728813559322034	cluster_000424	GCF_014077095	Cognaticolwellia	Vitamin B12-binding protein	True
+X00053_00210	282	PF01497	Peripla_BP_2	236	2.8e-26	90.2	3.4e-26	89.9	1	231	33	253	0.9788135593220338	cluster_000424	GCF_039523295	Colwellia	Vitamin B12-binding protein	True
+X00106_06425	298	PF01497	Peripla_BP_2	236	3.5e-26	89.9	4.4e-26	89.5	1	230	42	261	0.9745762711864406	cluster_000424	GCA_947488735	Pseudocolwellia	Vitamin B12-binding protein	True
+X00107_16670	311	PF01497	Peripla_BP_2	236	3.6e-26	89.9	4.5e-26	89.5	1	230	55	274	0.9745762711864406	cluster_000424	GCA_947500515	Pseudocolwellia	Vitamin B12-binding protein	True
+X00088_17140	292	PF01497	Peripla_BP_2	236	3.7e-26	89.8	4.3e-26	89.6	1	231	32	252	0.9788135593220338	cluster_000424	GCA_013215465	Colwellia	Vitamin B12-binding protein	True
+X00024_13455	297	PF01497	Peripla_BP_2	236	5.8e-26	89.2	7.7e-26	88.7	1	231	40	260	0.9788135593220338	cluster_000424	GCF_014077185	Cognaticolwellia	Vitamin B12-binding protein	True
+X00067_06510	293	PF01497	Peripla_BP_2	236	6.9e-26	88.9	8.1e-26	88.7	2	230	33	251	0.9703389830508474	cluster_000424	GCF_004295665	Colwellia	Vitamin B12-binding protein	True
+X00026_01905	297	PF01497	Peripla_BP_2	236	7.8e-26	88.7	1e-25	88.4	1	235	40	264	0.9957627118644068	cluster_000424	GCF_014077085	Cognaticolwellia	Vitamin B12-binding protein	True
+X00075_05560	298	PF01497	Peripla_BP_2	236	8.5e-26	88.6	1e-25	88.3	1	233	38	260	0.9872881355932204	cluster_000424	GCA_913049915	Colwellia	Vitamin B12-binding protein	True
+X00022_17055	297	PF01497	Peripla_BP_2	236	8.9e-26	88.5	1.6e-25	87.7	1	234	40	263	0.9915254237288136	cluster_000424	GCF_007954265	Cognaticolwellia	Vitamin B12-binding protein	True
+X00027_00990	297	PF01497	Peripla_BP_2	236	1.1e-25	88.3	1.4e-25	87.9	1	235	40	264	0.9957627118644068	cluster_000424	GCF_014077065	Cognaticolwellia	Vitamin B12-binding protein	True
+X00065_20320	294	PF01497	Peripla_BP_2	236	1.2e-25	88.1	1.4e-25	87.9	1	230	38	257	0.9745762711864406	cluster_000424	GCF_000764225	Colwellia	Vitamin B12-binding protein	True
+X00045_14510	322	PF01497	Peripla_BP_2	236	1.5e-25	87.8	1.9e-25	87.5	1	230	60	279	0.9745762711864406	cluster_000424	GCA_013215655	Colwellia_A	Vitamin B12-binding protein	True
+X00104_00800	304	PF01497	Peripla_BP_2	236	3.7e-25	86.5	4.9e-25	86.1	1	231	49	269	0.9788135593220338	cluster_000424	GCF_001957175	Pseudocolwellia	Vitamin B12-binding protein	True
+X00103_13115	304	PF01497	Peripla_BP_2	236	3.7e-25	86.5	4.9e-25	86.1	1	231	49	269	0.9788135593220338	cluster_000424	GCF_002000085	Pseudocolwellia	Vitamin B12-binding protein	True
+X00092_14725	297	PF01497	Peripla_BP_2	236	4.8e-25	86.2	6e-25	85.8	1	230	36	255	0.9745762711864406	cluster_000424	GCF_030547125	Colwellia	Vitamin B12-binding protein	True
+X00093_07215	297	PF01497	Peripla_BP_2	236	4.8e-25	86.2	6e-25	85.8	1	230	36	255	0.9745762711864406	cluster_000424	GCF_030547765	Colwellia	Vitamin B12-binding protein	True
+X00086_11100	297	PF01497	Peripla_BP_2	236	4.8e-25	86.2	6e-25	85.8	1	230	36	255	0.9745762711864406	cluster_000424	GCF_030547295	Colwellia	Vitamin B12-binding protein	True
+X00113_09830	302	PF01497	Peripla_BP_2	236	6.2e-25	85.8	8.1e-25	85.4	1	231	47	267	0.9788135593220338	cluster_000424	GCA_048296855	Pseudocolwellia	Vitamin B12-binding protein	True
+X00089_11805	302	PF01497	Peripla_BP_2	236	8.8e-25	85.3	1.1e-24	85.0	1	233	46	268	0.9872881355932204	cluster_000424	GCF_013214175	Colwellia	Vitamin B12-binding protein	True
+X00057_00675	298	PF01497	Peripla_BP_2	236	1.4e-24	84.6	1.8e-24	84.3	1	233	42	264	0.9872881355932204	cluster_000424	GCF_001432325	Colwellia	Vitamin B12-binding protein	True
+X00058_04815	298	PF01497	Peripla_BP_2	236	1.4e-24	84.6	1.8e-24	84.3	1	233	42	264	0.9872881355932204	cluster_000424	GCF_001444365	Colwellia	Vitamin B12-binding protein	True
+X00005_03235	288	PF01497	Peripla_BP_2	236	3.5e-24	83.3	4.2e-24	83.1	1	235	32	256	0.9957627118644068	cluster_000424	GCF_002104455	Cognaticolwellia	Vitamin B12-binding protein	True
+X00098_12135	291	PF01497	Peripla_BP_2	236	5.3e-24	82.8	6.2e-24	82.5	1	231	29	249	0.9788135593220338	cluster_000424	GCA_042091395	Colwellia	Vitamin B12-binding protein	True
+X00084_04895	289	PF01497	Peripla_BP_2	236	1.1e-23	81.7	1.4e-23	81.3	1	227	32	248	0.961864406779661	cluster_000424	GCA_965261045	Colwellia	Vitamin B12-binding protein	True
+X00109_06585	303	PF01497	Peripla_BP_2	236	3.4e-23	80.1	4.6e-23	79.7	1	228	46	263	0.9661016949152542	cluster_000424	GCF_049932575	Pseudocolwellia	Vitamin B12-binding protein	True
+X00110_13445	303	PF01497	Peripla_BP_2	236	3.4e-23	80.1	4.6e-23	79.7	1	228	46	263	0.9661016949152542	cluster_000424	GCF_049933045	Pseudocolwellia	Vitamin B12-binding protein	True
+X00101_02630	298	PF01497	Peripla_BP_2	236	2.9e-22	77.1	3.7e-22	76.7	1	233	42	264	0.9872881355932204	cluster_000424	GCF_001440345	Colwellia	Vitamin B12-binding protein	True

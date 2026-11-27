@@ -1,0 +1,10 @@
+{
+  "python": "3.6.13",
+  "numpy": "1.11.3",
+  "scipy": "0.18.1",
+  "pandas": "0.19.2",
+  "networkx": "1.11",
+  "statsmodels": "0.8.0",
+  "Bio": "1.68",
+  "joblib": "0.9.4"
+}

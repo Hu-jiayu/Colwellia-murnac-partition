@@ -1,0 +1,60 @@
+[
+  {
+    "family": "cluster_003874",
+    "status": "NOT_TESTABLE_MIXED_ARCHITECTURES_AND_PARALOGS",
+    "single_copy_genomes": 3,
+    "note": "Direct PF11999 domain tree is provided instead."
+  },
+  {
+    "family": "cluster_002403",
+    "all_sequences": 64,
+    "all_genomes": 62,
+    "single_copy_genomes": 60,
+    "excluded_multicopy_genomes": 2,
+    "model": "LG+G4",
+    "status": "COMPLETED",
+    "candidate1": "Existing 1000-bootstrap gene-tree ML topology pruned to single-copy genomes",
+    "candidate2": "Species-tree topology pruned to same genomes",
+    "method": "Fixed candidate topology comparison, branch lengths reoptimized; not a claim of a new global ML search",
+    "returncode": 0
+  },
+  {
+    "family": "cluster_009616",
+    "all_sequences": 8,
+    "all_genomes": 8,
+    "single_copy_genomes": 8,
+    "excluded_multicopy_genomes": 0,
+    "model": "LG+F+G4",
+    "status": "COMPLETED",
+    "candidate1": "Existing 1000-bootstrap gene-tree ML topology pruned to single-copy genomes",
+    "candidate2": "Species-tree topology pruned to same genomes",
+    "method": "Fixed candidate topology comparison, branch lengths reoptimized; not a claim of a new global ML search",
+    "returncode": 0
+  },
+  {
+    "family": "cluster_004592",
+    "all_sequences": 34,
+    "all_genomes": 34,
+    "single_copy_genomes": 34,
+    "excluded_multicopy_genomes": 0,
+    "model": "LG+R4",
+    "status": "COMPLETED",
+    "candidate1": "Existing 1000-bootstrap gene-tree ML topology pruned to single-copy genomes",
+    "candidate2": "Species-tree topology pruned to same genomes",
+    "method": "Fixed candidate topology comparison, branch lengths reoptimized; not a claim of a new global ML search",
+    "returncode": 0
+  },
+  {
+    "family": "cluster_005148",
+    "all_sequences": 34,
+    "all_genomes": 34,
+    "single_copy_genomes": 34,
+    "excluded_multicopy_genomes": 0,
+    "model": "JTT+G4",
+    "status": "COMPLETED",
+    "candidate1": "Existing 1000-bootstrap gene-tree ML topology pruned to single-copy genomes",
+    "candidate2": "Species-tree topology pruned to same genomes",
+    "method": "Fixed candidate topology comparison, branch lengths reoptimized; not a claim of a new global ML search",
+    "returncode": 0
+  }
+]

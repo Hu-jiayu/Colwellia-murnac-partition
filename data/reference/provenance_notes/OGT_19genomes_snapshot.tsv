@@ -1,0 +1,20 @@
+genome	ncbi_strain_identifiers	env_class	OGT	temp_low	temp_high	OGT_source	OGT_note	ncbi_genome_category
+GCF_002076895	NB097-1	cold	10-13	0.0	25	bacdive/species_description	Cognaticolwellia beringensis NB097-1; optimum 10–13°C (BacDive 158534). Midpoint 11.5°C if a single value is needed.	none
+GCF_002104515	MCCC 1C00015	cold	20-21	4.0	26	bacdive/species_description	Cognaticolwellia polaris; type description optimum 20–21°C for 537T; dataset genome strain ID MCCC 1C00015 (GTDB type material). Midpoint 20.5°C.	none
+GCF_002104455	CGMCC 1.9127	cold	23-25	0.0	30	species_description	Cognaticolwellia chukchiensis BCw111T (=CGMCC 1.9127); original description optimum 23–25°C (BacDive may list 24). Midpoint 24°C.	none
+GCA_002104535	KCTC 52213	temperate	30	4.0	30	species_description	Cognaticolwellia sediminilitoris YSM-23T (=KCTC 52213); original description optimum 30°C.	none
+GCF_002104475	KCTC 52417	temperate	20			species_description	Cognaticolwellia mytili RA2-7T (=KCTC 52417); original description optimum 20°C.	none
+GCF_001767295	PAMC 20917	cold	10	4.0	15	literature	Marine Genomics 2018 full text (doi:10.1016/j.margen.2018.03.004): optimum 10°C, range 4–15°C (Colwellia hornerae PAMC 20917 / GTDB Colwellia_A).	none
+GCF_049933045	HL-MZ7	cold	15-20	0.0	25	species_description_2026	Pseudocolwellia antarctica HL-MZ7T; Sci Rep 2026: optimum 15–20°C, growth 0–25°C.	none
+GCF_049932575	HL-MZ19	cold	15-20	0.0	25	species_description_2026	Pseudocolwellia antarctica HL-MZ19; Sci Rep 2026: optimum 15–20°C, growth 0–25°C (with type HL-MZ7T).	none
+GCF_002000085	QM50	temperate	28-30	4.0	37	species_description	Pseudocolwellia agarivorans QM50T; original description optimum 28–30°C. Midpoint 29°C.	none
+GCF_000012325	BAA-681;34H	cold	8-9	-6.0	19	literature	Techtmann et al. 2016 (doi:10.3389/fenvs.2016.00033) optimum 8°C among 34H/GAB14E/ND2E; 34H also 8–9°C with range −6 to 19°C (Huston et al. 2004).	none
+GCF_000764225	ND2E	cold	8			literature	Techtmann et al. 2016 (doi:10.3389/fenvs.2016.00033): strain-level temperature optimum 8°C (with 34H and GAB14E). No published min/max for this strain.	none
+GCF_005885605	OISW-25	temperate	25	4.0	30	species_description	Colwellia ponticola OISW-25T; original description optimum 25°C.	none
+GCF_000378625	ATCC BAA-637	cold	10		<15	bacdive/species_description	Colwellia piezophila Y223GT (=ATCC BAA-637); optimum 10°C; no growth at 15°C (Nogi et al. / BacDive 133697).	none
+GCF_000764185	GAB14E	cold	8			literature	Techtmann et al. 2016 (doi:10.3389/fenvs.2016.00033): strain-level temperature optimum 8°C (with 34H and ND2E). No published min/max for this strain. Low ANI vs 34H does not invalidate the measurement.	none
+GCF_002843355	A3	temperate	20	5.0	25	species_description	Colwellia echini A3T; original description optimum 20°C.	none
+GCA_040779365	MEBiC 14330	cold	28	25.0	30	species_description_2025	Colwellia multivorans MEBiC14330T; Frontiers 2025 Colwelliaceae revision species description: optimum 28°C, growth 25–30°C. NCBI may still list Colwelliaceae bacterium.	none
+GCF_039523295	JCM 15608	temperate	15	4.0	25	bacdive	Colwellia asteriadis; JCM 15608 corresponds to type KCCM 90077T / KMD 002T; BacDive optimum 15°C; growth 4–25°C.	none
+GCF_006439335	RZ04	temperate	25	7.0	30	species_description	Litorilituus lipolyticus RZ04T (GTDB Colwellia lipolytica); Liu et al. 2020 optimum 25°C.	none
+GCF_004295665	JCM 17549	temperate	37	16.0	42	original_species_description	Litorilituus sediminis JYr2T (=JCM 17549=CGMCC 1.10794); original description optimum 37°C (culture temp 30°C is not OGT). DOI 10.1007/s10482-013-9967-4.	none

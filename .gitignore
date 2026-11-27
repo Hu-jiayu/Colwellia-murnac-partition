@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+verification/*.log
+verification/*.json
+!verification/run_summary.json
+!verification/syntax_checks.json
+_tmp/

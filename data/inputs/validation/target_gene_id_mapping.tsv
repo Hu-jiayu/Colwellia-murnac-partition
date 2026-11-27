@@ -1,0 +1,218 @@
+gene	baclife_gene_id	family	tree_tip	genus	contig	start	end	strand	contig_length	contig_gene_index	product
+X00035_03825	Colwellia_a_X00035|000745	cluster_002403	GCF_007954305	Colwellia_A	gnl|NIOO-KNAW|X00035_12	30226	31149	-	104651	25	Vitamin B12 import ATP-binding protein BtuD
+X00035_05400	Colwellia_a_X00035|001054	cluster_004592	GCF_007954305	Colwellia_A	gnl|NIOO-KNAW|X00035_16	12309	15128	-	293640	7	Cyanophycin synthetase
+X00035_05405	Colwellia_a_X00035|001055	cluster_005148	GCF_007954305	Colwellia_A	gnl|NIOO-KNAW|X00035_16	15628	16455	-	293640	8	Cyanophycinase
+X00035_05990	Colwellia_a_X00035|001171	cluster_003874	GCF_007954305	Colwellia_A	gnl|NIOO-KNAW|X00035_16	170408	171664	+	293640	124	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00035_08980	Colwellia_a_X00035|001749	cluster_003874	GCF_007954305	Colwellia_A	gnl|NIOO-KNAW|X00035_25	47536	48684	+	48868	43	hypothetical protein
+X00035_11615	Colwellia_a_X00035|002269	cluster_003874	GCF_007954305	Colwellia_A	gnl|NIOO-KNAW|X00035_36	483	1736	+	20354	0	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00036_04610	Colwellia_a_X00036|000906	cluster_002403	GCA_036960545	Colwellia_A	gnl|NIOO-KNAW|X00036_12	64702	65625	+	73406	54	Vitamin B12 import ATP-binding protein BtuD
+X00036_08420	Colwellia_a_X00036|001653	cluster_002608	GCA_036960545	Colwellia_A	gnl|NIOO-KNAW|X00036_28	24833	28096	+	52599	19	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00037_01240	Colwellia_a_X00037|000237	cluster_002403	GCF_014076955	Colwellia_A	gnl|NIOO-KNAW|X00037_46	36440	37363	-	55541	33	Vitamin B12 import ATP-binding protein BtuD
+X00038_02990	Colwellia_a_X00038|000571	cluster_003874	GCF_014077545	Colwellia_A	gnl|NIOO-KNAW|X00038_104	56136	57287	+	105184	51	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00038_02995	Colwellia_a_X00038|000572	cluster_003874	GCF_014077545	Colwellia_A	gnl|NIOO-KNAW|X00038_104	57979	59214	+	105184	52	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00038_05055	Colwellia_a_X00038|000976	cluster_002403	GCF_014077545	Colwellia_A	gnl|NIOO-KNAW|X00038_113	85043	85966	+	149427	74	Vitamin B12 import ATP-binding protein BtuD
+X00038_14085	Colwellia_a_X00038|002733	cluster_004592	GCF_014077545	Colwellia_A	gnl|NIOO-KNAW|X00038_132	100172	102991	-	196222	90	Cyanophycin synthetase
+X00038_14090	Colwellia_a_X00038|002734	cluster_005148	GCF_014077545	Colwellia_A	gnl|NIOO-KNAW|X00038_132	103495	104322	-	196222	91	Cyanophycinase
+X00039_01170	Colwellia_a_X00039|000209	cluster_002403	GCF_014077405	Colwellia_A	gnl|NIOO-KNAW|X00039_90	50910	51833	-	128710	37	Vitamin B12 import ATP-binding protein BtuD
+X00039_03680	Colwellia_a_X00039|000701	cluster_003874	GCF_014077405	Colwellia_A	gnl|NIOO-KNAW|X00039_104	28438	29589	+	77147	26	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00039_03685	Colwellia_a_X00039|000702	cluster_003874	GCF_014077405	Colwellia_A	gnl|NIOO-KNAW|X00039_104	30281	31516	+	77147	27	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00039_18855	Colwellia_a_X00039|003676	cluster_002608	GCF_014077405	Colwellia_A	gnl|NIOO-KNAW|X00039_151	19655	22921	-	29663	14	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00039_19025	Colwellia_a_X00039|003709	cluster_005148	GCF_014077405	Colwellia_A	gnl|NIOO-KNAW|X00039_157	16660	17487	+	198133	10	Cyanophycinase
+X00039_19030	Colwellia_a_X00039|003710	cluster_004592	GCF_014077405	Colwellia_A	gnl|NIOO-KNAW|X00039_157	17991	20810	+	198133	11	Cyanophycin synthetase
+X00040_10430	Colwellia_a_X00040|002028	cluster_002608	GCF_014077345	Colwellia_A	gnl|NIOO-KNAW|X00040_83	34127	37393	-	207157	16	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00040_13650	Colwellia_a_X00040|002653	cluster_002403	GCF_014077345	Colwellia_A	gnl|NIOO-KNAW|X00040_88	57225	58148	-	125346	47	Vitamin B12 import ATP-binding protein BtuD
+X00040_17055	Colwellia_a_X00040|003322	cluster_004592	GCF_014077345	Colwellia_A	gnl|NIOO-KNAW|X00040_91	148373	151192	-	244509	132	Cyanophycin synthetase
+X00040_17060	Colwellia_a_X00040|003323	cluster_005148	GCF_014077345	Colwellia_A	gnl|NIOO-KNAW|X00040_91	151696	152523	-	244509	133	Cyanophycinase
+X00040_19330	Colwellia_a_X00040|003768	cluster_003874	GCF_014077345	Colwellia_A	gnl|NIOO-KNAW|X00040_95	67717	68868	+	116146	61	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00040_19335	Colwellia_a_X00040|003769	cluster_003874	GCF_014077345	Colwellia_A	gnl|NIOO-KNAW|X00040_95	69560	70795	+	116146	62	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00041_00630	Colwellia_a_X00041|000108	cluster_002403	GCF_014077325	Colwellia_A	gnl|NIOO-KNAW|X00041_46	19051	19974	-	88572	16	Vitamin B12 import ATP-binding protein BtuD
+X00041_07565	Colwellia_a_X00041|001452	cluster_002608	GCF_014077325	Colwellia_A	gnl|NIOO-KNAW|X00041_81	6789	10055	+	29423	5	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00041_12855	Colwellia_a_X00041|002497	cluster_004592	GCF_014077325	Colwellia_A	gnl|NIOO-KNAW|X00041_92	183898	186717	-	279771	164	Cyanophycin synthetase
+X00041_12860	Colwellia_a_X00041|002498	cluster_005148	GCF_014077325	Colwellia_A	gnl|NIOO-KNAW|X00041_92	187221	188048	-	279771	165	Cyanophycinase
+X00041_20080	Colwellia_a_X00041|003914	cluster_003874	GCF_014077325	Colwellia_A	gnl|NIOO-KNAW|X00041_112	86383	87534	+	134555	70	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00041_20085	Colwellia_a_X00041|003915	cluster_003874	GCF_014077325	Colwellia_A	gnl|NIOO-KNAW|X00041_112	88226	89461	+	134555	71	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00042_01315	Colwellia_a_X00042|000250	cluster_003874	GCF_014077275	Colwellia_A	gnl|NIOO-KNAW|X00042_77	150398	151549	+	199997	126	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00042_01320	Colwellia_a_X00042|000251	cluster_003874	GCF_014077275	Colwellia_A	gnl|NIOO-KNAW|X00042_77	152099	153310	+	199997	127	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00042_05740	Colwellia_a_X00042|001118	cluster_002608	GCF_014077275	Colwellia_A	gnl|NIOO-KNAW|X00042_109	19730	22996	-	76596	14	hypothetical protein
+X00042_06615	Colwellia_a_X00042|001281	cluster_002403	GCF_014077275	Colwellia_A	gnl|NIOO-KNAW|X00042_134	67665	68588	-	133914	55	Vitamin B12 import ATP-binding protein BtuD
+X00042_14480	Colwellia_a_X00042|002813	cluster_004592	GCF_014077275	Colwellia_A	gnl|NIOO-KNAW|X00042_142	180394	183213	-	279009	163	Cyanophycin synthetase
+X00042_14485	Colwellia_a_X00042|002814	cluster_005148	GCF_014077275	Colwellia_A	gnl|NIOO-KNAW|X00042_142	183717	184544	-	279009	164	Cyanophycinase
+X00043_00060	Colwellia_a_X00043|000007	cluster_002608	GCF_014077245	Colwellia_A	gnl|NIOO-KNAW|X00043_14	6668	9934	+	235278	5	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00043_02345	Colwellia_a_X00043|000445	cluster_003874	GCF_014077245	Colwellia_A	gnl|NIOO-KNAW|X00043_48	31269	32420	+	80424	27	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00043_02350	Colwellia_a_X00043|000446	cluster_003874	GCF_014077245	Colwellia_A	gnl|NIOO-KNAW|X00043_48	33470	34705	+	80424	28	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00043_16495	Colwellia_a_X00043|003217	cluster_005148	GCF_014077245	Colwellia_A	gnl|NIOO-KNAW|X00043_84	91896	92723	+	195955	67	Cyanophycinase
+X00043_16500	Colwellia_a_X00043|003218	cluster_004592	GCF_014077245	Colwellia_A	gnl|NIOO-KNAW|X00043_84	93227	96046	+	195955	68	Cyanophycin synthetase
+X00043_20040	Colwellia_a_X00043|003904	cluster_002403	GCF_014077245	Colwellia_A	gnl|NIOO-KNAW|X00043_92	262889	263812	-	352426	249	Vitamin B12 import ATP-binding protein BtuD
+X00044_00920	Colwellia_a_X00044|000172	cluster_002608	GCF_014077195	Colwellia_A	gnl|NIOO-KNAW|X00044_51	6842	10108	+	29603	5	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00044_01905	Colwellia_a_X00044|000359	cluster_002403	GCF_014077195	Colwellia_A	gnl|NIOO-KNAW|X00044_58	19081	20004	-	89237	16	Vitamin B12 import ATP-binding protein BtuD
+X00044_02990	Colwellia_a_X00044|000571	cluster_003874	GCF_014077195	Colwellia_A	gnl|NIOO-KNAW|X00044_62	45609	46844	-	109433	31	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00044_02995	Colwellia_a_X00044|000572	cluster_003874	GCF_014077195	Colwellia_A	gnl|NIOO-KNAW|X00044_62	47536	48687	-	109433	32	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00044_17045	Colwellia_a_X00044|003318	cluster_005148	GCF_014077195	Colwellia_A	gnl|NIOO-KNAW|X00044_106	92057	92884	+	279649	67	Cyanophycinase
+X00044_17050	Colwellia_a_X00044|003319	cluster_004592	GCF_014077195	Colwellia_A	gnl|NIOO-KNAW|X00044_106	93388	96207	+	279649	68	Cyanophycin synthetase
+X00045_23080	Colwellia_a_X00045|004557	cluster_002403	GCA_013215655	Colwellia_A	gnl|NIOO-KNAW|X00045_149	13498	14403	-	19095	9	Vitamin B12 import ATP-binding protein BtuD
+X00046_14635	Colwellia_a_X00046|002876	cluster_002608	GCA_013215385	Colwellia_A	gnl|NIOO-KNAW|X00046_37	118344	120452	+	576559	115	hypothetical protein
+X00046_19875	Colwellia_a_X00046|003911	cluster_002403	GCA_013215385	Colwellia_A	gnl|NIOO-KNAW|X00046_39	312040	312963	-	437390	242	Vitamin B12 import ATP-binding protein BtuD
+X00047_04345	Colwellia_a_X00047|000862	cluster_005148	GCA_013215295	Colwellia_A	gnl|NIOO-KNAW|X00047_7	90163	90987	+	152913	74	Cyanophycinase
+X00047_04350	Colwellia_a_X00047|000863	cluster_004592	GCA_013215295	Colwellia_A	gnl|NIOO-KNAW|X00047_7	91217	94036	+	152913	75	Cyanophycin synthetase
+X00047_18865	Colwellia_a_X00047|003717	cluster_002608	GCA_013215295	Colwellia_A	gnl|NIOO-KNAW|X00047_45	16026	18134	+	402591	14	hypothetical protein
+X00047_21915	Colwellia_a_X00047|004316	cluster_002403	GCA_013215295	Colwellia_A	gnl|NIOO-KNAW|X00047_49	296452	297375	-	321130	270	Vitamin B12 import ATP-binding protein BtuD
+X00048_01770	Colwellia_a_X00048|000350	cluster_008052	GCF_014076845	Colwellia_A	gnl|NIOO-KNAW|X00048_28	106792	107826	-	132254	93	hypothetical protein
+X00048_03060	Colwellia_a_X00048|000597	cluster_002403	GCF_014076845	Colwellia_A	gnl|NIOO-KNAW|X00048_47	144057	144980	-	470358	129	Vitamin B12 import ATP-binding protein BtuD
+X00048_04255	Colwellia_a_X00048|000827	cluster_003874	GCF_014076845	Colwellia_A	gnl|NIOO-KNAW|X00048_47	402385	403578	+	470358	359	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00048_06825	Colwellia_a_X00048|001329	cluster_008238	GCF_014076845	Colwellia_A	gnl|NIOO-KNAW|X00048_72	11286	12350	-	124779	15	hypothetical protein
+X00049_01395	Colwellia_a_X00049|000269	cluster_003874	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_57	5171	5503	-	19676	6	hypothetical protein
+X00049_01400	Colwellia_a_X00049|000270	cluster_003874	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_57	5505	5975	-	19676	7	hypothetical protein
+X00049_01405	Colwellia_a_X00049|000271	cluster_003874	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_57	5972	6403	-	19676	8	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00049_06135	Colwellia_a_X00049|001178	cluster_002403	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_102	51602	52525	-	133024	40	Vitamin B12 import ATP-binding protein BtuD
+X00049_07805	Colwellia_a_X00049|001508	cluster_005148	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_106	101389	102216	+	118565	75	Cyanophycinase
+X00049_07810	Colwellia_a_X00049|001509	cluster_004592	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_106	102721	105540	+	118565	76	Cyanophycin synthetase
+X00049_09365	Colwellia_a_X00049|001807	cluster_002608	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_111	105847	109113	+	124842	86	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00049_09455	Colwellia_a_X00049|001825	cluster_003874	GCF_014076785	Colwellia_A	gnl|NIOO-KNAW|X00049_112	8017	8355	-	64099	5	hypothetical protein
+X00050_01255	Colwellia_a_X00050|000236	cluster_002403	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	275263	276186	-	4683314	235	Vitamin B12 import ATP-binding protein BtuD
+X00050_05280	Colwellia_a_X00050|001023	cluster_003874	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	1202886	1204034	+	4683314	1022	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00050_05285	Colwellia_a_X00050|001024	cluster_003874	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	1205073	1206308	+	4683314	1023	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00050_13715	Colwellia_a_X00050|002668	cluster_004592	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	3082886	3085705	-	4683314	2667	Cyanophycin synthetase
+X00050_13720	Colwellia_a_X00050|002669	cluster_005148	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	3086209	3086901	-	4683314	2668	Cyanophycinase
+X00050_14305	Colwellia_a_X00050|002785	cluster_003874	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	3244472	3244684	+	4683314	2784	hypothetical protein
+X00050_20015	Colwellia_a_X00050|003889	cluster_002608	GCF_001767295	Colwellia_A	gnl|NIOO-KNAW|X00050_1	4572091	4575357	-	4683314	3888	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00002_04435	Cognaticolwellia_aestuarii_X00002|000853	cluster_002403	GCA_965199085	Cognaticolwellia	gnl|NIOO-KNAW|X00002_1	960323	961222	-	4324237	852	Vitamin B12 import ATP-binding protein BtuD
+X00003_15060	Cognaticolwellia_aestuarii_X00003|002923	cluster_002403	GCF_002104435	Cognaticolwellia	gnl|NIOO-KNAW|X00003_23	62895	63794	+	323255	65	Vitamin B12 import ATP-binding protein BtuD
+X00103_04035	Pseudocolwellia_agarivorans_X00103|000791	cluster_002403	GCF_002000085	Pseudocolwellia	gnl|NIOO-KNAW|X00103_2	215133	216032	+	231290	171	Vitamin B12 import ATP-binding protein BtuD
+X00104_06770	Pseudocolwellia_agarivorans_X00104|001332	cluster_002403	GCF_001957175	Pseudocolwellia	gnl|NIOO-KNAW|X00104_6	15334	16233	-	115647	16	Vitamin B12 import ATP-binding protein BtuD
+X00004_11755	Cognaticolwellia_beringensis_X00004|002289	cluster_005148	GCF_002076895	Cognaticolwellia	gnl|NIOO-KNAW|X00004_1	2725702	2726526	+	4661274	2288	Cyanophycinase
+X00004_11760	Cognaticolwellia_beringensis_X00004|002290	cluster_004592	GCF_002076895	Cognaticolwellia	gnl|NIOO-KNAW|X00004_1	2726742	2729561	+	4661274	2289	Cyanophycin synthetase
+X00004_18905	Cognaticolwellia_beringensis_X00004|003673	cluster_002403	GCF_002076895	Cognaticolwellia	gnl|NIOO-KNAW|X00004_1	4426717	4427616	-	4661274	3672	Vitamin B12 import ATP-binding protein BtuD
+X00054_07325	Colwellia_demingiae_X00054|001441	cluster_004592	GCF_007954275	Colwellia	gnl|NIOO-KNAW|X00054_13	532992	535811	-	674444	451	Cyanophycin synthetase
+X00054_07330	Colwellia_demingiae_X00054|001442	cluster_005148	GCF_007954275	Colwellia	gnl|NIOO-KNAW|X00054_13	536063	536887	-	674444	452	Cyanophycinase
+X00054_17065	Colwellia_demingiae_X00054|003329	cluster_002608	GCF_007954275	Colwellia	gnl|NIOO-KNAW|X00054_30	215679	217787	-	469614	182	hypothetical protein
+X00057_05265	Colwellia_marinimaniae_X00057|001007	cluster_002608	GCF_001432325	Colwellia	gnl|NIOO-KNAW|X00057_53	65946	68033	-	83402	58	hypothetical protein
+X00058_06825	Colwellia_marinimaniae_X00058|001303	cluster_002608	GCF_001444365	Colwellia	gnl|NIOO-KNAW|X00058_1	1534011	1536098	-	4337945	1302	hypothetical protein
+X00006_04360	Cognaticolwellia_mytili_X00006|000860	cluster_002403	GCF_002104475	Cognaticolwellia	gnl|NIOO-KNAW|X00006_1	997653	998552	-	1123828	859	Vitamin B12 import ATP-binding protein BtuD
+X00059_03090	Colwellia_piezophila_X00059|000592	cluster_002608	GCF_000378625	Colwellia	gnl|NIOO-KNAW|X00059_1	765489	767591	-	807847	591	hypothetical protein
+X00007_19990	Cognaticolwellia_polaris_X00007|003907	cluster_002403	GCA_051302675	Cognaticolwellia	gnl|NIOO-KNAW|X00007_19	23275	24174	+	58092	20	Vitamin B12 import ATP-binding protein BtuD
+X00008_05505	Cognaticolwellia_polaris_X00008|001071	cluster_002403	GCA_036960245	Cognaticolwellia	gnl|NIOO-KNAW|X00008_11	12473	13372	+	397742	9	Vitamin B12 import ATP-binding protein BtuD
+X00009_09255	Cognaticolwellia_polaris_X00009|001823	cluster_002403	GCA_913060935	Cognaticolwellia	gnl|NIOO-KNAW|X00009_13	52596	53495	+	85857	45	Vitamin B12 import ATP-binding protein BtuD
+X00010_07905	Cognaticolwellia_polaris_X00010|001557	cluster_002403	GCF_002104515	Cognaticolwellia	gnl|NIOO-KNAW|X00010_7	54334	55233	+	88958	44	Vitamin B12 import ATP-binding protein BtuD
+X00061_08505	Colwellia_psychrerythraea_X00061|001644	cluster_005148	GCF_000012325	Colwellia	gnl|NIOO-KNAW|X00061_1	1921163	1921987	+	5373180	1643	Cyanophycinase
+X00061_08510	Colwellia_psychrerythraea_X00061|001645	cluster_004592	GCF_000012325	Colwellia	gnl|NIOO-KNAW|X00061_1	1922241	1925060	+	5373180	1644	Cyanophycin synthetase
+X00061_15360	Colwellia_psychrerythraea_X00061|002970	cluster_002608	GCF_000012325	Colwellia	gnl|NIOO-KNAW|X00061_1	3490065	3492173	-	5373180	2969	hypothetical protein
+X00062_02805	Colwellia_psychrerythraea_X00062|000547	cluster_002608	GCF_002836245	Colwellia	gnl|NIOO-KNAW|X00062_1	644918	647026	+	2027474	546	hypothetical protein
+X00062_22210	Colwellia_psychrerythraea_X00062|004338	cluster_005148	GCF_002836245	Colwellia	gnl|NIOO-KNAW|X00062_17	176697	177521	+	216600	152	Cyanophycinase
+X00062_22215	Colwellia_psychrerythraea_X00062|004339	cluster_004592	GCF_002836245	Colwellia	gnl|NIOO-KNAW|X00062_17	177775	180594	+	216600	153	Cyanophycin synthetase
+X00063_23905	Colwellia_psychrerythraea_X00063|004662	cluster_002608	GCF_000764185	Colwellia	gnl|NIOO-KNAW|X00063_75	135668	137749	-	148696	105	hypothetical protein
+X00064_16150	Colwellia_psychrerythraea_X00064|003160	cluster_004592	GCA_002163005	Colwellia	gnl|NIOO-KNAW|X00064_105	133438	136257	-	197499	106	Cyanophycin synthetase
+X00064_16155	Colwellia_psychrerythraea_X00064|003161	cluster_005148	GCA_002163005	Colwellia	gnl|NIOO-KNAW|X00064_105	136510	137334	-	197499	107	Cyanophycinase
+X00064_18505	Colwellia_psychrerythraea_X00064|003621	cluster_002608	GCA_002163005	Colwellia	gnl|NIOO-KNAW|X00064_112	63768	65876	-	157977	50	hypothetical protein
+X00065_16605	Colwellia_psychrerythraea_X00065|003240	cluster_002608	GCF_000764225	Colwellia	gnl|NIOO-KNAW|X00065_46	35855	37963	-	146039	32	hypothetical protein
+X00011_01970	Cognaticolwellia_sediminilitoris_X00011|000380	cluster_004592	GCA_002104535	Cognaticolwellia	gnl|NIOO-KNAW|X00011_1	448894	451713	-	567763	379	Cyanophycin synthetase
+X00011_01975	Cognaticolwellia_sediminilitoris_X00011|000381	cluster_005148	GCA_002104535	Cognaticolwellia	gnl|NIOO-KNAW|X00011_1	452036	452860	-	567763	380	Cyanophycinase
+X00011_08680	Cognaticolwellia_sediminilitoris_X00011|001674	cluster_002403	GCA_002104535	Cognaticolwellia	gnl|NIOO-KNAW|X00011_23	27089	28000	+	315404	17	Vitamin B12 import ATP-binding protein BtuD
+X00012_07830	Cognaticolwellia_sp_X00012|001524	cluster_002403	GCF_014077595	Cognaticolwellia	gnl|NIOO-KNAW|X00012_163	28830	29729	+	38583	24	Vitamin B12 import ATP-binding protein BtuD
+X00012_13585	Cognaticolwellia_sp_X00012|002647	cluster_005148	GCF_014077595	Cognaticolwellia	gnl|NIOO-KNAW|X00012_200	1450	2274	+	16575	1	Cyanophycinase
+X00012_13590	Cognaticolwellia_sp_X00012|002648	cluster_004592	GCF_014077595	Cognaticolwellia	gnl|NIOO-KNAW|X00012_200	2488	5307	+	16575	2	Cyanophycin synthetase
+X00013_12475	Cognaticolwellia_sp_X00013|002407	cluster_002403	GCF_003971255	Cognaticolwellia	gnl|NIOO-KNAW|X00013_1	2790412	2791311	-	4741350	2406	Vitamin B12 import ATP-binding protein BtuD
+X00014_03130	Cognaticolwellia_sp_X00014|000601	cluster_005148	GCF_003061515	Cognaticolwellia	gnl|NIOO-KNAW|X00014_1	701142	701831	+	4305442	600	Cyanophycinase
+X00014_03135	Cognaticolwellia_sp_X00014|000602	cluster_004592	GCF_003061515	Cognaticolwellia	gnl|NIOO-KNAW|X00014_1	702048	704867	+	4305442	601	Cyanophycin synthetase
+X00014_10675	Cognaticolwellia_sp_X00014|002063	cluster_002403	GCF_003061515	Cognaticolwellia	gnl|NIOO-KNAW|X00014_1	2388994	2389893	-	4305442	2062	Vitamin B12 import ATP-binding protein BtuD
+X00015_17365	Cognaticolwellia_sp_X00015|003421	cluster_002403	GCA_913058395	Cognaticolwellia	gnl|NIOO-KNAW|X00015_23	55385	56284	-	71376	50	Vitamin B12 import ATP-binding protein BtuD
+X00016_05265	Cognaticolwellia_sp_X00016|001040	cluster_005148	GCA_913061445	Cognaticolwellia	gnl|NIOO-KNAW|X00016_47	1369	2193	+	19489	1	Cyanophycinase
+X00016_05270	Cognaticolwellia_sp_X00016|001041	cluster_004592	GCA_913061445	Cognaticolwellia	gnl|NIOO-KNAW|X00016_47	2410	5229	+	19489	2	Cyanophycin synthetase
+X00016_16380	Cognaticolwellia_sp_X00016|003231	cluster_002403	GCA_913061445	Cognaticolwellia	gnl|NIOO-KNAW|X00016_310	2827	3726	-	4433	1	Vitamin B12 import ATP-binding protein BtuD
+X00017_10065	Cognaticolwellia_sp_X00017|001983	cluster_002403	GCA_913061475	Cognaticolwellia	gnl|NIOO-KNAW|X00017_20	4914	5813	+	70167	4	Vitamin B12 import ATP-binding protein BtuD
+X00018_05395	Cognaticolwellia_sp_X00018|001064	cluster_002403	GCA_963974095	Cognaticolwellia	gnl|NIOO-KNAW|X00018_21	31384	32283	-	40721	27	Vitamin B12 import ATP-binding protein BtuD
+X00018_12850	Cognaticolwellia_sp_X00018|002523	cluster_004592	GCA_963974095	Cognaticolwellia	gnl|NIOO-KNAW|X00018_105	6309	9128	-	11535	2	Cyanophycin synthetase
+X00018_12855	Cognaticolwellia_sp_X00018|002524	cluster_005148	GCA_963974095	Cognaticolwellia	gnl|NIOO-KNAW|X00018_105	9345	10169	-	11535	3	Cyanophycinase
+X00019_16775	Cognaticolwellia_sp_X00019|003303	cluster_002403	GCA_963977045	Cognaticolwellia	gnl|NIOO-KNAW|X00019_77	4360	5259	-	16574	2	Vitamin B12 import ATP-binding protein BtuD
+X00020_12030	Cognaticolwellia_sp_X00020|002365	cluster_004592	GCA_963977145	Cognaticolwellia	gnl|NIOO-KNAW|X00020_24	7320	10139	-	69019	8	Cyanophycin synthetase
+X00020_12035	Cognaticolwellia_sp_X00020|002366	cluster_005148	GCA_963977145	Cognaticolwellia	gnl|NIOO-KNAW|X00020_24	10359	11183	-	69019	9	Cyanophycinase
+X00020_12945	Cognaticolwellia_sp_X00020|002543	cluster_002403	GCA_963977145	Cognaticolwellia	gnl|NIOO-KNAW|X00020_27	5309	6208	+	63195	4	Vitamin B12 import ATP-binding protein BtuD
+X00021_03040	Cognaticolwellia_sp_X00021|000580	cluster_002403	GCF_014077505	Cognaticolwellia	gnl|NIOO-KNAW|X00021_29	181236	182135	+	187098	149	Vitamin B12 import ATP-binding protein BtuD
+X00021_10775	Cognaticolwellia_sp_X00021|002083	cluster_004592	GCF_014077505	Cognaticolwellia	gnl|NIOO-KNAW|X00021_50	427323	430142	-	1142888	360	Cyanophycin synthetase
+X00021_10780	Cognaticolwellia_sp_X00021|002084	cluster_005148	GCF_014077505	Cognaticolwellia	gnl|NIOO-KNAW|X00021_50	430360	431184	-	1142888	361	Cyanophycinase
+X00022_05375	Cognaticolwellia_sp_X00022|001002	cluster_004592	GCF_007954265	Cognaticolwellia	gnl|NIOO-KNAW|X00022_75	54481	57300	-	64389	38	Cyanophycin synthetase
+X00022_05380	Cognaticolwellia_sp_X00022|001003	cluster_005148	GCF_007954265	Cognaticolwellia	gnl|NIOO-KNAW|X00022_75	57534	58358	-	64389	39	Cyanophycinase
+X00022_08980	Cognaticolwellia_sp_X00022|001699	cluster_002403	GCF_007954265	Cognaticolwellia	gnl|NIOO-KNAW|X00022_89	35553	36452	+	46626	25	Vitamin B12 import ATP-binding protein BtuD
+X00023_03885	Cognaticolwellia_sp_X00023|000760	cluster_002403	GCF_024585285	Cognaticolwellia	gnl|NIOO-KNAW|X00023_1	846318	847217	-	4844971	759	Vitamin B12 import ATP-binding protein BtuD
+X00024_11215	Cognaticolwellia_sp_X00024|002154	cluster_002403	GCF_014077185	Cognaticolwellia	gnl|NIOO-KNAW|X00024_120	47279	48178	+	191857	33	Vitamin B12 import ATP-binding protein BtuD
+X00024_14420	Cognaticolwellia_sp_X00024|002781	cluster_004592	GCF_014077185	Cognaticolwellia	gnl|NIOO-KNAW|X00024_132	238642	241461	-	369888	187	Cyanophycin synthetase
+X00024_14425	Cognaticolwellia_sp_X00024|002782	cluster_005148	GCF_014077185	Cognaticolwellia	gnl|NIOO-KNAW|X00024_132	241678	242502	-	369888	188	Cyanophycinase
+X00025_00530	Cognaticolwellia_sp_X00025|000105	cluster_008052	GCF_014077095	Cognaticolwellia	gnl|NIOO-KNAW|X00025_15	67374	67760	+	155381	51	hypothetical protein
+X00025_01070	Cognaticolwellia_sp_X00025|000208	cluster_008052	GCF_014077095	Cognaticolwellia	gnl|NIOO-KNAW|X00025_17	1856	3112	-	44592	2	hypothetical protein
+X00025_07765	Cognaticolwellia_sp_X00025|001509	cluster_008238	GCF_014077095	Cognaticolwellia	gnl|NIOO-KNAW|X00025_30	77276	78409	+	87997	78	hypothetical protein
+X00025_10365	Cognaticolwellia_sp_X00025|002020	cluster_005148	GCF_014077095	Cognaticolwellia	gnl|NIOO-KNAW|X00025_35	131636	132460	+	535508	98	Cyanophycinase
+X00025_10370	Cognaticolwellia_sp_X00025|002021	cluster_004592	GCF_014077095	Cognaticolwellia	gnl|NIOO-KNAW|X00025_35	132688	135507	+	535508	99	Cyanophycin synthetase
+X00025_16595	Cognaticolwellia_sp_X00025|003226	cluster_002403	GCF_014077095	Cognaticolwellia	gnl|NIOO-KNAW|X00025_38	328184	329083	+	445371	278	Vitamin B12 import ATP-binding protein BtuD
+X00026_10285	Cognaticolwellia_sp_X00026|001997	cluster_002403	GCF_014077085	Cognaticolwellia	gnl|NIOO-KNAW|X00026_94	376765	377664	-	602740	330	Vitamin B12 import ATP-binding protein BtuD
+X00026_13635	Cognaticolwellia_sp_X00026|002641	cluster_004592	GCF_014077085	Cognaticolwellia	gnl|NIOO-KNAW|X00026_97	114607	117426	-	235592	85	Cyanophycin synthetase
+X00026_13640	Cognaticolwellia_sp_X00026|002642	cluster_005148	GCF_014077085	Cognaticolwellia	gnl|NIOO-KNAW|X00026_97	117651	118475	-	235592	86	Cyanophycinase
+X00027_07440	Cognaticolwellia_sp_X00027|001456	cluster_004592	GCF_014077065	Cognaticolwellia	gnl|NIOO-KNAW|X00027_75	303436	306255	-	423661	243	Cyanophycin synthetase
+X00027_07445	Cognaticolwellia_sp_X00027|001457	cluster_005148	GCF_014077065	Cognaticolwellia	gnl|NIOO-KNAW|X00027_75	306480	307304	-	423661	244	Cyanophycinase
+X00027_15265	Cognaticolwellia_sp_X00027|002959	cluster_002403	GCF_014077065	Cognaticolwellia	gnl|NIOO-KNAW|X00027_88	222759	223658	+	340568	169	Vitamin B12 import ATP-binding protein BtuD
+X00028_10450	Cognaticolwellia_sp_X00028|002028	cluster_004592	GCF_014077005	Cognaticolwellia	gnl|NIOO-KNAW|X00028_47	229525	232344	-	339144	179	Cyanophycin synthetase
+X00028_10455	Cognaticolwellia_sp_X00028|002029	cluster_005148	GCF_014077005	Cognaticolwellia	gnl|NIOO-KNAW|X00028_47	232569	233393	-	339144	180	Cyanophycinase
+X00028_12645	Cognaticolwellia_sp_X00028|002463	cluster_002403	GCF_014077005	Cognaticolwellia	gnl|NIOO-KNAW|X00028_49	368887	369786	-	593526	318	Vitamin B12 import ATP-binding protein BtuD
+X00029_08170	Cognaticolwellia_sp_X00029|001562	cluster_003874	GCF_014076985	Cognaticolwellia	gnl|NIOO-KNAW|X00029_59	310408	311550	-	429542	255	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00029_14830	Cognaticolwellia_sp_X00029|002877	cluster_004592	GCF_014076985	Cognaticolwellia	gnl|NIOO-KNAW|X00029_69	40303	43122	-	160353	25	Cyanophycin synthetase
+X00029_14835	Cognaticolwellia_sp_X00029|002878	cluster_005148	GCF_014076985	Cognaticolwellia	gnl|NIOO-KNAW|X00029_69	43338	44162	-	160353	26	Cyanophycinase
+X00029_15590	Cognaticolwellia_sp_X00029|003027	cluster_008238	GCF_014076985	Cognaticolwellia	gnl|NIOO-KNAW|X00029_70	84515	85759	-	185093	55	hypothetical protein
+X00029_16400	Cognaticolwellia_sp_X00029|003187	cluster_002403	GCF_014076985	Cognaticolwellia	gnl|NIOO-KNAW|X00029_72	52443	53342	+	226170	49	Vitamin B12 import ATP-binding protein BtuD
+X00031_04450	Cognaticolwellia_sp_X00031|000868	cluster_002403	GCA_049642265	Cognaticolwellia	gnl|NIOO-KNAW|X00031_28	13525	14424	-	68899	9	Vitamin B12 import ATP-binding protein BtuD
+X00032_07855	Cognaticolwellia_sp_X00032|001542	cluster_002403	GCA_041616855	Cognaticolwellia	gnl|NIOO-KNAW|X00032_79	9821	10720	+	12195	7	Vitamin B12 import ATP-binding protein BtuD
+X00033_10980	Cognaticolwellia_sp_X00033|002157	cluster_002403	GCA_041613215	Cognaticolwellia	gnl|NIOO-KNAW|X00033_99	1793	2692	-	13669	1	Vitamin B12 import ATP-binding protein BtuD
+X00033_13635	Cognaticolwellia_sp_X00033|002676	cluster_002403	GCA_041613215	Cognaticolwellia	gnl|NIOO-KNAW|X00033_155	3310	4209	-	8795	1	Vitamin B12 import ATP-binding protein BtuD
+X00034_12130	Cognaticolwellia_sp_X00034|002280	cluster_005148	GCF_002077175	Cognaticolwellia	gnl|NIOO-KNAW|X00034_1	2695191	2695808	+	4884300	2279	Cyanophycinase
+X00034_12135	Cognaticolwellia_sp_X00034|002281	cluster_004592	GCF_002077175	Cognaticolwellia	gnl|NIOO-KNAW|X00034_1	2696031	2698850	+	4884300	2280	Cyanophycin synthetase
+X00034_20075	Cognaticolwellia_sp_X00034|003826	cluster_002403	GCF_002077175	Cognaticolwellia	gnl|NIOO-KNAW|X00034_1	4619230	4620129	-	4884300	3825	Vitamin B12 import ATP-binding protein BtuD
+X00068_12230	Colwellia_sp_X00068|002384	cluster_004592	GCF_002836775	Colwellia	gnl|NIOO-KNAW|X00068_19	78183	80999	-	558999	61	Cyanophycin synthetase
+X00068_12235	Colwellia_sp_X00068|002385	cluster_005148	GCF_002836775	Colwellia	gnl|NIOO-KNAW|X00068_19	81266	82087	-	558999	62	Cyanophycinase
+X00068_18990	Colwellia_sp_X00068|003702	cluster_002608	GCF_002836775	Colwellia	gnl|NIOO-KNAW|X00068_63	37354	39462	-	253937	29	hypothetical protein
+X00070_02345	Colwellia_sp_X00070|000460	cluster_002608	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_4	98971	102237	+	133897	96	hypothetical protein
+X00070_04140	Colwellia_sp_X00070|000812	cluster_009639	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_8	23784	24395	-	114331	25	hypothetical protein
+X00070_04150	Colwellia_sp_X00070|000814	cluster_008238	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_8	25273	26130	-	114331	27	hypothetical protein
+X00070_08930	Colwellia_sp_X00070|001763	cluster_002608	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_20	72681	74789	+	75553	63	hypothetical protein
+X00070_09135	Colwellia_sp_X00070|001803	cluster_008052	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_21	47694	49136	-	71159	38	hypothetical protein
+X00070_09485	Colwellia_sp_X00070|001873	cluster_003874	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_22	56032	57240	+	69847	47	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00070_17715	Colwellia_sp_X00070|003477	cluster_009639	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_66	24716	25075	-	25704	27	hypothetical protein
+X00070_17965	Colwellia_sp_X00070|003527	cluster_009639	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_69	190	1863	+	25130	0	hypothetical protein
+X00070_18280	Colwellia_sp_X00070|003589	cluster_004592	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_72	2708	5527	-	23879	2	Cyanophycin synthetase
+X00070_18285	Colwellia_sp_X00070|003590	cluster_005148	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_72	5761	6585	-	23879	3	Cyanophycinase
+X00070_18985	Colwellia_sp_X00070|003730	cluster_026681	GCA_047633255	Colwellia	gnl|NIOO-KNAW|X00070_79	10543	11757	+	21431	10	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+X00071_14705	Colwellia_sp_X00071|002801	cluster_002608	GCA_002162675	Colwellia	gnl|NIOO-KNAW|X00071_52	36228	38315	-	74618	34	hypothetical protein
+X00072_18730	Colwellia_sp_X00072|003662	cluster_002608	GCF_002836255	Colwellia	gnl|NIOO-KNAW|X00072_56	221629	223716	+	364600	235	hypothetical protein
+X00073_12715	Colwellia_sp_X00073|002485	cluster_009616	GCA_016745015	Colwellia	gnl|NIOO-KNAW|X00073_255	15495	16376	+	42562	14	Pseudopaline exporter CntI
+X00074_10780	Colwellia_sp_X00074|002121	cluster_002403	GCA_029938115	Colwellia	gnl|NIOO-KNAW|X00074_127	4391	5305	+	16711	3	Vitamin B12 import ATP-binding protein BtuD
+X00074_11770	Colwellia_sp_X00074|002319	cluster_002403	GCA_029938115	Colwellia	gnl|NIOO-KNAW|X00074_147	51476	52375	+	147934	39	Vitamin B12 import ATP-binding protein BtuD
+X00074_19760	Colwellia_sp_X00074|003894	cluster_002608	GCA_029938115	Colwellia	gnl|NIOO-KNAW|X00074_248	8245	10353	+	38167	5	hypothetical protein
+X00075_00740	Colwellia_sp_X00075|000146	cluster_002608	GCA_913049915	Colwellia	gnl|NIOO-KNAW|X00075_2	53672	55759	-	99317	45	hypothetical protein
+X00076_12155	Colwellia_sp_X00076|002414	cluster_002608	GCA_913057925	Colwellia	gnl|NIOO-KNAW|X00076_88	15339	17432	+	18905	10	hypothetical protein
+X00077_01765	Colwellia_sp_X00077|000352	cluster_002608	GCA_913058145	Colwellia	gnl|NIOO-KNAW|X00077_2	109803	111890	+	240297	106	hypothetical protein
+X00078_10340	Colwellia_sp_X00078|002048	cluster_002608	GCA_913058405	Colwellia	gnl|NIOO-KNAW|X00078_83	13976	16084	+	16879	11	hypothetical protein
+X00080_15690	Colwellia_sp_X00080|003104	cluster_002608	GCA_913062815	Colwellia	gnl|NIOO-KNAW|X00080_25	23547	25640	+	76231	23	hypothetical protein
+X00080_16320	Colwellia_sp_X00080|003229	cluster_002608	GCA_913062815	Colwellia	gnl|NIOO-KNAW|X00080_27	38112	40199	+	66722	25	hypothetical protein
+X00080_21830	Colwellia_sp_X00080|004315	cluster_002403	GCA_913062815	Colwellia	gnl|NIOO-KNAW|X00080_58	7079	7981	-	17211	9	Vitamin B12 import ATP-binding protein BtuD
+X00082_00950	Colwellia_sp_X00082|000188	cluster_005148	GCA_963974965	Colwellia	gnl|NIOO-KNAW|X00082_1	225722	226546	+	437334	187	Cyanophycinase
+X00082_00955	Colwellia_sp_X00082|000189	cluster_004592	GCA_963974965	Colwellia	gnl|NIOO-KNAW|X00082_1	226772	229591	+	437334	188	Cyanophycin synthetase
+X00087_08785	Colwellia_sp_X00087|001737	cluster_002608	GCF_013215345	Colwellia	gnl|NIOO-KNAW|X00087_157	14790	16889	+	49222	12	hypothetical protein
+X00088_18015	Colwellia_sp_X00088|003529	cluster_002608	GCA_013215465	Colwellia	gnl|NIOO-KNAW|X00088_67	6463	8550	-	170766	6	hypothetical protein
+X00091_08095	Colwellia_sp_X00091|001577	cluster_002403	GCA_030754235	Colwellia	gnl|NIOO-KNAW|X00091_68	10154	11065	+	15422	5	ABC transporter ATP-binding protein YtrB
+X00095_04165	Colwellia_sp_X00095|000806	cluster_002608	GCA_040779365	Colwellia	gnl|NIOO-KNAW|X00095_13	36519	38627	-	56222	31	hypothetical protein
+X00096_07090	Colwellia_sp_X00096|001398	cluster_002403	GCA_026196955	Colwellia	gnl|NIOO-KNAW|X00096_57	7305	8204	-	47251	6	Vitamin B12 import ATP-binding protein BtuD
+X00098_10795	Colwellia_sp_X00098|002123	cluster_002608	GCA_042091395	Colwellia	gnl|NIOO-KNAW|X00098_27	37300	37467	-	61097	30	hypothetical protein
+X00100_06395	Colwellia_sp_X00100|001252	cluster_002608	GCA_051531915	Colwellia	gnl|NIOO-KNAW|X00100_34	47478	49565	-	61688	42	hypothetical protein
+X00102_10190	Colwellia_sp_X00102|001988	cluster_002608	GCA_003521815	Colwellia	gnl|NIOO-KNAW|X00102_99	81624	83711	-	94197	79	hypothetical protein
+X00105_04660	Pseudocolwellia_sp_X00105|000856	cluster_002403	GCF_038900155	Pseudocolwellia	gnl|NIOO-KNAW|X00105_1	1041093	1041992	-	4236624	855	Vitamin B12 import ATP-binding protein BtuD
+X00105_16000	Pseudocolwellia_sp_X00105|003065	cluster_009616	GCF_038900155	Pseudocolwellia	gnl|NIOO-KNAW|X00105_1	3671582	3672445	+	4236624	3064	Pseudopaline exporter CntI
+X00106_01340	Pseudocolwellia_sp_X00106|000264	cluster_002403	GCA_947488735	Pseudocolwellia	gnl|NIOO-KNAW|X00106_1	303501	304400	-	527140	263	Vitamin B12 import ATP-binding protein BtuD
+X00106_14865	Pseudocolwellia_sp_X00106|002921	cluster_009616	GCA_947488735	Pseudocolwellia	gnl|NIOO-KNAW|X00106_9	160657	161520	+	311062	151	Pseudopaline exporter CntI
+X00107_08785	Pseudocolwellia_sp_X00107|001738	cluster_009616	GCA_947500515	Pseudocolwellia	gnl|NIOO-KNAW|X00107_10	73268	74131	+	157814	53	Pseudopaline exporter CntI
+X00107_17800	Pseudocolwellia_sp_X00107|003415	cluster_002403	GCA_947500515	Pseudocolwellia	gnl|NIOO-KNAW|X00107_37	17537	18436	+	28783	14	Vitamin B12 import ATP-binding protein BtuD
+X00108_11905	Pseudocolwellia_sp_X00108|002339	cluster_009616	GCA_947500805	Pseudocolwellia	gnl|NIOO-KNAW|X00108_7	153927	154790	+	301628	142	Pseudopaline exporter CntI
+X00108_17800	Pseudocolwellia_sp_X00108|003489	cluster_002403	GCA_947500805	Pseudocolwellia	gnl|NIOO-KNAW|X00108_20	18347	19246	+	30245	16	Vitamin B12 import ATP-binding protein BtuD
+X00109_13600	Pseudocolwellia_sp_X00109|002638	cluster_002403	GCF_049932575	Pseudocolwellia	gnl|NIOO-KNAW|X00109_1	3070147	3071046	-	4558442	2637	Vitamin B12 import ATP-binding protein BtuD
+X00109_20200	Pseudocolwellia_sp_X00109|003931	cluster_009616	GCF_049932575	Pseudocolwellia	gnl|NIOO-KNAW|X00109_1	4556347	4557210	-	4558442	3930	Pseudopaline exporter CntI
+X00110_06210	Pseudocolwellia_sp_X00110|001219	cluster_002403	GCF_049933045	Pseudocolwellia	gnl|NIOO-KNAW|X00110_1	1405208	1406107	+	4510286	1218	Vitamin B12 import ATP-binding protein BtuD
+X00110_19760	Pseudocolwellia_sp_X00110|003848	cluster_009616	GCF_049933045	Pseudocolwellia	gnl|NIOO-KNAW|X00110_1	4479242	4480105	+	4510286	3847	Pseudopaline exporter CntI
+X00111_02450	Pseudocolwellia_sp_X00111|000473	cluster_002403	GCA_020630795	Pseudocolwellia	gnl|NIOO-KNAW|X00111_9	31875	32774	+	52351	31	Linearmycin resistance ATP-binding protein LnrL
+X00112_11645	Pseudocolwellia_sp_X00112|002271	cluster_002403	GCF_052061675	Pseudocolwellia	gnl|NIOO-KNAW|X00112_9	66431	67330	+	153351	48	Vitamin B12 import ATP-binding protein BtuD
+X00112_14465	Pseudocolwellia_sp_X00112|002826	cluster_009616	GCF_052061675	Pseudocolwellia	gnl|NIOO-KNAW|X00112_14	58988	59851	+	110892	49	Pseudopaline exporter CntI
+X00113_02260	Pseudocolwellia_sp_X00113|000437	cluster_002403	GCA_048296855	Pseudocolwellia	gnl|NIOO-KNAW|X00113_1	534938	535837	+	4788921	436	Vitamin B12 import ATP-binding protein BtuD
