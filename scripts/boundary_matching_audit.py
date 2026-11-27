@@ -1,4 +1,5 @@
 import csv
+import gzip
 import os
 import random
 import re
@@ -14,9 +15,8 @@ MATRIX = ROOT / "modules/gene_content/input/MEGAMATRIX_renamed.txt"
 MASTER = ROOT / "data/inputs/validation/master113_verified.tsv"
 TREE = ROOT / "data/reference/reconciliation/species_tree_113_labeled.nwk"
 
-# transfer_edges.tsv (661,791 records) is too large to redistribute.
-# Set TRANSFER_EDGES to its location before running.
-EDGES = Path(os.environ.get("TRANSFER_EDGES", ROOT / "data/inputs/transfer_edges.tsv"))
+# Transfer records (661,791 rows) are redistributed gzipped.
+EDGES = Path(os.environ.get("TRANSFER_EDGES", ROOT / "data/reference/transfer_edges.tsv.gz"))
 
 FAMILIES = {
     "MurQ": "cluster_001634",
@@ -170,7 +170,8 @@ def matrix_data():
 def transfer_metrics(labels):
     total = defaultdict(float)
     cross = defaultdict(float)
-    with open(EDGES, newline="") as f:
+    opener = gzip.open if str(EDGES).endswith(".gz") else open
+    with opener(EDGES, "rt", newline="") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             fam = "cluster_" + row["family"].split("_")[-1]
             w = float(row["expected_transfers"])

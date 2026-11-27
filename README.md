@@ -40,13 +40,13 @@ python3 scripts/verify_integrity.py
 ## Key analysis scripts
 
 - `scripts/bootstrap_transfer_ci.py` — family bootstrap (20,000 replicates) for the proportion of expected transfer weight crossing the pathway boundary and for the rate ratio across it.
-- `scripts/boundary_matching_audit.py` — locates branch events at the pathway boundary and compares focal families with matched background families. Requires `transfer_edges.tsv` (not included; see below).
+- `scripts/boundary_matching_audit.py` — locates branch events at the pathway boundary and compares focal families with matched background families. Reads the included `data/reference/transfer_edges.tsv.gz`.
 - `scripts/family_set_permutation.py` — matched-background family-set permutation test (100,000 null sets) for the cross-boundary fraction and expected weight per opportunity, with BH correction across the four set-by-statistic comparisons. Reproduces q ≈ 0.062 for the MurNAc set and q ≈ 0.796 for cphAB; see `data/derived/family_set_permutation.json`.
 - `scripts/spacer_flank_analysis.py` — spacer and flank analysis; requires the 34 carrier genome FASTA files named as in the locus table.
 
 ## Scope and limits
 
-This package is a code and verification archive, not a one-command rerun from raw reads. Genome assemblies are identified in Table 1 and are not redistributed. Some analyses depend on large intermediate files that are documented but not included, notably `transfer_edges.tsv` (661,791 transfer records) and PopCOGenT run outputs. See `docs/reproducibility_limits.md` for the full list of scope decisions.
+This package is a code and verification archive, not a one-command rerun from raw reads. Genome assemblies are identified by accession in Table 1 and are not redistributed. The full transfer record table (661,791 records) is included gzipped at `data/reference/transfer_edges.tsv.gz`; PopCOGenT run directories are not redistributed, but the population assignments and pairwise links used here are retained as reference tables. See `docs/reproducibility_limits.md` for the full list of scope decisions.
 
 ## Data availability
 
