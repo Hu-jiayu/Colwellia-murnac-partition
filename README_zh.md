@@ -50,6 +50,8 @@ python3 scripts/spacer_flank_analysis.py   --loci data/inputs/cyanophycin_34_loc
 
 ## 使用前必须了解的版本差异
 
+- 图 6 使用的完整转移表为 `data/reference/transfer_edges.tsv.gz`。其中 `donor_habitat` 和 `recipient_habitat` 两列已同步至 Table 1 的 66 个冷生境和 47 个温带生境基因组。内部节点采用 `data/reference/reconciliation/pastml_ancestral_states.tsv` 的祖先状态，同时保留两种状态的节点记为 `ambiguous`。与提交 `87e7cd6` 相比，仅更新了这两列，全部 661,791 条记录的端点、基因家族和期望转移权重均保持一致。
+
 - 当前 ANI 表采用八项 BH 校正；历史 `seaice_sensitivity.tsv` 的 51 项校正只作来源证据。主 Fisher、phyloglm、ANI、一致性检验分别为 13、2、8、15 项校正，不能混用。
 - 当前 spacer/flank 是方向对齐、按基因组抽取区块的 999 次随机化版本，不能替换为旧 315 对窗口背景。
 - 若旧文件名带 `65cold_48temperate` 或 `53cold_60temperate`，不代表现稿标签。现稿以 Table 1/S1a 的 66/47 为准；旧 PCoA 坐标仅用于坐标轴方向。

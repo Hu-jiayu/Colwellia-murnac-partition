@@ -4,6 +4,12 @@ Code, curated inputs and verification scripts for a comparative genomic analysis
 
 The analysis asks whether two alternative MurNAc recycling pathways form a complete metabolic partition, whether inferred gene exchange crosses that partition, and how carriage of selected functional loci varies among recently diverged populations.
 
+## Habitat labels in the transfer table
+
+In `data/reference/transfer_edges.tsv.gz`, `donor_habitat` and `recipient_habitat` use the same classifications as Figure 6. Terminal labels come from `data/manuscript/Table1.tsv` (66 cold and 47 temperate genomes). Internal labels come from `data/reference/reconciliation/pastml_ancestral_states.tsv`. Nodes assigned both states are labelled `ambiguous`. The table includes all 661,791 records before display filters.
+
+The update from commit `87e7cd6` changed only the two habitat columns. The transfer endpoints, families and expected weights are unchanged. Aggregating by habitat and by genus and habitat reproduces the tables in `data/reference/reconciliation/current_summary/`.
+
 ## Repository layout
 
 - `scripts/` — portable checks and analysis entry points (see below).
